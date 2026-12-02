@@ -34,3 +34,11 @@ def rate_product(
     conn: psycopg.Connection = Depends(get_db),
 ):
     return product_service.rate_product(conn, user["user_id"], store_id, product_id, body)
+
+@router.get("/{product_id}/ratings")
+def get_product_ratings(
+    store_id: int,
+    product_id: int,
+    conn: psycopg.Connection = Depends(get_db),
+):
+    return product_service.get_product_ratings(conn, store_id, product_id)

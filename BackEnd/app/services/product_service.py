@@ -37,7 +37,15 @@ def rate_product(
     conn: psycopg.Connection, user_id: str, store_id: int, product_id: int, body: RatingRequest
 ) -> dict:
     try:
-        rating = product_repo.upsert_rating(conn, user_id, store_id, product_id, body.score)
-        return {"message": "評分已儲存", "rating": rating}
+        rating = product_repo.upsert_rating(
+            conn, user_id, store_id, product_id, body.score, body.comment
+        )
+        return {"message": "評分與評論已儲存", "rating": rating}
     except psycopg.errors.ForeignKeyViolation:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="該分店未販售此飲品")
+
+def get_product_ratings(
+    conn: psycopg.Connection, store_id: int, product_id: int
+) -> dict:
+    ratings = product_repo.list_product_ratings(conn, store_id, product_id)
+    return {"count": len(ratings), "ratings": ratings}

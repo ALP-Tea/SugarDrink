@@ -13,3 +13,4 @@ class StoreProductUpdate(BaseModel):
 
 class RatingRequest(BaseModel):
     score: int = Field(..., ge=1, le=10)
+    comment: Optional[str] = Field(None, max_length=500)

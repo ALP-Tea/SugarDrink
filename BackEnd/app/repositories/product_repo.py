@@ -63,17 +63,41 @@ def update_store_product(
         return cur.fetchone()
 
 def upsert_rating(
-    conn: psycopg.Connection, user_id: str, store_id: int, product_id: int, score: int
+    conn: psycopg.Connection,
+    user_id: str,
+    store_id: int,
+    product_id: int,
+    score: int,
+    comment: Optional[str],
 ) -> dict:
     with conn.cursor() as cur:
         cur.execute(
             """
-            INSERT INTO product_ratings (user_id, store_id, product_id, score, updated_at)
-            VALUES (%s, %s, %s, %s, NOW())
+            INSERT INTO product_ratings (user_id, store_id, product_id, score, comment, updated_at)
+            VALUES (%s, %s, %s, %s, %s, NOW())
             ON CONFLICT (user_id, store_id, product_id)
-            DO UPDATE SET score = EXCLUDED.score, updated_at = NOW()
+            DO UPDATE SET
+                score = EXCLUDED.score,
+                comment = EXCLUDED.comment,
+                updated_at = NOW()
             RETURNING *;
             """,
-            (user_id, store_id, product_id, score),
+            (user_id, store_id, product_id, score, comment),
         )
         return cur.fetchone()
+
+def list_product_ratings(
+    conn: psycopg.Connection, store_id: int, product_id: int
+) -> list[dict]:
+    with conn.cursor() as cur:
+        cur.execute(
+            """
+            SELECT user_id, score, comment, updated_at
+            FROM product_ratings
+            WHERE store_id = %s AND product_id = %s
+            ORDER BY updated_at DESC
+            LIMIT 50;
+            """,
+            (store_id, product_id),
+        )
+        return cur.fetchall()
