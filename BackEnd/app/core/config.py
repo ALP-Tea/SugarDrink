@@ -18,4 +18,8 @@ class Settings:
     MAX_FAILED_ATTEMPTS: int = 5
     BAN_DURATION_MINUTES: int = 15
 
+    # 本月熱門飲品 Top 5 參數（阻尼 tanh + 門檻）
+    TOP_DRINKS_MIN_RATINGS: int = int(os.getenv("TOP_DRINKS_MIN_RATINGS", "5"))
+    RATING_TANH_K: float = 0.35
+
 settings = Settings()

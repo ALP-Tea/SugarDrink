@@ -73,12 +73,13 @@ def upsert_rating(
     with conn.cursor() as cur:
         cur.execute(
             """
-            INSERT INTO product_ratings (user_id, store_id, product_id, score, comment, updated_at)
-            VALUES (%s, %s, %s, %s, %s, NOW())
+            INSERT INTO product_ratings (user_id, store_id, product_id, score, comment, is_edited, updated_at)
+            VALUES (%s, %s, %s, %s, %s, FALSE, NOW())
             ON CONFLICT (user_id, store_id, product_id)
             DO UPDATE SET
                 score = EXCLUDED.score,
                 comment = EXCLUDED.comment,
+                is_edited = TRUE,
                 updated_at = NOW()
             RETURNING *;
             """,
@@ -92,12 +93,62 @@ def list_product_ratings(
     with conn.cursor() as cur:
         cur.execute(
             """
-            SELECT user_id, score, comment, updated_at
+            SELECT user_id, score, comment, is_edited, updated_at
             FROM product_ratings
             WHERE store_id = %s AND product_id = %s
             ORDER BY updated_at DESC
             LIMIT 50;
             """,
             (store_id, product_id),
+        )
+        return cur.fetchall()
+
+def get_monthly_top5_drinks(
+    conn: psycopg.Connection, min_ratings: int, tanh_k: float
+) -> list[dict]:
+    sql = """
+        WITH recent_ratings AS (
+            SELECT
+                product_id,
+                5.5 + 4.0 * TANH(%s * (score - 5.5)) AS adj_score
+            FROM product_ratings
+            WHERE updated_at >= NOW() - INTERVAL '30 days'
+        ),
+        global_avg AS (
+            SELECT COALESCE(AVG(adj_score), 5.5) AS c_avg
+            FROM recent_ratings
+        ),
+        product_stats AS (
+            SELECT
+                product_id,
+                COUNT(*) AS v,
+                AVG(adj_score) AS r_avg
+            FROM recent_ratings
+            GROUP BY product_id
+            HAVING COUNT(*) > %s
+        )
+        SELECT
+            p.product_id,
+            p.brand_name,
+            p.product_name,
+            ps.v AS rating_count,
+            ROUND(ps.r_avg::numeric, 2) AS balanced_avg,
+            ROUND(
+                (
+                    (ps.v::float / (ps.v + %s)) * ps.r_avg +
+                    (%s::float / (ps.v + %s)) * ga.c_avg
+                )::numeric,
+                3
+            ) AS weighted_score
+        FROM product_stats ps
+        CROSS JOIN global_avg ga
+        JOIN products p ON p.product_id = ps.product_id
+        ORDER BY weighted_score DESC, ps.v DESC, p.product_id ASC
+        LIMIT 5;
+    """
+    with conn.cursor() as cur:
+        cur.execute(
+            sql,
+            (tanh_k, min_ratings, min_ratings, min_ratings, min_ratings),
         )
         return cur.fetchall()

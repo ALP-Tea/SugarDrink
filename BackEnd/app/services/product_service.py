@@ -1,5 +1,6 @@
 from fastapi import HTTPException, status
 import psycopg
+from app.core.config import settings
 from app.repositories import product_repo, store_repo
 from app.schemas.product import RatingRequest, StoreProductCreate, StoreProductUpdate
 
@@ -49,3 +50,14 @@ def get_product_ratings(
 ) -> dict:
     ratings = product_repo.list_product_ratings(conn, store_id, product_id)
     return {"count": len(ratings), "ratings": ratings}
+
+def get_monthly_top5_drinks(conn: psycopg.Connection) -> dict:
+    drinks = product_repo.get_monthly_top5_drinks(
+        conn,
+        min_ratings=settings.TOP_DRINKS_MIN_RATINGS,
+        tanh_k=settings.RATING_TANH_K,
+    )
+    return {
+        "min_ratings_threshold": settings.TOP_DRINKS_MIN_RATINGS,
+        "top_drinks": drinks,
+    }
