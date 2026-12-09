@@ -1,8 +1,12 @@
 <template>
   <div>
-    <el-page-header @back="$router.push('/')" :content="storeTitle" style="margin-bottom: 20px" />
+    <div class="page-top-bar">
+      <el-page-header @back="$router.push('/')" :content="storeTitle" />
+      <el-button type="primary" size="large" @click="reviewDrawerVisible = true">
+        💬 顧客評論（{{ allStoreReviews.length }} 則）
+      </el-button>
+    </div>
 
-    <!-- 本店最高評分推薦 Top 3 -->
     <el-card v-if="topRatedProducts.length" shadow="never" class="recommend-box">
       <div class="recommend-header">🏆 本店最高評分推薦</div>
       <div class="recommend-list">
@@ -20,13 +24,12 @@
       </div>
     </el-card>
 
-    <!-- 篩選與排序工具列（與表頭箭頭 100% 雙向同步） -->
     <el-card shadow="never" style="margin-bottom: 16px">
       <el-form inline class="filter-bar">
         <el-form-item label="飲品分類">
-          <el-select v-model="selectedCategory" placeholder="全部分類" clearable style="width: 160px">
+          <el-select v-model="selectedCategory" placeholder="全部分類" clearable style="width: 150px">
             <el-option
-              v-for="cat in categoryOptions"
+              v-for="cat in FIXED_CATEGORIES"
               :key="cat"
               :label="cat"
               :value="cat"
@@ -59,7 +62,6 @@
       </el-form>
     </el-card>
 
-    <!-- 菜單表格 -->
     <el-table
       ref="tableRef"
       :data="displayedProducts"
@@ -123,61 +125,156 @@
       </el-table-column>
     </el-table>
 
-    <!-- 本店公開評論區 -->
-    <el-card shadow="never" class="store-reviews-section">
-      <template #header>
-        <div class="reviews-header">
-          <div>
-            <span style="font-weight: 700; font-size: 16px">💬 本店顧客評論區</span>
-            <el-tag size="small" type="info" style="margin-left: 8px">
-              共 {{ filteredStoreReviews.length }} 則
-            </el-tag>
-          </div>
-          <el-select
-            v-model="reviewFilterProductId"
-            placeholder="篩選特定飲品"
-            clearable
-            style="width: 210px"
-          >
-            <el-option
-              v-for="p in products"
-              :key="p.product_id"
-              :label="p.product_name"
-              :value="p.product_id"
-            />
-          </el-select>
-        </div>
-      </template>
+    <el-drawer
+      v-model="reviewDrawerVisible"
+      title="💬 本店顧客評論區"
+      size="min(620px, 92vw)"
+      :modal="false"
+      :lock-scroll="false"
+      destroy-on-close
+    >
+      <div class="drawer-toolbar">
+        <el-select
+          v-model="reviewFilterProductId"
+          placeholder="全部飲品"
+          clearable
+          style="width: 175px"
+        >
+          <el-option
+            v-for="p in products"
+            :key="p.product_id"
+            :label="p.product_name"
+            :value="p.product_id"
+          />
+        </el-select>
 
-      <div v-if="filteredStoreReviews.length">
-        <div v-for="r in filteredStoreReviews" :key="r.review_key" class="feed-item">
-          <div class="feed-top">
-            <div class="feed-user-info">
-              <strong>{{ r.user_id }}</strong>
-              <el-tag size="small" effect="plain">{{ r.product_name }}</el-tag>
-              <el-tag size="small" type="warning" effect="plain">⭐ {{ r.score }} / 10 分</el-tag>
-              <span v-if="r.is_edited" class="edited-badge">(已編輯)</span>
+        <el-select v-model="reviewSortBy" style="width: 175px">
+          <el-option label="最新時間 ↓" value="time_desc" />
+          <el-option label="最舊時間 ↑" value="time_asc" />
+          <el-option label="評分由高到低 ↓" value="score_desc" />
+          <el-option label="評分由低到高 ↑" value="score_asc" />
+        </el-select>
+
+        <el-tag type="info" effect="plain">
+          {{ groupedReviews.length }} 位顧客 / 共 {{ totalFilteredReviews }} 則
+        </el-tag>
+      </div>
+
+      <div v-if="pagedGroupedReviews.length" class="drawer-list">
+        <div
+          v-for="group in pagedGroupedReviews"
+          :key="group.user_id"
+          class="user-group-card"
+        >
+          <div class="group-header">
+            <div class="group-user">
+              <strong class="group-user-name">{{ group.user_id }}</strong>
+              <el-tag size="small" type="info" effect="plain">
+                共 {{ group.reviews.length }} 則評論
+              </el-tag>
+              <el-tag size="small" type="warning" effect="plain">
+                最高 {{ group.maxScore }} 分
+              </el-tag>
             </div>
-            <div class="feed-actions">
-              <span class="time-text">{{ r.updated_at || r.created_at || '' }}</span>
+            <span class="time-text">
+              最新：{{ group.latestReview.updated_at || group.latestReview.created_at || '' }}
+            </span>
+          </div>
+
+          <div class="review-entry is-primary">
+            <div class="entry-meta">
+              <el-tag size="small" effect="plain">{{ group.latestReview.product_name }}</el-tag>
+              <el-tag size="small" type="warning" effect="plain">
+                ⭐ {{ group.latestReview.score }} / 10 分
+              </el-tag>
+              <span v-if="group.latestReview.is_edited" class="edited-badge">(已編輯)</span>
+              <span class="entry-time">
+                {{ group.latestReview.updated_at || group.latestReview.created_at || '' }}
+              </span>
               <el-button
-                v-if="isOwnReview(r)"
+                v-if="isOwnReview(group.latestReview)"
                 size="small"
                 link
                 type="primary"
-                @click="startEditReview(r)"
+                style="margin-left: auto"
+                @click="startEditReview(group.latestReview)"
               >
                 ✏️ 編輯
               </el-button>
             </div>
+            <p class="feed-comment">
+              {{ group.latestReview.comment || '（僅評分，無文字評論）' }}
+            </p>
           </div>
-          <p class="feed-comment">{{ r.comment || '（僅評分，無文字評論）' }}</p>
+
+          <template v-if="group.olderReviews.length">
+            <div class="group-expand-bar">
+              <el-button
+                link
+                type="primary"
+                size="small"
+                @click="toggleGroupExpand(group.user_id)"
+              >
+                {{
+                  expandedUsers.has(group.user_id)
+                    ? '▲ 收合較早評論'
+                    : `▼ 查看此人其他 ${group.olderReviews.length} 則評論`
+                }}
+              </el-button>
+            </div>
+
+            <div v-if="expandedUsers.has(group.user_id)" class="older-reviews-box">
+              <div
+                v-for="r in group.olderReviews"
+                :key="r.review_key"
+                class="review-entry is-older"
+              >
+                <div class="entry-meta">
+                  <el-tag size="small" effect="plain">{{ r.product_name }}</el-tag>
+                  <el-tag size="small" type="warning" effect="plain">
+                    ⭐ {{ r.score }} / 10 分
+                  </el-tag>
+                  <span v-if="r.is_edited" class="edited-badge">(已編輯)</span>
+                  <span class="entry-time">
+                    {{ r.updated_at || r.created_at || '' }}
+                  </span>
+                  <el-button
+                    v-if="isOwnReview(r)"
+                    size="small"
+                    link
+                    type="primary"
+                    style="margin-left: auto"
+                    @click="startEditReview(r)"
+                  >
+                    ✏️ 編輯
+                  </el-button>
+                </div>
+                <p class="feed-comment">
+                  {{ r.comment || '（僅評分，無文字評論）' }}
+                </p>
+              </div>
+            </div>
+          </template>
         </div>
       </div>
-      <el-empty v-else description="目前還沒有任何顧客評論，點選上方飲品的「評論 / 評分」搶先留言吧！" :image-size="60" />
-    </el-card>
 
-    <!-- 1~10 分評分 / 編輯評論彈窗 -->
+      <el-empty
+        v-else
+        description="目前還沒有符合條件的顧客評論"
+        :image-size="60"
+      />
+
+      <div v-if="groupedReviews.length > PAGE_SIZE" class="drawer-pagination">
+        <el-pagination
+          v-model:current-page="reviewCurrentPage"
+          :page-size="PAGE_SIZE"
+          :total="groupedReviews.length"
+          layout="prev, pager, next"
+          background
+        />
+      </div>
+    </el-drawer>
+
     <el-dialog
       v-model="dialogVisible"
       :title="editingTarget ? `編輯評論：${currentProduct?.product_name}` : `評價飲品：${currentProduct?.product_name}`"
@@ -239,11 +336,14 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, watch, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import request from '../api/request'
 import { useUserStore } from '../stores/user'
+
+const FIXED_CATEGORIES = ['純茶', '奶類', '調飲', '果茶', '其他']
+const PAGE_SIZE = 10
 
 const route = useRoute()
 const router = useRouter()
@@ -262,7 +362,11 @@ const searchKeyword = ref('')
 const favoriteProductIds = ref(new Set())
 
 const allStoreReviews = ref([])
+const reviewDrawerVisible = ref(false)
 const reviewFilterProductId = ref(null)
+const reviewSortBy = ref('time_desc')
+const reviewCurrentPage = ref(1)
+const expandedUsers = ref(new Set())
 
 const dialogVisible = ref(false)
 const currentProduct = ref(null)
@@ -283,6 +387,14 @@ const formatNow = () => {
   const d = new Date()
   const pad = (n) => String(n).padStart(2, '0')
   return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`
+}
+
+const parseTimestamp = (review) => {
+  const raw = review.updated_at || review.created_at
+  if (!raw) return 0
+  const normalized = String(raw).replace(/\//g, '-')
+  const ts = Date.parse(normalized)
+  return Number.isNaN(ts) ? 0 : ts
 }
 
 const normalizeReview = (r, fallbackProduct = null) => {
@@ -311,16 +423,6 @@ const normalizeReview = (r, fallbackProduct = null) => {
 const storeTitle = computed(() =>
   storeInfo.value ? `${storeInfo.value.brand_name} - ${storeInfo.value.store_name}` : `店家 #${storeId} 菜單`
 )
-
-const categoryOptions = computed(() => {
-  const set = new Set()
-  products.value.forEach((p) => {
-    if (Array.isArray(p.categories)) {
-      p.categories.forEach((c) => c && set.add(c))
-    }
-  })
-  return Array.from(set)
-})
 
 const topRatedProducts = computed(() => {
   return [...products.value]
@@ -359,11 +461,86 @@ const displayedProducts = computed(() => {
   return list
 })
 
-const filteredStoreReviews = computed(() => {
-  if (!reviewFilterProductId.value) return allStoreReviews.value
+const totalFilteredReviews = computed(() => {
+  if (!reviewFilterProductId.value) return allStoreReviews.value.length
   return allStoreReviews.value.filter(
     (r) => Number(r.product_id) === Number(reviewFilterProductId.value)
-  )
+  ).length
+})
+
+const groupedReviews = computed(() => {
+  const baseList = reviewFilterProductId.value
+    ? allStoreReviews.value.filter(
+        (r) => Number(r.product_id) === Number(reviewFilterProductId.value)
+      )
+    : [...allStoreReviews.value]
+
+  const map = new Map()
+  for (const r of baseList) {
+    const uid = r.user_id || '匿名顧客'
+    if (!map.has(uid)) {
+      map.set(uid, [])
+    }
+    map.get(uid).push(r)
+  }
+
+  const groups = Array.from(map.entries()).map(([uid, items]) => {
+    const sortedByTimeDesc = [...items].sort((a, b) => parseTimestamp(b) - parseTimestamp(a))
+    const latestReview = sortedByTimeDesc[0]
+    const olderReviews = sortedByTimeDesc.slice(1)
+    const latestTs = parseTimestamp(latestReview)
+    const scores = items.map((x) => Number(x.score) || 0)
+    const maxScore = Math.max(...scores)
+    const minScore = Math.min(...scores)
+
+    return {
+      user_id: uid,
+      reviews: sortedByTimeDesc,
+      latestReview,
+      olderReviews,
+      latestTs,
+      maxScore,
+      minScore
+    }
+  })
+
+  if (reviewSortBy.value === 'time_desc') {
+    groups.sort((a, b) => b.latestTs - a.latestTs || b.maxScore - a.maxScore)
+  } else if (reviewSortBy.value === 'time_asc') {
+    groups.sort((a, b) => a.latestTs - b.latestTs || a.minScore - b.minScore)
+  } else if (reviewSortBy.value === 'score_desc') {
+    groups.sort((a, b) => b.maxScore - a.maxScore || b.latestTs - a.latestTs)
+  } else if (reviewSortBy.value === 'score_asc') {
+    groups.sort((a, b) => a.minScore - b.minScore || b.latestTs - a.latestTs)
+  }
+
+  return groups
+})
+
+const pagedGroupedReviews = computed(() => {
+  const start = (reviewCurrentPage.value - 1) * PAGE_SIZE
+  return groupedReviews.value.slice(start, start + PAGE_SIZE)
+})
+
+const toggleGroupExpand = (uid) => {
+  const next = new Set(expandedUsers.value)
+  if (next.has(uid)) {
+    next.delete(uid)
+  } else {
+    next.add(uid)
+  }
+  expandedUsers.value = next
+}
+
+watch([reviewFilterProductId, reviewSortBy], () => {
+  reviewCurrentPage.value = 1
+})
+
+watch(groupedReviews, (list) => {
+  const maxPage = Math.max(1, Math.ceil(list.length / PAGE_SIZE))
+  if (reviewCurrentPage.value > maxPage) {
+    reviewCurrentPage.value = maxPage
+  }
 })
 
 const productReviews = computed(() => {
@@ -429,7 +606,7 @@ const fetchAllStoreReviews = async () => {
     allStoreReviews.value = list.map((r) => normalizeReview(r))
     return
   } catch {
-    // 退回逐項安靜查詢各飲品評分與評論，不彈 404 提示
+    // 改走逐飲品查詢評論
   }
 
   if (!products.value.length) return
@@ -446,10 +623,7 @@ const fetchAllStoreReviews = async () => {
       }
     })
   )
-  const merged = results.flat()
-  if (merged.length) {
-    allStoreReviews.value = merged
-  }
+  allStoreReviews.value = results.flat()
 }
 
 const fetchMyFavorites = async () => {
@@ -486,7 +660,7 @@ const toggleFavorite = async (product) => {
     }
     favoriteProductIds.value = next
   } catch {
-    // 錯誤由攔截器提示
+    // 由請求攔截器統一顯示錯誤訊息
   }
 }
 
@@ -509,13 +683,11 @@ const openReviewModal = async (product) => {
       silentError: true
     })
     const arr = Array.isArray(res) ? res : (res?.ratings || res?.reviews || [])
-    if (arr.length) {
-      const normalized = arr.map((r) => normalizeReview(r, product))
-      const others = allStoreReviews.value.filter(
-        (r) => Number(r.product_id) !== Number(product.product_id)
-      )
-      allStoreReviews.value = [...normalized, ...others]
-    }
+    const normalized = arr.map((r) => normalizeReview(r, product))
+    const others = allStoreReviews.value.filter(
+      (r) => Number(r.product_id) !== Number(product.product_id)
+    )
+    allStoreReviews.value = [...normalized, ...others]
   } catch {
     // 保留現有評論狀態
   }
@@ -556,13 +728,18 @@ const submitReview = async () => {
 
   submitting.value = true
   const pid = Number(currentProduct.value.product_id)
+  const isEditing = Boolean(editingTarget.value)
   const payload = {
     score: Number(reviewForm.value.score),
     comment: (reviewForm.value.comment || '').trim()
   }
 
   try {
-    await request.post(`/stores/${storeId}/products/${pid}/rating`, payload)
+    const endpoint = `/stores/${storeId}/products/${pid}/rating`
+    const saved = isEditing
+      ? await request.put(endpoint, payload)
+      : await request.post(endpoint, payload)
+
     const nowStr = formatNow()
     const uid = currentUserId.value || '我'
     const key = `${storeId}_${pid}_${uid}`
@@ -574,10 +751,10 @@ const submitReview = async () => {
         ...prev,
         score: payload.score,
         comment: payload.comment,
-        is_edited: true,
-        updated_at: nowStr
+        is_edited: saved?.is_edited ?? true,
+        updated_at: saved?.updated_at || nowStr
       }
-      ElMessage.success('評論已更新並標記為已編輯！')
+      ElMessage.success('評論已更新！')
     } else {
       const newEntry = normalizeReview(
         {
@@ -588,14 +765,14 @@ const submitReview = async () => {
           user_id: uid,
           score: payload.score,
           comment: payload.comment,
-          is_edited: false,
+          is_edited: saved?.is_edited ?? isEditing,
           created_at: nowStr,
-          updated_at: nowStr
+          updated_at: saved?.updated_at || nowStr
         },
         currentProduct.value
       )
       allStoreReviews.value = [newEntry, ...allStoreReviews.value]
-      ElMessage.success('評分與評論已送出！')
+      ElMessage.success(isEditing ? '評論已更新！' : '評分與評論已送出！')
     }
 
     dialogVisible.value = false
@@ -617,6 +794,14 @@ onMounted(async () => {
 </script>
 
 <style scoped>
+.page-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
 .recommend-box {
   margin-bottom: 16px;
   background: linear-gradient(90deg, #fffbeb, #fef3c7);
@@ -626,7 +811,7 @@ onMounted(async () => {
   font-weight: 700;
   color: #92400e;
   margin-bottom: 10px;
-  font-size: 15px;
+  font-size: 16px;
 }
 .recommend-list {
   display: flex;
@@ -685,40 +870,72 @@ onMounted(async () => {
   font-size: 12px;
   color: #888;
 }
-.store-reviews-section {
-  margin-top: 24px;
+.drawer-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e7eb;
 }
-.reviews-header {
+.drawer-list {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.user-group-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: #ffffff;
+}
+.group-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
-}
-.feed-item {
-  border-bottom: 1px solid #f0f0f0;
-  padding: 14px 0;
-}
-.feed-item:last-child {
-  border-bottom: none;
-}
-.feed-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
   gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px dashed #e5e7eb;
 }
-.feed-user-info {
+.group-user {
   display: flex;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
 }
-.feed-actions {
+.group-user-name {
+  font-size: 16px;
+  color: #111827;
+}
+.review-entry {
+  padding: 4px 0;
+}
+.review-entry.is-older {
+  padding-top: 10px;
+  margin-top: 10px;
+  border-top: 1px solid #f3f4f6;
+}
+.entry-meta {
   display: flex;
   align-items: center;
   gap: 8px;
+  flex-wrap: wrap;
+}
+.entry-time {
+  font-size: 12px;
+  color: #9ca3af;
+}
+.group-expand-bar {
+  margin-top: 8px;
+}
+.older-reviews-box {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f9fafb;
 }
 .edited-badge {
   font-size: 12px;
@@ -727,13 +944,21 @@ onMounted(async () => {
 }
 .time-text {
   font-size: 12px;
-  color: #9ca3af;
+  color: #6b7280;
 }
 .feed-comment {
   margin: 8px 0 0;
-  color: #374151;
+  color: #1f2937;
+  font-size: 14px;
   white-space: pre-wrap;
-  line-height: 1.5;
+  line-height: 1.6;
+}
+.drawer-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
 }
 .review-list {
   max-height: 220px;
@@ -755,6 +980,3 @@ onMounted(async () => {
   white-space: pre-wrap;
 }
 </style>
-```[cite: 14]
-
-順便提醒一下：如果你有留著 `ReviewHistoryView.vue`，裡面的歷史清單原本也是讀那份 `localStorage` 暫存；拔掉本機暫存後，等後端隊友補上查個人評論/評分的路由再接上去即可[cite: 14]。存檔後你就可以直接去測實際連線後端的表現了！

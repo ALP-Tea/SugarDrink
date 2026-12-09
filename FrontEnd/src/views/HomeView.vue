@@ -1,6 +1,53 @@
 <template>
   <div>
-    <!-- 功能 1：對齊後端 /stores/search 查詢參數 + 大分類自動歸類 -->
+    <el-card v-if="marqueeDrinks.length" shadow="never" class="marquee-card">
+      <div class="marquee-inner">
+        <span class="marquee-badge">🔥 本月熱門 TOP 5</span>
+        <div
+          class="marquee-viewport"
+          :class="{ 'is-animated': marqueeDrinks.length > 1 }"
+        >
+          <div class="marquee-track">
+            <div
+              v-for="(drink, idx) in marqueeDrinks"
+              :key="`a-${drink.product_id}-${idx}`"
+              class="marquee-chip"
+              @click="goToDrinkStore(drink)"
+            >
+              <span class="rank-pill">#{{ idx + 1 }}</span>
+              <strong class="drink-title">{{ drink.product_name }}</strong>
+              <span class="brand-sub">{{ drink.brand_name }}</span>
+              <span class="score-tag">
+                ★ {{ Number(drink.weighted_score ?? drink.balanced_avg ?? 0).toFixed(1) }}
+                <small>({{ drink.rating_count || 0 }}則)</small>
+              </span>
+            </div>
+          </div>
+
+          <div
+            v-if="marqueeDrinks.length > 1"
+            class="marquee-track"
+            aria-hidden="true"
+          >
+            <div
+              v-for="(drink, idx) in marqueeDrinks"
+              :key="`b-${drink.product_id}-${idx}`"
+              class="marquee-chip"
+              @click="goToDrinkStore(drink)"
+            >
+              <span class="rank-pill">#{{ idx + 1 }}</span>
+              <strong class="drink-title">{{ drink.product_name }}</strong>
+              <span class="brand-sub">{{ drink.brand_name }}</span>
+              <span class="score-tag">
+                ★ {{ Number(drink.weighted_score ?? drink.balanced_avg ?? 0).toFixed(1) }}
+                <small>({{ drink.rating_count || 0 }}則)</small>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </el-card>
+
     <el-card shadow="never">
       <el-form inline>
         <el-form-item label="城市">
@@ -32,19 +79,19 @@
           </el-select>
         </el-form-item>
 
-        <el-form-item label="種類">
+        <el-form-item label="飲品分類">
           <el-select
-            v-model="filters.categoryGroup"
-            placeholder="全部種類"
+            v-model="filters.category"
+            placeholder="全部分類"
             clearable
             @change="fetchStores"
-            style="width: 155px"
+            style="width: 140px"
           >
             <el-option
-              v-for="g in categoryGroups"
-              :key="g.value"
-              :label="g.label"
-              :value="g.value"
+              v-for="cat in FIXED_CATEGORIES"
+              :key="cat"
+              :label="cat"
+              :value="cat"
             />
           </el-select>
         </el-form-item>
@@ -65,7 +112,6 @@
       </el-form>
     </el-card>
 
-    <!-- 店家卡片列表 -->
     <el-row :gutter="20" style="margin-top: 20px">
       <el-col
         :xs="24"
@@ -99,53 +145,53 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
+import { useRouter } from 'vue-router'
+import { ElMessage } from 'element-plus'
 import request from '../api/request'
 
-// 大分類自動歸類規則（依字詞自動判斷，新增店鋪與分類時無需逐一列舉）
-const categoryGroups = [
-  { label: '純茶 / 原茶', value: 'pure_tea' },
-  { label: '奶茶 / 鮮奶茶', value: 'milk_tea' },
-  { label: '水果茶', value: 'fruit_tea' },
-  { label: '奶蓋 / 特調', value: 'special_tea' },
-  { label: '加料系', value: 'topping_tea' }
-]
+const FIXED_CATEGORIES = ['純茶', '奶類', '調飲', '果茶', '其他']
 
-const matchCategoryGroup = (catName, groupKey) => {
-  if (!catName || !groupKey) return true
-  const name = String(catName)
-  const hasMilkOrLatte = /奶|那堤|歐蕾/.test(name)
-  const hasFruit = /果/.test(name)
-  const hasSpecial = /蓋|多多|養樂多|特調/.test(name)
-  const hasTopping = /料|凍|粿|珍珠|咀嚼/.test(name)
-  const hasTea = /茶|烏龍|青|紅|綠/.test(name)
-
-  if (groupKey === 'milk_tea') return hasMilkOrLatte
-  if (groupKey === 'fruit_tea') return hasFruit
-  if (groupKey === 'special_tea') return hasSpecial
-  if (groupKey === 'topping_tea') return hasTopping
-  if (groupKey === 'pure_tea') {
-    return hasTea && !hasMilkOrLatte && !hasFruit && !hasSpecial && !hasTopping
-  }
-  return true
-}
+const router = useRouter()
+const marqueeDrinks = ref([])
+const allStoresCache = ref([])
 
 const filters = ref({
   city: '',
   district: '',
-  categoryGroup: '',
+  category: '',
   product_name: ''
 })
 
 const stores = ref([])
 const loading = ref(false)
 
-const storeHasMatchingCategory = async (storeId, groupKey) => {
+const fetchTopMarquee = async () => {
   try {
-    const res = await request.get(`/stores/${storeId}/menu`)
+    const res = await request.get('/products/top5', { silentError: true })
+    const list = Array.isArray(res?.top_drinks) ? res.top_drinks : (Array.isArray(res) ? res : [])
+    marqueeDrinks.value = list.slice(0, 5)
+  } catch {
+    marqueeDrinks.value = []
+  }
+}
+
+const goToDrinkStore = (drink) => {
+  if (drink?.store_id) {
+    return router.push(`/stores/${drink.store_id}`)
+  }
+  const matched = allStoresCache.value.find((s) => s.brand_name === drink?.brand_name)
+  if (matched?.store_id) {
+    return router.push(`/stores/${matched.store_id}`)
+  }
+  ElMessage.info(`推薦飲品：${drink.brand_name} - ${drink.product_name}`)
+}
+
+const storeHasExactCategory = async (storeId, categoryName) => {
+  try {
+    const res = await request.get(`/stores/${storeId}/menu`, { silentError: true })
     const menu = Array.isArray(res) ? res : (res?.menu || res?.products || [])
-    return menu.some((item) =>
-      Array.isArray(item.categories) &&
-      item.categories.some((cat) => matchCategoryGroup(cat, groupKey))
+    return menu.some(
+      (item) => Array.isArray(item.categories) && item.categories.includes(categoryName)
     )
   } catch {
     return false
@@ -163,9 +209,13 @@ const fetchStores = async () => {
     const res = await request.get('/stores/search', { params })
     let list = Array.isArray(res) ? res : (Array.isArray(res?.stores) ? res.stores : [])
 
-    if (filters.value.categoryGroup && list.length) {
+    if (!allStoresCache.value.length && !Object.keys(params).length) {
+      allStoresCache.value = list
+    }
+
+    if (filters.value.category && list.length) {
       const checks = await Promise.all(
-        list.map((s) => storeHasMatchingCategory(s.store_id, filters.value.categoryGroup))
+        list.map((s) => storeHasExactCategory(s.store_id, filters.value.category))
       )
       list = list.filter((_, idx) => checks[idx])
     }
@@ -178,10 +228,92 @@ const fetchStores = async () => {
   }
 }
 
-onMounted(fetchStores)
+onMounted(async () => {
+  await Promise.all([fetchStores(), fetchTopMarquee()])
+})
 </script>
 
 <style scoped>
+.marquee-card {
+  margin-bottom: 16px;
+  background: linear-gradient(90deg, #fff7ed, #ffedd5);
+  border: 1px solid #fed7aa;
+}
+.marquee-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+}
+.marquee-badge {
+  flex-shrink: 0;
+  background: #ea580c;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.marquee-viewport {
+  display: flex;
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+}
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-right: 10px;
+  flex-shrink: 0;
+}
+.marquee-viewport.is-animated .marquee-track {
+  animation: marquee-scroll 22s linear infinite;
+}
+.marquee-viewport.is-animated:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.marquee-chip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  border: 1px solid #fdba74;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.marquee-chip:hover {
+  transform: translateY(-2px);
+}
+.rank-pill {
+  font-weight: 700;
+  color: #ea580c;
+  font-size: 12px;
+}
+.drink-title {
+  color: #111827;
+  font-size: 14px;
+}
+.brand-sub {
+  color: #6b7280;
+  font-size: 12px;
+}
+.score-tag {
+  color: #b45309;
+  font-weight: 600;
+  font-size: 12px;
+}
 .store-card {
   cursor: pointer;
   transition: transform 0.15s;

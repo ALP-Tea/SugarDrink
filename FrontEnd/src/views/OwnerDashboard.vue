@@ -70,13 +70,10 @@
           <el-select
             v-model="form.categories"
             multiple
-            filterable
-            allow-create
-            default-first-option
-            placeholder="選擇或輸入新分類按 Enter"
+            placeholder="請選擇固定分類"
             style="width: 100%"
           >
-            <el-option v-for="c in existingCategories" :key="c" :label="c" :value="c" />
+            <el-option v-for="c in FIXED_CATEGORIES" :key="c" :label="c" :value="c" />
           </el-select>
         </el-form-item>
         <el-form-item label="上架狀態">
@@ -92,9 +89,11 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, onMounted } from 'vue'
 import { ElMessage } from 'element-plus'
 import request from '../api/request'
+
+const FIXED_CATEGORIES = ['純茶', '奶類', '調飲', '果茶', '其他']
 
 const storeList = ref([])
 const storeId = ref(null)
@@ -108,14 +107,6 @@ const form = ref({
   sell_price: 50,
   categories: [],
   is_available: true
-})
-
-const existingCategories = computed(() => {
-  const set = new Set()
-  myProducts.value.forEach((p) => {
-    if (Array.isArray(p.categories)) p.categories.forEach((c) => c && set.add(c))
-  })
-  return Array.from(set)
 })
 
 const fetchStores = async () => {
