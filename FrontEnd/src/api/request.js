@@ -1,5 +1,7 @@
 import axios from 'axios'
 import { ElMessage } from 'element-plus'
+import router from '../router'
+import { useUserStore } from '../stores/user'
 
 const FIELD_LABEL_MAP = {
   user_id: '使用者帳號',
@@ -11,6 +13,51 @@ const FIELD_LABEL_MAP = {
   categories: '分類',
   score: '評分',
   comment: '評論內容'
+}
+
+const isTokenExpired = (token) => {
+  try {
+    const base64Url = token.split('.')[1]
+    if (!base64Url) return false
+    const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/')
+    const payload = JSON.parse(window.atob(base64))
+    if (!payload.exp) return false
+    return Date.now() >= payload.exp * 1000
+  } catch {
+    return false
+  }
+}
+
+let isHandling401 = false
+
+const forceLogout = (message = '登入狀態已過期，請重新登入') => {
+  if (isHandling401) return
+  isHandling401 = true
+
+  try {
+    const userStore = useUserStore()
+    if (typeof userStore.logout === 'function') {
+      userStore.logout()
+    } else {
+      userStore.$reset?.()
+    }
+  } catch {
+    // Pinia 尚未掛載時直接清理 localStorage
+  }
+
+  localStorage.removeItem('token')
+  localStorage.removeItem('userInfo')
+  localStorage.removeItem('user')
+
+  ElMessage.warning(message)
+
+  if (router.currentRoute.value.path !== '/login') {
+    router.push('/login')
+  }
+
+  setTimeout(() => {
+    isHandling401 = false
+  }, 1500)
 }
 
 const extractErrorMessage = (error) => {
@@ -67,6 +114,10 @@ request.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem('token')
     if (token) {
+      if (isTokenExpired(token)) {
+        forceLogout('登入時效已過期，請重新登入')
+        return Promise.reject(new axios.Cancel('Token expired'))
+      }
       config.headers.Authorization = `Bearer ${token}`
     }
     return config
@@ -77,6 +128,19 @@ request.interceptors.request.use(
 request.interceptors.response.use(
   (response) => response.data,
   (error) => {
+    if (axios.isCancel(error)) {
+      return Promise.reject(error)
+    }
+
+    const status = error?.response?.status
+    const requestUrl = error?.config?.url || ''
+    const isAuthLoginRequest = requestUrl.includes('/auth/login') || requestUrl.includes('/login')
+
+    if (status === 401 && !isAuthLoginRequest) {
+      forceLogout('登入狀態已過期，請重新登入')
+      return Promise.reject(error)
+    }
+
     const skipToast = Boolean(error.config?.silentError)
     if (!skipToast) {
       ElMessage.error(extractErrorMessage(error))

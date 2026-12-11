@@ -55,12 +55,15 @@
             v-model="filters.city"
             placeholder="全部城市"
             clearable
-            @change="fetchStores"
+            @change="handleCityChange"
             style="width: 130px"
           >
-            <el-option label="台北市" value="台北市" />
-            <el-option label="新北市" value="新北市" />
-            <el-option label="台中市" value="台中市" />
+            <el-option
+              v-for="city in CITY_OPTIONS"
+              :key="city"
+              :label="city"
+              :value="city"
+            />
           </el-select>
         </el-form-item>
 
@@ -69,13 +72,16 @@
             v-model="filters.district"
             placeholder="全部地區"
             clearable
+            filterable
             @change="fetchStores"
-            style="width: 130px"
+            style="width: 140px"
           >
-            <el-option label="大安區" value="大安區" />
-            <el-option label="信義區" value="信義區" />
-            <el-option label="中正區" value="中正區" />
-            <el-option label="新店區" value="新店區" />
+            <el-option
+              v-for="dist in availableDistricts"
+              :key="dist"
+              :label="dist"
+              :value="dist"
+            />
           </el-select>
         </el-form-item>
 
@@ -144,12 +150,29 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import request from '../api/request'
 
 const FIXED_CATEGORIES = ['純茶', '奶類', '調飲', '果茶', '其他']
+
+const CITY_DISTRICT_MAP = {
+  台北市: [
+    '中正區', '大同區', '中山區', '松山區', '大安區', '萬華區',
+    '信義區', '士林區', '北投區', '內湖區', '南港區', '文山區'
+  ],
+  新北市: [
+    '萬里區', '金山區', '板橋區', '汐止區', '深坑區', '石碇區',
+    '瑞芳區', '平溪區', '雙溪區', '貢寮區', '新店區', '坪林區',
+    '烏來區', '永和區', '中和區', '土城區', '三峽區', '樹林區',
+    '鶯歌區', '三重區', '新莊區', '泰山區', '林口區', '蘆洲區',
+    '五股區', '八里區', '淡水區', '三芝區', '石門區'
+  ]
+}
+
+const CITY_OPTIONS = Object.keys(CITY_DISTRICT_MAP)
+const ALL_DISTRICTS = [...CITY_DISTRICT_MAP['台北市'], ...CITY_DISTRICT_MAP['新北市']]
 
 const router = useRouter()
 const marqueeDrinks = ref([])
@@ -164,6 +187,24 @@ const filters = ref({
 
 const stores = ref([])
 const loading = ref(false)
+
+const availableDistricts = computed(() => {
+  if (filters.value.city && CITY_DISTRICT_MAP[filters.value.city]) {
+    return CITY_DISTRICT_MAP[filters.value.city]
+  }
+  return ALL_DISTRICTS
+})
+
+const handleCityChange = () => {
+  if (
+    filters.value.city &&
+    filters.value.district &&
+    !CITY_DISTRICT_MAP[filters.value.city]?.includes(filters.value.district)
+  ) {
+    filters.value.district = ''
+  }
+  fetchStores()
+}
 
 const fetchTopMarquee = async () => {
   try {
@@ -208,6 +249,10 @@ const fetchStores = async () => {
 
     const res = await request.get('/stores/search', { params })
     let list = Array.isArray(res) ? res : (Array.isArray(res?.stores) ? res.stores : [])
+
+    if (!filters.value.city) {
+      list = list.filter((s) => !s.city_name || CITY_OPTIONS.includes(s.city_name))
+    }
 
     if (!allStoresCache.value.length && !Object.keys(params).length) {
       allStoresCache.value = list

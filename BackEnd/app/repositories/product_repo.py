@@ -1,6 +1,7 @@
 from typing import Optional
 import psycopg
 
+
 def upsert_brand_product(
     conn: psycopg.Connection, brand_name: str, product_name: str, default_price: int
 ) -> int:
@@ -17,6 +18,7 @@ def upsert_brand_product(
         )
         return cur.fetchone()["product_id"]
 
+
 def attach_categories(conn: psycopg.Connection, product_id: int, categories: list[str]) -> None:
     with conn.cursor() as cur:
         for cat in categories:
@@ -28,6 +30,7 @@ def attach_categories(conn: psycopg.Connection, product_id: int, categories: lis
                 """,
                 (product_id, cat),
             )
+
 
 def upsert_store_product(
     conn: psycopg.Connection, store_id: int, product_id: int, sell_price: int, is_available: bool
@@ -45,6 +48,7 @@ def upsert_store_product(
         )
         return cur.fetchone()
 
+
 def update_store_product(
     conn: psycopg.Connection, store_id: int, product_id: int, updates: dict
 ) -> Optional[dict]:
@@ -61,6 +65,7 @@ def update_store_product(
             params,
         )
         return cur.fetchone()
+
 
 def upsert_rating(
     conn: psycopg.Connection,
@@ -87,6 +92,7 @@ def upsert_rating(
         )
         return cur.fetchone()
 
+
 def list_product_ratings(
     conn: psycopg.Connection, store_id: int, product_id: int
 ) -> list[dict]:
@@ -102,6 +108,56 @@ def list_product_ratings(
             (store_id, product_id),
         )
         return cur.fetchall()
+
+
+def list_user_ratings(
+    conn: psycopg.Connection,
+    user_id: str,
+    *,
+    only_with_comment: bool = False,
+    store_id: Optional[int] = None,
+    product_id: Optional[int] = None,
+    limit: int = 50,
+    offset: int = 0,
+) -> list[dict]:
+    conditions = ["pr.user_id = %s"]
+    params: list[object] = [user_id]
+
+    if only_with_comment:
+        conditions.append("pr.comment IS NOT NULL AND BTRIM(pr.comment) <> ''")
+
+    if store_id is not None:
+        conditions.append("pr.store_id = %s")
+        params.append(store_id)
+
+    if product_id is not None:
+        conditions.append("pr.product_id = %s")
+        params.append(product_id)
+
+    where_clause = " AND ".join(conditions)
+    params.extend([limit, offset])
+
+    sql = f"""
+        SELECT
+            pr.store_id,
+            pr.product_id,
+            p.brand_name,
+            p.product_name,
+            pr.score,
+            pr.comment,
+            pr.is_edited,
+            pr.updated_at
+        FROM product_ratings pr
+        JOIN products p ON p.product_id = pr.product_id
+        WHERE {where_clause}
+        ORDER BY pr.updated_at DESC
+        LIMIT %s OFFSET %s;
+    """
+
+    with conn.cursor() as cur:
+        cur.execute(sql, params)
+        return cur.fetchall()
+
 
 def get_monthly_top5_drinks(
     conn: psycopg.Connection, min_ratings: int, tanh_k: float
