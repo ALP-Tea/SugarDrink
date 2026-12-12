@@ -52,6 +52,16 @@ def edit_product_rating(
     return product_service.rate_product(conn, user["user_id"], store_id, product_id, body)
 
 
+@router.delete("/{product_id}/rating")
+def delete_product_rating(
+    store_id: int,
+    product_id: int,
+    user: dict = Depends(get_current_user),
+    conn: psycopg.Connection = Depends(get_db),
+):
+    return product_service.delete_my_rating(conn, user["user_id"], store_id, product_id)
+
+
 @router.get("/{product_id}/ratings")
 def get_product_ratings(
     store_id: int,

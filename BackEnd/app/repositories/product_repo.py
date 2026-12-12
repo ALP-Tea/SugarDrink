@@ -78,17 +78,42 @@ def upsert_rating(
     with conn.cursor() as cur:
         cur.execute(
             """
-            INSERT INTO product_ratings (user_id, store_id, product_id, score, comment, is_edited, updated_at)
-            VALUES (%s, %s, %s, %s, %s, FALSE, NOW())
+            INSERT INTO product_ratings (
+                user_id, store_id, product_id, score, comment, is_edited, is_deleted, updated_at
+            )
+            VALUES (%s, %s, %s, %s, %s, FALSE, FALSE, NOW())
             ON CONFLICT (user_id, store_id, product_id)
             DO UPDATE SET
                 score = EXCLUDED.score,
                 comment = EXCLUDED.comment,
-                is_edited = TRUE,
+                is_edited = CASE
+                    WHEN product_ratings.is_deleted THEN FALSE
+                    ELSE TRUE
+                END,
+                is_deleted = FALSE,
                 updated_at = NOW()
             RETURNING *;
             """,
             (user_id, store_id, product_id, score, comment),
+        )
+        return cur.fetchone()
+
+
+def soft_delete_rating(
+    conn: psycopg.Connection, user_id: str, store_id: int, product_id: int
+) -> Optional[dict]:
+    with conn.cursor() as cur:
+        cur.execute(
+            """
+            UPDATE product_ratings
+            SET is_deleted = TRUE, updated_at = NOW()
+            WHERE user_id = %s
+              AND store_id = %s
+              AND product_id = %s
+              AND is_deleted = FALSE
+            RETURNING *;
+            """,
+            (user_id, store_id, product_id),
         )
         return cur.fetchone()
 
@@ -101,7 +126,9 @@ def list_product_ratings(
             """
             SELECT user_id, score, comment, is_edited, updated_at
             FROM product_ratings
-            WHERE store_id = %s AND product_id = %s
+            WHERE store_id = %s
+              AND product_id = %s
+              AND is_deleted = FALSE
             ORDER BY updated_at DESC
             LIMIT 50;
             """,
@@ -120,7 +147,7 @@ def list_user_ratings(
     limit: int = 50,
     offset: int = 0,
 ) -> list[dict]:
-    conditions = ["pr.user_id = %s"]
+    conditions = ["pr.user_id = %s", "pr.is_deleted = FALSE"]
     params: list[object] = [user_id]
 
     if only_with_comment:
@@ -169,6 +196,7 @@ def get_monthly_top5_drinks(
                 5.5 + 4.0 * TANH(%s * (score - 5.5)) AS adj_score
             FROM product_ratings
             WHERE updated_at >= NOW() - INTERVAL '30 days'
+              AND is_deleted = FALSE
         ),
         global_avg AS (
             SELECT COALESCE(AVG(adj_score), 5.5) AS c_avg

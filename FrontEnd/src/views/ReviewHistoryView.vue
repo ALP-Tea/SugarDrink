@@ -47,6 +47,9 @@
             <el-button size="small" type="primary" link @click="openEditDialog(item)">
               ✏️ 編輯
             </el-button>
+            <el-button size="small" type="danger" link @click="deleteReview(item)">
+              🗑️ 刪除
+            </el-button>
           </div>
         </div>
 
@@ -121,7 +124,7 @@
 <script setup>
 import { ref, computed, watch, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
-import { ElMessage } from 'element-plus'
+import { ElMessage, ElMessageBox } from 'element-plus'
 import request from '../api/request'
 import { useUserStore } from '../stores/user'
 
@@ -237,6 +240,35 @@ const openEditDialog = (item) => {
     comment: item.comment || ''
   }
   editDialogVisible.value = true
+}
+
+const deleteReview = async (item) => {
+  try {
+    await ElMessageBox.confirm(
+      `確定要刪除「${getStoreLabel(item)} - ${item.product_name}」的這則評論嗎？`,
+      '刪除確認',
+      {
+        confirmButtonText: '確定刪除',
+        cancelButtonText: '取消',
+        type: 'warning'
+      }
+    )
+  } catch {
+    return
+  }
+
+  const sid = Number(item.store_id)
+  const pid = Number(item.product_id)
+
+  try {
+    await request.delete(`/stores/${sid}/products/${pid}/rating`)
+    reviews.value = reviews.value.filter(
+      (r) => !(Number(r.store_id) === sid && Number(r.product_id) === pid)
+    )
+    ElMessage.success('評論已刪除！')
+  } catch {
+    // 錯誤訊息由攔截器統一提示
+  }
 }
 
 const resetEditState = () => {

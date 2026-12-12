@@ -89,11 +89,15 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { ElMessage } from 'element-plus'
 import request from '../api/request'
+import { useUserStore } from '../stores/user'
 
 const FIXED_CATEGORIES = ['純茶', '奶類', '調飲', '果茶', '其他']
+
+const userStore = useUserStore()
+const currentUserId = computed(() => userStore.userInfo?.user_id || '')
 
 const storeList = ref([])
 const storeId = ref(null)
@@ -113,13 +117,24 @@ const fetchStores = async () => {
   try {
     const res = await request.get('/stores/search')
     const list = Array.isArray(res) ? res : (res?.stores || [])
-    storeList.value = list
-    if (list.length && !storeId.value) {
-      storeId.value = list[0].store_id
+    const ownedStores = currentUserId.value
+      ? list.filter((s) => s.owner_id === currentUserId.value)
+      : []
+
+    storeList.value = ownedStores
+    if (ownedStores.length) {
+      if (!ownedStores.some((s) => s.store_id === storeId.value)) {
+        storeId.value = ownedStores[0].store_id
+      }
       await fetchMyProducts()
+    } else {
+      storeId.value = null
+      myProducts.value = []
     }
   } catch {
     storeList.value = []
+    storeId.value = null
+    myProducts.value = []
   }
 }
 

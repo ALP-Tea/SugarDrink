@@ -43,7 +43,7 @@ def search_stores(
 
     where_clause = f"WHERE {' AND '.join(conditions)}" if conditions else ""
     sql = f"""
-        SELECT s.store_id, s.brand_name, s.store_name, s.city_name, s.district_name, s.operating_status
+        SELECT s.store_id, s.owner_id, s.brand_name, s.store_name, s.city_name, s.district_name, s.operating_status
         FROM stores s
         {where_clause}
         ORDER BY s.store_id

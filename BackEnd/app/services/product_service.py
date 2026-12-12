@@ -51,6 +51,18 @@ def rate_product(
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="該分店未販售此飲品")
 
 
+def delete_my_rating(
+    conn: psycopg.Connection, user_id: str, store_id: int, product_id: int
+) -> dict:
+    deleted = product_repo.soft_delete_rating(conn, user_id, store_id, product_id)
+    if not deleted:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="找不到可刪除的評分或評論",
+        )
+    return {"message": "評分與評論已刪除", "rating": deleted}
+
+
 def get_product_ratings(
     conn: psycopg.Connection, store_id: int, product_id: int
 ) -> dict:

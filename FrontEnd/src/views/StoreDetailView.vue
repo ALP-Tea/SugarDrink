@@ -191,16 +191,24 @@
               <span class="entry-time">
                 {{ group.latestReview.updated_at || group.latestReview.created_at || '' }}
               </span>
-              <el-button
-                v-if="isOwnReview(group.latestReview)"
-                size="small"
-                link
-                type="primary"
-                style="margin-left: auto"
-                @click="startEditReview(group.latestReview)"
-              >
-                ✏️ 編輯
-              </el-button>
+              <div v-if="isOwnReview(group.latestReview)" class="entry-actions">
+                <el-button
+                  size="small"
+                  link
+                  type="primary"
+                  @click="startEditReview(group.latestReview)"
+                >
+                  ✏️ 編輯
+                </el-button>
+                <el-button
+                  size="small"
+                  link
+                  type="danger"
+                  @click="deleteOwnReview(group.latestReview)"
+                >
+                  🗑️ 刪除
+                </el-button>
+              </div>
             </div>
             <p class="feed-comment">
               {{ group.latestReview.comment || '（僅評分，無文字評論）' }}
@@ -238,16 +246,24 @@
                   <span class="entry-time">
                     {{ r.updated_at || r.created_at || '' }}
                   </span>
-                  <el-button
-                    v-if="isOwnReview(r)"
-                    size="small"
-                    link
-                    type="primary"
-                    style="margin-left: auto"
-                    @click="startEditReview(r)"
-                  >
-                    ✏️ 編輯
-                  </el-button>
+                  <div v-if="isOwnReview(r)" class="entry-actions">
+                    <el-button
+                      size="small"
+                      link
+                      type="primary"
+                      @click="startEditReview(r)"
+                    >
+                      ✏️ 編輯
+                    </el-button>
+                    <el-button
+                      size="small"
+                      link
+                      type="danger"
+                      @click="deleteOwnReview(r)"
+                    >
+                      🗑️ 刪除
+                    </el-button>
+                  </div>
                 </div>
                 <p class="feed-comment">
                   {{ r.comment || '（僅評分，無文字評論）' }}
@@ -288,16 +304,24 @@
             <strong>{{ r.user_id }}</strong>
             <el-tag size="small" type="warning" effect="plain">⭐ {{ r.score }} / 10 分</el-tag>
             <span v-if="r.is_edited" class="edited-badge">(已編輯)</span>
-            <el-button
-              v-if="isOwnReview(r)"
-              size="small"
-              link
-              type="primary"
-              style="margin-left: auto"
-              @click="startEditReview(r)"
-            >
-              ✏️ 編輯
-            </el-button>
+            <div v-if="isOwnReview(r)" class="entry-actions">
+              <el-button
+                size="small"
+                link
+                type="primary"
+                @click="startEditReview(r)"
+              >
+                ✏️ 編輯
+              </el-button>
+              <el-button
+                size="small"
+                link
+                type="danger"
+                @click="deleteOwnReview(r)"
+              >
+                🗑️ 刪除
+              </el-button>
+            </div>
           </div>
           <p>{{ r.comment || '（無文字評論）' }}</p>
         </div>
@@ -338,7 +362,7 @@
 <script setup>
 import { ref, computed, watch, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { ElMessage } from 'element-plus'
+import { ElMessage, ElMessageBox } from 'element-plus'
 import request from '../api/request'
 import { useUserStore } from '../stores/user'
 
@@ -711,6 +735,45 @@ const startEditReview = (review) => {
   dialogVisible.value = true
 }
 
+const deleteOwnReview = async (review) => {
+  if (!isOwnReview(review)) {
+    return ElMessage.warning('只能刪除自己發表的評論')
+  }
+  try {
+    await ElMessageBox.confirm(
+      `確定要刪除「${review.product_name}」的這則評分與評論嗎？`,
+      '刪除確認',
+      {
+        confirmButtonText: '確定刪除',
+        cancelButtonText: '取消',
+        type: 'warning'
+      }
+    )
+  } catch {
+    return
+  }
+
+  const sid = Number(review.store_id ?? storeId)
+  const pid = Number(review.product_id)
+  const uid = String(review.user_id || currentUserId.value || '').trim()
+
+  try {
+    await request.delete(`/stores/${sid}/products/${pid}/rating`)
+    allStoreReviews.value = allStoreReviews.value.filter(
+      (r) =>
+        !(
+          Number(r.store_id) === sid &&
+          Number(r.product_id) === pid &&
+          String(r.user_id || '').trim() === uid
+        )
+    )
+    ElMessage.success('評論已刪除！')
+    await fetchMenu()
+  } catch {
+    // 錯誤訊息由攔截器統一提示
+  }
+}
+
 const cancelEditMode = () => {
   editingTarget.value = null
   submitting.value = false
@@ -927,6 +990,12 @@ onMounted(async () => {
 .entry-time {
   font-size: 12px;
   color: #9ca3af;
+}
+.entry-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
 }
 .group-expand-bar {
   margin-top: 8px;

@@ -3,3 +3,4 @@ psycopg[binary]>=3.2.0
 bcrypt>=4.2.0
 PyJWT>=2.9.0
 pydantic>=2.9.0
+pymongo[srv]>=4.19,<5.0

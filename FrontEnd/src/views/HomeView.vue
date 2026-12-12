@@ -73,7 +73,7 @@
             placeholder="全部地區"
             clearable
             filterable
-            @change="fetchStores"
+            @change="fetchStores({ trackSearch: true })"
             style="width: 140px"
           >
             <el-option
@@ -90,7 +90,7 @@
             v-model="filters.category"
             placeholder="全部分類"
             clearable
-            @change="fetchStores"
+            @change="fetchStores({ trackSearch: true })"
             style="width: 140px"
           >
             <el-option
@@ -107,13 +107,15 @@
             v-model="filters.product_name"
             placeholder="如：珍珠"
             clearable
-            @change="fetchStores"
+            @change="fetchStores({ trackSearch: true })"
             style="width: 140px"
           />
         </el-form-item>
 
         <el-form-item>
-          <el-button type="primary" :loading="loading" @click="fetchStores">搜尋</el-button>
+          <el-button type="primary" :loading="loading" @click="fetchStores({ trackSearch: true })">
+            搜尋
+          </el-button>
         </el-form-item>
       </el-form>
     </el-card>
@@ -127,14 +129,15 @@
         :key="s.store_id"
         style="margin-bottom: 20px"
       >
-        <el-card shadow="hover" class="store-card" @click="$router.push(`/stores/${s.store_id}`)">
+        <el-card shadow="hover" class="store-card" @click="openStoreDetail(s.store_id, 'home_card')">
           <div class="card-top">
             <h3>{{ s.brand_name }} - {{ s.store_name }}</h3>
             <el-tag
+              v-if="s.operating_status"
               size="small"
               :type="['OPEN', 'open', '營業中'].includes(s.operating_status) ? 'success' : 'info'"
             >
-              {{ s.operating_status === 'OPEN' ? '營業中' : (s.operating_status || '營業中') }}
+              {{ ['OPEN', 'open', '營業中'].includes(s.operating_status) ? '營業中' : s.operating_status }}
             </el-tag>
           </div>
           <p class="region">
@@ -174,6 +177,19 @@ const CITY_DISTRICT_MAP = {
 const CITY_OPTIONS = Object.keys(CITY_DISTRICT_MAP)
 const ALL_DISTRICTS = [...CITY_DISTRICT_MAP['台北市'], ...CITY_DISTRICT_MAP['新北市']]
 
+const getSessionId = () => {
+  try {
+    let sid = sessionStorage.getItem('behavior_session_id')
+    if (!sid) {
+      sid = `sess_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`
+      sessionStorage.setItem('behavior_session_id', sid)
+    }
+    return sid
+  } catch {
+    return null
+  }
+}
+
 const router = useRouter()
 const marqueeDrinks = ref([])
 const allStoresCache = ref([])
@@ -195,6 +211,57 @@ const availableDistricts = computed(() => {
   return ALL_DISTRICTS
 })
 
+const trackClickBehavior = (payload) => {
+  request
+    .post(
+      '/behaviors/click',
+      {
+        session_id: getSessionId(),
+        ...payload
+      },
+      { silentError: true }
+    )
+    .catch(() => {})
+}
+
+const trackSearchBehavior = (resultCount) => {
+  const kw = filters.value.product_name.trim()
+  const activeFilters = {}
+  if (filters.value.city) activeFilters.city = filters.value.city
+  if (filters.value.district) activeFilters.district = filters.value.district
+  if (filters.value.category) activeFilters.category = filters.value.category
+
+  const fallbackKeyword =
+    kw ||
+    [filters.value.city, filters.value.district, filters.value.category].filter(Boolean).join(' ')
+
+  if (!fallbackKeyword) return
+
+  request
+    .post(
+      '/behaviors/search',
+      {
+        keyword: fallbackKeyword,
+        filters: activeFilters,
+        result_count: resultCount,
+        session_id: getSessionId()
+      },
+      { silentError: true }
+    )
+    .catch(() => {})
+}
+
+const openStoreDetail = (storeId, sourcePage = 'home') => {
+  if (!storeId) return
+  trackClickBehavior({
+    target_type: 'store',
+    target_id: String(storeId),
+    store_id: Number(storeId),
+    source_page: sourcePage
+  })
+  router.push(`/stores/${storeId}`)
+}
+
 const handleCityChange = () => {
   if (
     filters.value.city &&
@@ -203,7 +270,7 @@ const handleCityChange = () => {
   ) {
     filters.value.district = ''
   }
-  fetchStores()
+  fetchStores({ trackSearch: true })
 }
 
 const fetchTopMarquee = async () => {
@@ -217,13 +284,35 @@ const fetchTopMarquee = async () => {
 }
 
 const goToDrinkStore = (drink) => {
-  if (drink?.store_id) {
-    return router.push(`/stores/${drink.store_id}`)
-  }
-  const matched = allStoresCache.value.find((s) => s.brand_name === drink?.brand_name)
+  const matched = drink?.store_id
+    ? { store_id: drink.store_id }
+    : allStoresCache.value.find((s) => s.brand_name === drink?.brand_name)
+
   if (matched?.store_id) {
+    trackClickBehavior({
+      target_type: 'banner',
+      target_id: String(drink?.product_id || matched.store_id),
+      store_id: Number(matched.store_id),
+      product_id: drink?.product_id ? Number(drink.product_id) : null,
+      source_page: 'top5_marquee',
+      metadata: {
+        product_name: drink?.product_name || '',
+        brand_name: drink?.brand_name || ''
+      }
+    })
     return router.push(`/stores/${matched.store_id}`)
   }
+
+  trackClickBehavior({
+    target_type: 'banner',
+    target_id: String(drink?.product_id || drink?.product_name || 'top5'),
+    product_id: drink?.product_id ? Number(drink.product_id) : null,
+    source_page: 'top5_marquee',
+    metadata: {
+      product_name: drink?.product_name || '',
+      brand_name: drink?.brand_name || ''
+    }
+  })
   ElMessage.info(`推薦飲品：${drink.brand_name} - ${drink.product_name}`)
 }
 
@@ -239,7 +328,7 @@ const storeHasExactCategory = async (storeId, categoryName) => {
   }
 }
 
-const fetchStores = async () => {
+const fetchStores = async ({ trackSearch = false } = {}) => {
   loading.value = true
   try {
     const params = {}
@@ -266,6 +355,9 @@ const fetchStores = async () => {
     }
 
     stores.value = list
+    if (trackSearch) {
+      trackSearchBehavior(list.length)
+    }
   } catch {
     stores.value = []
   } finally {
@@ -274,7 +366,7 @@ const fetchStores = async () => {
 }
 
 onMounted(async () => {
-  await Promise.all([fetchStores(), fetchTopMarquee()])
+  await Promise.all([fetchStores({ trackSearch: false }), fetchTopMarquee()])
 })
 </script>
 
