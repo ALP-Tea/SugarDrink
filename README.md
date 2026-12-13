@@ -89,7 +89,12 @@ SugarDrink/
 
 ## 環境變數說明
 
-請在 `BackEnd/` 目錄下參考 `.env.example` 建立 `.env` 檔案：
+後端只會讀取 `BackEnd/.env`。請擇一方式建立：
+
+- 若專案根目錄已有 `env`，複製過去即可：`cp env BackEnd/.env`
+- 否則請參考 `BackEnd/.env.example` 自行填入連線資訊
+
+行為紀錄 TTL 變數名稱必須為 `BEHAVIOR_LOG_TTL_DAYS`（程式不會讀取 `MONGODB_BEHAVIOR_TTL_DAYS`）。含帳密的環境檔請勿提交到 Git。
 
 | 變數名稱 | 必填 | 說明與預設值 |
 | --- | --- | --- |
@@ -115,22 +120,24 @@ SugarDrink/
 cd BackEnd
 
 # 1. 請依您的作業系統建立並啟用虛擬環境（venv）
-#    - macOS / Linux 範例：python3 -m venv .venv && source .venv/bin/activate
+#    - macOS / Linux / WSL 範例：python3 -m venv .venv && source .venv/bin/activate
 #    - Windows (PowerShell) 範例：python -m venv .venv; .\.venv\Scripts\Activate.ps1
 
-# 2. 安裝相依套件
+# 2. 安裝相依套件（含 uvicorn、certifi）
 pip install -r requirements.txt
 
-# 3. 確認已建立並填妥 .env 後啟動服務
+# 3. 確認 BackEnd/.env 已存在並填妥後啟動服務
 python -m uvicorn app.main:app --reload --port 8000 --env-file .env
 ```
 
 - 健康檢查：`http://127.0.0.1:8000/health`
 - Swagger API 互動文件：`http://127.0.0.1:8000/docs`
 
+未建立 `BackEnd/.env` 時，啟動會因缺少 `DATABASE_URL` 而失敗。
+
 ### 2. 啟動前端（Vue 3 + Vite）
 
-開啟另一個終端機視窗：
+需 Node.js **20.19+** 或 **22+**（Vite 8 要求）。開啟另一個終端機視窗：
 
 ```bash
 cd FrontEnd
@@ -138,7 +145,7 @@ npm install
 npm run dev
 ```
 
-啟動後依終端機提示開啟瀏覽器（預設為 `http://localhost:5173`）。
+啟動後依終端機提示開啟瀏覽器（預設為 `http://localhost:5173`）。本機開發不必另外建立 `FrontEnd/.env`，前端會預設連到 `http://127.0.0.1:8000/api/v1`。
 
 ---
 
