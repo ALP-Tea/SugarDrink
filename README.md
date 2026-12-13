@@ -68,7 +68,7 @@ SugarDrink/
 
 ---
 
-## 核心功能亮點
+## 核心功能
 
 1. **身分驗證與角色權限控管**
    - 支援註冊為「一般顧客（`normal_user`）」或「飲料店店主（`store_owner`）」。
@@ -89,7 +89,7 @@ SugarDrink/
 
 ## 環境變數說明
 
-請在 `BackEnd/` 目錄下參考 `.env.example` 建立 `.env` 檔案（**請勿將真實 `.env` 提交至 Git**）：
+請在 `BackEnd/` 目錄下參考 `.env.example` 建立 `.env` 檔案：
 
 | 變數名稱 | 必填 | 說明與預設值 |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ SugarDrink/
 | `CORS_ORIGINS` | 否 | 允許跨域請求的前端網址（以逗號分隔），預設為 `http://localhost:5173,http://127.0.0.1:5173` |
 | `TOP_DRINKS_MIN_RATINGS` | 否 | 本月熱門飲品 Top 5 最低評分則數門檻，預設為 `5` |
 
-> **前端環境變數（選填）**：可在 `FrontEnd/.env` 設定 `VITE_API_BASE_URL` 指定後端 API 網址，未設定時預設連線至 `http://127.0.0.1:8000/api/v1`。
+> **前端環境變數（尚未部署）**：可在 `FrontEnd/.env` 設定 `VITE_API_BASE_URL` 指定後端 API 網址，未設定時預設連線至 `http://127.0.0.1:8000/api/v1`。
 
 ---
 
