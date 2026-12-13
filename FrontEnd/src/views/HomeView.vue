@@ -59,7 +59,7 @@
             style="width: 130px"
           >
             <el-option
-              v-for="city in CITY_OPTIONS"
+              v-for="city in cityOptions"
               :key="city"
               :label="city"
               :value="city"
@@ -160,22 +160,7 @@ import request from '../api/request'
 
 const FIXED_CATEGORIES = ['純茶', '奶類', '調飲', '果茶', '其他']
 
-const CITY_DISTRICT_MAP = {
-  台北市: [
-    '中正區', '大同區', '中山區', '松山區', '大安區', '萬華區',
-    '信義區', '士林區', '北投區', '內湖區', '南港區', '文山區'
-  ],
-  新北市: [
-    '萬里區', '金山區', '板橋區', '汐止區', '深坑區', '石碇區',
-    '瑞芳區', '平溪區', '雙溪區', '貢寮區', '新店區', '坪林區',
-    '烏來區', '永和區', '中和區', '土城區', '三峽區', '樹林區',
-    '鶯歌區', '三重區', '新莊區', '泰山區', '林口區', '蘆洲區',
-    '五股區', '八里區', '淡水區', '三芝區', '石門區'
-  ]
-}
-
-const CITY_OPTIONS = Object.keys(CITY_DISTRICT_MAP)
-const ALL_DISTRICTS = [...CITY_DISTRICT_MAP['台北市'], ...CITY_DISTRICT_MAP['新北市']]
+const normalizeRegionText = (val) => (typeof val === 'string' ? val.trim() : '')
 
 const getSessionId = () => {
   try {
@@ -204,11 +189,46 @@ const filters = ref({
 const stores = ref([])
 const loading = ref(false)
 
-const availableDistricts = computed(() => {
-  if (filters.value.city && CITY_DISTRICT_MAP[filters.value.city]) {
-    return CITY_DISTRICT_MAP[filters.value.city]
+const cityDistrictMap = computed(() => {
+  const map = new Map()
+  const sourceList = allStoresCache.value.length ? allStoresCache.value : stores.value
+
+  for (const s of sourceList) {
+    const city = normalizeRegionText(s?.city_name)
+    const district = normalizeRegionText(s?.district_name)
+    if (!city) continue
+    if (!map.has(city)) {
+      map.set(city, new Set())
+    }
+    if (district) {
+      map.get(city).add(district)
+    }
   }
-  return ALL_DISTRICTS
+  return map
+})
+
+const cityOptions = computed(() => {
+  return Array.from(cityDistrictMap.value.keys()).sort((a, b) =>
+    a.localeCompare(b, 'zh-Hant')
+  )
+})
+
+const availableDistricts = computed(() => {
+  const selectedCity = normalizeRegionText(filters.value.city)
+  if (selectedCity) {
+    const distSet = cityDistrictMap.value.get(selectedCity)
+    return distSet
+      ? Array.from(distSet).sort((a, b) => a.localeCompare(b, 'zh-Hant'))
+      : []
+  }
+
+  const allSet = new Set()
+  for (const distSet of cityDistrictMap.value.values()) {
+    for (const dist of distSet) {
+      allSet.add(dist)
+    }
+  }
+  return Array.from(allSet).sort((a, b) => a.localeCompare(b, 'zh-Hant'))
 })
 
 const trackClickBehavior = (payload) => {
@@ -263,12 +283,13 @@ const openStoreDetail = (storeId, sourcePage = 'home') => {
 }
 
 const handleCityChange = () => {
-  if (
-    filters.value.city &&
-    filters.value.district &&
-    !CITY_DISTRICT_MAP[filters.value.city]?.includes(filters.value.district)
-  ) {
-    filters.value.district = ''
+  const selectedCity = normalizeRegionText(filters.value.city)
+  const currentDistrict = normalizeRegionText(filters.value.district)
+  if (selectedCity && currentDistrict) {
+    const allowedDistricts = cityDistrictMap.value.get(selectedCity)
+    if (!allowedDistricts || !allowedDistricts.has(currentDistrict)) {
+      filters.value.district = ''
+    }
   }
   fetchStores({ trackSearch: true })
 }
@@ -338,10 +359,6 @@ const fetchStores = async ({ trackSearch = false } = {}) => {
 
     const res = await request.get('/stores/search', { params })
     let list = Array.isArray(res) ? res : (Array.isArray(res?.stores) ? res.stores : [])
-
-    if (!filters.value.city) {
-      list = list.filter((s) => !s.city_name || CITY_OPTIONS.includes(s.city_name))
-    }
 
     if (!allStoresCache.value.length && !Object.keys(params).length) {
       allStoresCache.value = list
