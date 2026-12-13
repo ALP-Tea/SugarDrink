@@ -109,13 +109,19 @@ SugarDrink/
 
 ### 1. 啟動後端（FastAPI）
 
+請先依您的作業系統自行建立並啟用 Python 虛擬環境（`venv`），再安裝相依套件與啟動後端服務：
+
 ```bash
 cd BackEnd
-python3 -m venv .venv
-source .venv/bin/activate
+
+# 1. 請依您的作業系統建立並啟用虛擬環境（venv）
+#    - macOS / Linux 範例：python3 -m venv .venv && source .venv/bin/activate
+#    - Windows (PowerShell) 範例：python -m venv .venv; .\.venv\Scripts\Activate.ps1
+
+# 2. 安裝相依套件
 pip install -r requirements.txt
 
-# 確認已建立並填妥 .env 後啟動服務
+# 3. 確認已建立並填妥 .env 後啟動服務
 python -m uvicorn app.main:app --reload --port 8000 --env-file .env
 ```
 
