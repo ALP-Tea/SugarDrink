@@ -1,0 +1,128 @@
+[
+    {
+        "_id": {
+            "$oid": "6b1d96f6a1d1c192d1de9b32"
+        },
+        "event_type": "click",
+        "user_id": "fiftylan",
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "4",
+        "store_id": 4,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:48:22.070Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b1d96f8a1d1c192d1de9b33"
+        },
+        "event_type": "click",
+        "user_id": "fiftylan",
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "4",
+        "store_id": 4,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:48:24.842Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9849a1d1c192d1de9b34"
+        },
+        "event_type": "click",
+        "user_id": null,
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "8",
+        "store_id": 8,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:54:01.241Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b1d984da1d1c192d1de9b35"
+        },
+        "event_type": "click",
+        "user_id": null,
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "4",
+        "store_id": 4,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:54:05.106Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9850a1d1c192d1de9b36"
+        },
+        "event_type": "click",
+        "user_id": null,
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "9",
+        "store_id": 9,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:54:08.125Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9854a1d1c192d1de9b37"
+        },
+        "event_type": "click",
+        "user_id": null,
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "4",
+        "store_id": 4,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:54:12.992Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9858a1d1c192d1de9b38"
+        },
+        "event_type": "click",
+        "user_id": null,
+        "session_id": "sess_1797095692815_x91ljcqy",
+        "client_ip": "127.0.0.1",
+        "target_type": "store",
+        "target_id": "9",
+        "store_id": 9,
+        "product_id": null,
+        "source_page": "home_card",
+        "metadata": {},
+        "created_at": {
+            "$date": "2026-12-12T18:54:16.921Z"
+        }
+    }
+]
