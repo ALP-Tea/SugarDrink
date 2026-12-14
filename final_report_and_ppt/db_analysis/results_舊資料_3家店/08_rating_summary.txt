@@ -1,5 +1,0 @@
- n  | raters | items | edited | deleted | with_comment | min_store | max_store 
-----+--------+-------+--------+---------+--------------+-----------+-----------
- 19 |      8 |     4 |      7 |       0 |            1 |         4 |         4
-(1 row)
-
