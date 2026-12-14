@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+<title>CoCo Bubble Tea - World Leading Bubble Tea</title>
+<meta name="description" content="Enjoy fun and refreshing bubble tea experience at CoCo Bubble Tea and discover a wide range of flavors, crafted with dedication and served with care.">
+<link rel='icon' href='WebFiles/573d690b-5f21-4a34-96f8-2dc2bd0b860f.svg' type='image/x-icon'>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<!-- Import stylesheet -->
+<link href='css_/normalize.css' rel='stylesheet' type='text/css' /><link href='css_/BasicCssSet.css?v=1341' rel='stylesheet' type='text/css' /><link href='css_/2002111.css?v=1341' rel='stylesheet' type='text/css' /><link href='css_/Selfedit.css?v=1341' rel='stylesheet' type='text/css' />
+<script type="text/javascript" src="js/slick/slick.min.js"></script>
+<link rel="stylesheet" type="text/css" href="js/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="js/slick/slick-theme.css"/>
+<script src="js/jquery.easeScroll.js"></script>
+<link href="Animate.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/waypoints.min.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-28LPWXED62"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-28LPWXED62');
+</script> 
+<style type="text/css">
+#defaultimg .page{max-width:1920px; width:100%;}
+.slideimg{width:100%; height:calc(100vh - 102px); position:relative; overflow: hidden;}
+.slideimg *{transition:.5s;}
+.slideimg .bigw{font-size:120px; font-weight: 700; text-align:center; position:absolute; bottom:0; left:calc(50% + .4em); transform:translateX(-50%); line-height:120%; color:#F99B38; white-space:nowrap; z-index: 50;}
+.slideimg .bigw{letter-spacing: .1em;}
+.slideimg .bigw span{font-size:120px; position:absolute; bottom:0; left:0%; color:#fff; display: block; width:calc(50% - .4em); overflow: hidden; white-space:nowrap;}
+
+.slideimg.sec .bigw{color:#41aadf; font-size:100px; letter-spacing: .1em;}
+.slideimg.sec .bigw span{font-size:100px; width:calc(50% - .4em); }
+
+.slideimg.three .bigw{color:#A8829C; font-size:70px; left:calc(50% - .05em);}
+.slideimg.three .bigw span{font-size:70px; width:calc(50% + .05em);}
+
+.slideimg.four .bigw{color:#8AA431; left:calc(50% - .5em);}
+.slideimg.four .bigw span{font-size:120px; width:calc(50% + .5em);}
+
+.slideimg .ll ,.slideimg .rr{width:50%; text-align: center;}
+.slideimg .rr{align-items:center; justify-content:center; display: flex; z-index: 12;}
+.slideimg h2, .slideimg h1{font-size:36px; color:#000; line-height:180%; letter-spacing: 2px; width:100%;}
+.slideimg .ll{position:relative;}
+.slideimg .ll div.mm{width:80%; height:auto; bottom:0%; left:10%; position:absolute; animation-name:one-move; animation-duration: .5s;}/**/
+.slideimg .ll div.mm img{position:absolute; animation-duration: .5s; animation-fill-mode: forwards; opacity:0;}
+.slideimg .ll div.mm img.img-mm{z-index:10; position:relative; opacity:1;}
+
+.slideimg .ll div.mm img.img-rb{width:100%; bottom:0%; left:25%; z-index: 8; animation-delay:.3s; animation-name:transition-r; }
+.slideimg .ll div.mm img.img-lb{width:75%; bottom:0%; left:-25%; z-index: 8; animation-delay:.3s; animation-name:transition-l; }
+.slideimg .ll div.mm img.img-lf{width:75%; bottom:-2%; left:-20%; z-index: 11; animation-delay:.6s; animation-name:transition-l; }
+.slideimg .ll div.mm img.img-ll{width:23%; bottom:35%; left:12%; z-index: 11; animation-delay:.6s; animation-name:transition-l; }
+.slideimg .ll div.mm img.img-rr{width:27%; bottom:30%; left:110%; z-index: 11; animation-delay:.8s; animation-name:transition-r; }
+.slideimg .ll div.mm img.img-lt{width:7%; bottom:85%; left:10%; z-index: 11; animation-delay:.8s; animation-name:transition-l; }
+
+.slideimg.four .ll div.mm{width:60%; bottom:0%; left:21%; animation-name:one-move; animation-duration:.5s; animation-play-state: paused;}
+.slideimg.four .ll div.mm img{animation-play-state: paused;}
+.slick-active .slideimg.four .ll div.mm, .slick-active .slideimg.four .ll div.mm img{animation-play-state:running;}
+.slideimg.four .ll div.mm img.img-rb{width:130%; bottom:7%; left:45.52%; z-index: 8; animation-delay:.3s; animation-name:transition-r;}
+.slideimg.four .ll div.mm img.img-lb{width:100%; bottom:13%; left:-40%; z-index: 8; animation-delay:.3s; animation-name:transition-l;}
+.slideimg.four .ll div.mm img.img-rf{width:36%; bottom:23%; left:200%; z-index: 9; animation-delay:.6s; animation-name:transition-r;}
+.slideimg.four .ll div.mm img.img-rf1{width:36%; bottom:43%; left:92%; z-index: 9; animation-delay:.4s; animation-name:transition-r;}
+.slideimg.four .ll div.mm img.img-rf2{width:35%; bottom:83%; left:112%; z-index: 11; animation-delay:.8s; animation-name:transition-r;}
+.slideimg.three .ll div.mm img{animation-play-state:paused;}
+.slick-active .slideimg.three .ll div.mm,.slick-active .slideimg.three .ll div.mm img{animation-play-state:running;}
+.slideimg.three .ll div.mm{width:86%; bottom:0%; left:5%; animation-name:one-move; animation-duration:.5s; animation-play-state: paused;}
+.slideimg.three .ll div.mm img.img-rb{width:100%; bottom:0%; left:40%; z-index: 8; animation-delay:.3s; animation-name:transition-r;}
+.slideimg.three .ll div.mm img.img-lb{width:83%; bottom:5%; left:-16%; z-index: 8; animation-delay:.3s; animation-name:transition-l;}
+.slideimg.others .ll{width:100%;}
+.slideimg.others .rr{position:absolute; right:0; bottom:0; height:100%;}
+@keyframes one-move {
+  from {bottom:-100%;}
+  to {bottom:0%;}
+}
+
+@keyframes transition-l {
+  from {transform:translate(10%,15%); opacity:0;}
+  to {transform:translate(0,0); opacity:1;}
+}
+@keyframes transition-r {
+  from {transform:translate(-10%,15%); opacity:0;}
+  to {transform:translate(0,0); opacity:1;}
+}
+
+.slideimg .ll.sec img{position:absolute; width:100%; height: auto; bottom:0; left:0;}
+.dbk1 *, .dbk2 *{transition:.8s;}
+.dbk1 .flexfrm, .dbk2 .flexfrm{height:760px; min-height:760px; align-items: center; flex-wrap:wrap;}
+.dbk1 .flexfrm .ii, .dbk1 .flexfrm .ww,.dbk2 .flexfrm .ii, .dbk2 .flexfrm .ww{width:50%; padding:0 5em; align-items:stretch;}
+.dbk1 .flexfrm .ww, .dbk2 .flexfrm .ww{transform:translateY(40%); animation-delay: .5s;}
+.dbk1.anit .flexfrm .ww, .dbk2.anit .flexfrm .ww{transform:translateY(0%);}
+.dbk1 .flexfrm .ii,.dbk2 .flexfrm .ii{height: 100%; position:relative;}
+.dbk1 .flexfrm .ii div{position:absolute; left:5%; top:40%; width:60%; height:auto; line-height: 0;}/**/
+.dbk1 .flexfrm .ii img,.dbk2 .flexfrm .ii img{position:absolute; height:auto;}{position:absolute; height:auto;}
+.dbk1 .flexfrm .ii img:nth-of-type(1),.dbk2 .flexfrm .ii img:nth-of-type(1){width:100%; position:relative; transform:translateY(-10%);}
+.dbk1 .flexfrm .ii img:nth-of-type(2){left:30%; top:-97%; width:46%; animation-delay: .4s;}
+.dbk1 .flexfrm .ii img:nth-of-type(3){left:80%; top:-65%; width:70%;}
+.dbk1 .flexfrm .ii img:nth-of-type(4){left:53%; top:73%; width:66%;}
+.dbk1.anit .flexfrm .ii img:nth-of-type(1){transform:translateY(0%);}
+.dbk1.anit .flexfrm .ii img:nth-of-type(2){top:-57%;}
+.dbk1.anit .flexfrm .ii img:nth-of-type(3){top:-45%;}
+.dbk1.anit .flexfrm .ii img:nth-of-type(4){top:53%;}
+.dbk1 .ww p{font-size:14px; color:#666; line-height:26px;}
+.dbk2 .flexfrm .ii div{position:absolute; left:10%; top:20%; width:50%; height:auto; line-height: 0;}/**/
+.dbk2 .flexfrm .ii img:nth-of-type(2){left:83%; top:-70%; width:63%; z-index: -1;}
+.dbk2 .flexfrm .ii img:nth-of-type(3){left:-10%; top:35%; width:65%;}
+.dbk2 .flexfrm .ii img:nth-of-type(4){left:50%; top:150%; width:80%; z-index: -1;}
+.dbk2.anit .flexfrm .ii img:nth-of-type(1){transform:translateY(0%);}
+.dbk2.anit .flexfrm .ii img:nth-of-type(2){top:-18%;}
+.dbk2.anit .flexfrm .ii img:nth-of-type(3){top:105%;}
+.dbk2.anit .flexfrm .ii img:nth-of-type(4){top:120%;}
+.dbk2 .flexfrm .ww{text-align:right;}
+.linecenter{position:relative; height:auto; width:100%;}
+.linecenter::after{content:""; width:1px; height:95%; background:#ccc; display:block; position:absolute; left:50%; top:5%;}
+.dbk3{text-align:center; padding:100px 0; border-bottom:1px solid #ccc;}
+.dbk3 .page{width:50%; max-width:768px;}
+.dbk3 img{margin:0 5%;}
+.dbk4 .flexfrm{max-width:768px; width:768px; margin-left:20%; flex-wrap:wrap; padding-top:80px;}
+.dbk5 .flexfrm{padding-left:20%; flex-wrap:wrap; padding-top:80px;}
+.dbk4 .btnmore,.dbk5 .btnmore{margin-top:40px; text-align: right; padding-right:5%;}
+.dbk4 .flexfrm .list{width:33%;}
+.dbk4 .flexfrm .list h3.subject{font-size:16px; color:#000; padding-bottom:3px;}
+.dbk4 .flexfrm .list .more{text-align:left; font-size:13px; transition:.3s; margin-top:0;}
+.dbk4 .flexfrm .list a:hover .more{color:#E55504;}
+
+.dbk6 .wfrm{position:relative; height:900px; min-height:900px; width:760px; max-width:760px; margin-left:20%; padding-top:80px;}
+.dbk6 .wfrm div{position:absolute; width:50%; left:40%; top:40%; line-height: 0;}
+.dbk6 .wfrm div img{position:relative; width:100%; height:auto;}
+.dbk6 .wfrm div > div{transform:translate(0,0);}
+.dbk6 .wfrm div > div.ll{width:76%; height:auto; left:-76%; top:-30%; text-align: right;}
+.dbk6 .wfrm div > div.rr{width:70%; height:auto; left:100%; top:0;}
+.dbk6 .wfrm div > div.tt{width:120%; height:auto; left:0; top:-40%; text-align: left;}
+.dbk6 .wfrm div > div.tt img{width:33%; display:inline-block;}
+.dbk6 .wfrm div > div.ll img:nth-of-type(2){width:60%; height:auto;}
+.dbk6 .wfrm .more{position:absolute; top:calc(100% + 3em); left:50%; transform: translateX(-50%); height:2em; width:354px; text-align: center; font-weight:700; letter-spacing:3px;}
+.syisdnews .wfrm{position:relative; height:auto; min-height:600px; width:100%; padding-left:20%; padding-right:5%; padding-top:80px;}
+.syisdnews .list{width:33%; display: inline-block; vertical-align: top;}
+.syisdnews .list section{padding:10px 0;}
+.syisdnews .list .date{color:#B34300; font-size:12px; font-weight: 600;}
+.syisdnews .list h3.subject{font-size:18px; color:#000;}
+.syisdnews .list .more{text-align:left; font-size:12px; border-bottom:1px solid #ccc; letter-spacing: 3px; display: inline-block; clear:both;}
+.syisdnews .btnmore{text-align:right;}
+.dbk4,.dbk5,.dbk6,.syisdnews{position:relative; overflow: hidden; padding-bottom:50px;}
+
+.dbk5::before,.dbk6::before,.syisdnews::before{content:""; width:100%; height:1px; display:block; background:#ccc; position:absolute; top:0; left:15%;}
+.lineleft{position:relative;}
+.lineleft::before{content:""; width:1px; height:100%; display:block; position:absolute; top:0; left:15%; background:#ccc;}
+.logoani{position:absolute; top:5%; right:87%; width:8%; height:auto;}
+.lineleft.fixed .logoani{position:fixed;}
+.logoani svg{animation-fill-mode:none;}
+.lineleft.fixed .logoani svg{animation-fill-mode:forwards;}
+/*stores map*/
+.map .dot{position:absolute; width:7px; height:7px; border-radius:100%; display:block; background:#EB610E; border:1px solid #fff;}
+.map .cup{position:absolute; max-width:22px; width:22px; height:auto; z-index: 10;}
+.map .cup img{z-index:2; position:relative;}
+.map .cup span{font-size:13px; color:#fff; padding:0 10px; border-radius:0 15px 15px 0; position:absolute; display:block; background:#FF8300; bottom:0%; left:10px; transform:translateY(-50%); transition:.3s; opacity:0; white-space:nowrap; line-height: 1em;}
+.map .cup:hover span{opacity:1; left:15px;}
+.map{position:relative; line-height: 0;}
+
+@media screen and (min-width:1024px){
+		.slideimg{max-height:800px;}
+		
+	}
+
+@media screen and (max-width:1199px){/*desktop-small pad*/
+.dbk1 .flexfrm .ww, .dbk2 .flexfrm .ww{padding:2%;}
+.slideimg .bigw,.slideimg.four .bigw,.slideimg .bigw span,.slideimg.four .bigw span{font-size:9vw;}
+.slideimg.sec .bigw, .slideimg.sec .bigw span{font-size:8vw;}
+.slideimg.three .bigw, .slideimg.three .bigw span{font-size:5vw}
+.slideimg h2,.slideimg h1{font-size:2vw;}
+.dbk3 .page{width:100%;}
+.dbk6{padding-bottom:0;}
+.dbk6 .wfrm div{width:40%; left:30%;}
+.map{max-width:100%; width:100%; position:relative;}
+.dbk4 .flexfrm,.dbk6 .wfrm{max-width:80%; width:80%; margin-left:20%; }
+.dbk5 .flexfrm{padding-left:20%; flex-wrap:wrap; padding-top:80px;}
+
+}
+@media screen and (max-width:960px){/*phone*/
+.slideimg.sec .ll{overflow:hidden;}
+.slideimg.sec .ll img{position:absolute; width:auto; height: 100%; bottom:0; left:0;}
+	
+.slideimg{flex-wrap: wrap; align-items: flex-start; background:#fff;}
+.slideimg h2, .slideimg h1{font-size:5vw; line-height:1.5;}
+
+.slideimg .bigw, .slideimg.four .bigw, .slideimg.three .bigw, .slideimg.sec .bigw{left:10%; bottom:auto; top:5em; transform:translate(-50%,0%) rotateZ(90deg); font-size:5.8vh; color:#fff;}
+.slideimg .bigw span, .slideimg.sec .bigw span, .slideimg.three .bigw span, .slideimg.four .bigw span{display:none;}
+.slideimg.sec .bigw{font-size:5vh; top:6em;}
+.slideimg.three .bigw{font-size:3.5vh; letter-spacing: 0; top:8em;}
+.slideimg .ll,.slideimg .rr{width:100%;}
+.slideimg.others .rr{height:30%;}
+.slideimg .ll{height:70%; overflow: hidden;}
+.slideimg .ll div.mm{bottom:0%; left:12%;}
+.slideimg.three .ll div.mm{width:90%;}
+.slideimg.four .ll div.mm{width:60%;}
+.slideimg .ll div.mm img.img-rb{bottom:-33%; left:25%;}
+.slideimg .ll div.mm img.img-lb{bottom:0%; left:-5%;}
+.slideimg .ll div.mm img.img-lf{bottom:-5%; left:-5%;}
+.slideimg .ll div.mm img.img-ll{bottom:45%; left:12%; width:20%;}
+.slideimg .ll div.mm img.img-rr{bottom:50%; left:100%;}
+.slideimg .ll div.mm img.img-lt{bottom:100%; left:30%;}
+	
+.dbk1 .flexfrm, .dbk2 .flexfrm{height:500px; min-height:500px;}
+.dbk6 .wfrm{height:700px; min-height:700px;}
+
+}
+@media screen and (max-width:767px){/*phone*/
+
+
+.linecenter::after{display:none;}
+.dbk5::before,.dbk6::before,.syisdnews::before{left:0%;}
+.lineleft::before{display:none;}
+.dbk1 .page,.dbk2 .page{padding:5% 3%;}
+.dbk1 .flexfrm, .dbk2 .flexfrm{height:auto; min-height:auto; align-items: center; flex-wrap:wrap; text-align:center;}
+.dbk1 .flexfrm .ii, .dbk1 .flexfrm .ww,.dbk2 .flexfrm .ii, .dbk2 .flexfrm .ww{width:100%; padding:2em 1em; text-align: center;}
+.dbk1 .flexfrm .ii{min-height:350px;}
+.dbk2 .flexfrm{flex-wrap:wrap-reverse;}
+.dbk2 .flexfrm .ii div{width:60%;}
+.dbk2 .flexfrm .ii{min-height:400px;}
+.dbk3{padding:30px 0 50px 0;}
+.dbk4 .flexfrm,.dbk5 .flexfrm,.dbk6 .wfrm,.syisdnews .wfrm{max-width:100%; width:100%; margin-left:0%; padding-left:0%;}
+.dbk4 .flexfrm{padding-top:60px;}
+.dbk4 .btnmore,.dbk5 .btnmore{margin-top:40px; text-align:center;}
+.dbk5 .flexfrm{padding-top:50px; padding-bottom:50px;}
+.dbk6 .wfrm{position:relative; padding-top:50px; height:600px; min-height:600px;}
+
+.dbk6 .wfrm div > div.tt{width:250%; top:-81%;}
+.dbk6 .wfrm div > div.ll{width:90%; left:-90%;}
+.dbk6 .wfrm div > div.ll img:nth-of-type(2){width:80%; height:auto;}
+.dbk6 .wfrm div > div.ll{top:-50%;}
+.dbk6 .wfrm div{left:47%; top:50%; width:50%;}
+.dbk6 .wfrm .more{position:absolute; left:10%; height:2em; width:160%; text-align: center; font-weight:700; letter-spacing:3px;}
+.syisdnews .wfrm{padding-top:50px; height:auto;}
+.map .cup img{width:10px; height:auto;}
+.map .dot{width:3px; height:3px; border:none;}
+.newsblock{padding:0 10%;}
+
+}	
+@media screen and (max-width:390px){/*phone*/
+
+
+}
+
+.slideimg .bigw{color:transparent;}
+.slideimg .bigw span{color:transparent;}
+.slideimg.one .bigw::before{content:"BUBBLE TEA"; color:#F99B38;}
+.slideimg.one .bigw span::before{content:"BUBBLE TEA"; color:#fff;}
+.slideimg.sec .bigw::before{content:"COCO SIGNATURE"; color:#41aadf;}
+.slideimg.sec .bigw span::before{content:"COCO SIGNATURE"; color:#fff;}
+.slideimg.three .bigw::before{content:"TARO MILK TEA WITH SAGO"; color:#A8829C;}
+.slideimg.three .bigw span::before{content:"TARO MILK TEA WITH SAGO"; color:#fff;}
+.slideimg.four .bigw::before{content:"BUBBLE GAGA"; color:#8AA431;}
+.slideimg.four .bigw span::before{content:"BUBBLE GAGA"; color:#fff;}
+@media screen and (max-width:960px){/*phone*/
+
+.slideimg.one .bigw::before{content:"BUBBLE TEA"; color:#fff;}
+.slideimg.one .bigw span::before{content:"BUBBLE TEA"; color:#fff;}
+.slideimg.sec .bigw::before{content:"COCO SIGNATURE"; color:#fff;}
+.slideimg.sec .bigw span::before{content:"COCO SIGNATURE"; color:#fff;}
+.slideimg.three .bigw::before{content:"TARO MILK TEA WITH SAGO"; color:#fff;}
+.slideimg.three .bigw span::before{content:"TARO MILK TEA WITH SAGO"; color:#fff;}
+.slideimg.four .bigw::before{content:"BUBBLE GAGA"; color:#fff;}
+.slideimg.four .bigw span::before{content:"BUBBLE GAGA"; color:#fff;}
+	}
+</style>
+
+</head>
+
+<body>
+<!--header -->
+<input name="slider" type="hidden" id="slider" value="0" />
+<div id="header" role="banner">
+  <div class="page">
+	  
+	  				  
+    <div class="logo"><a href="https://www.coco-tea.com/" title="CoCo Bubble Tea - Home"><img src="images/logo-header-2x.png?ver=07311" alt="CoCo Bubble Tea" style="width:136px; height:auto;"/></a></div><div class="menu toggle hide-d  hide-ds hide-p" role="button" aria-label="Open navigation menu" tabindex="0"><div></div></div>
+      <div class="nav" role="navigation" aria-label="Main navigation">
+		 
+	
+	  <ul class="syisnav">
+		 <li><a target='_self' href='About'>CoCo Story</a></li><li><a target='_self' href='Products'>Products</a></li><li><a target='_self' href='News'>News</a></li><li><a target='_self' href='Stores'>Store</a></li><li><a target='_self' href='Franchise'>Franchise</a></li><li><a target='_self' href='Contact'>Contact</a></li>
+		 
+		 
+      </ul>
+	  <div class="syistop" style="display: none;"><form id="SearchForm" action="Product_SearchResult.aspx" method="get" onSubmit="chk1();return false;"><div class="searcharea"><label for="search" class="sr-only">Search</label><input placeholder="SEARCH" type="text" name="search" id="search" value="" aria-label="Search">
+		  <a href="#" onClick="chk1();" title="Search" aria-label="Search"><img src="../images/icon-search.png" width="24" height="24" alt="Search"/></a></div></form></div> 
+  </div>
+	
+	</div></div>
+
+<main id="main-content">
+
+<!--defaultimg -->
+<div class="col-12 banner" id="defaultimg"><div class="page">
+<div class="responsive hide-m">
+
+<div>
+<div class="flexfrm slideimg one"><div class="bigw" aria-hidden="true"><span></span></div><div class="ll" style="background:#F99B38;"><div class="mm" aria-hidden="true"><img src="images/slide1-main.png?v=260812" class="rwdimg img-mm" alt=""/><img src="images/slide1-rb.png" class="img-rb" alt=""/><img src="images/slide-lb.png" class="img-lb" alt=""/><img src="images/slide-lf.png" class="img-lf" alt=""/><img src="images/slide-ll.png" class="img-ll" alt=""/><img src="images/slide-rr.png" class="img-rr" alt=""/><img src="images/slide-lt.png" class="img-lt" alt=""/></div></div><div class="rr"><div><h1 aria-hidden="true">COCO BUBBLE TEA<br/>WORLD LEADING BRAND</h1><p class="btnmore"><a href="Products.aspx#4" aria-label="Explore CoCo Bubble Tea drinks menu"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+<div>
+<div class="flexfrm slideimg sec"><div class="bigw" aria-hidden="true"><span></span></div>
+  <div class="ll sec" style="background:#1975bc; overflow: hidden;"><img src="images/slideimg2.jpg?v=2" alt="" style="width:100%; height:100%; object-fit: cover; display: block; object-position: center bottom;"/></div><div class="rr"  style="background:#fff;"><div><h2 aria-hidden="true">
+NEW BUSINESS MODEL<br/>
+BRING COCO TO YOUR<br/>NEIGHBORHOOD</h2><p class="btnmore"><a href="News_detail.aspx?CatID=046927f2-86fe-4875-94f5-5f31b3b3e7
+68&ID=a75a164e-8dde-41ed-9e48-463eccfc902c
+" aria-label="Explore CoCo new business model"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+<div>
+<div class="flexfrm slideimg four"><div class="bigw" aria-hidden="true"><span></span></div><div class="ll" style="background:#8AA431;"><div class="mm" aria-hidden="true"><img src="images/slide3-main.png" class="rwdimg img-mm" alt=""/><img src="images/slide3-rb.png" class="img-rb" alt=""/><img src="images/slide3-lb.png" class="img-lb" alt=""/><img src="images/slide3-rf1.png" class="img-rf1" alt=""/><img src="images/slide3-r2.png" class="img-rf" alt=""/><img src="images/slide3-rf.png" class="img-rf2" alt=""/></div></div><div class="rr"><div><h2 aria-hidden="true">COCO BUBBLE TEA<br/>WORLD LEADING BRAND
+</h2><p class="btnmore"><a href="Store.aspx#0" aria-hidden="true" tabindex="-1"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+
+<div>
+<div class="flexfrm slideimg three"><div class="bigw" aria-hidden="true"><span></span></div><div class="ll" style="background:#A8829C;"><div class="mm" aria-hidden="true"><img src="images/slide2-main.png?v=2608261" class="rwdimg img-mm" alt=""/><img src="images/slide2-rb.png" class="img-rb" alt=""/><img src="images/slide2-lb.png" class="img-lb" alt=""/></div></div><div class="rr"><div><h2 aria-hidden="true">COCO BUBBLE TEA<br/>WORLD LEADING BRAND</h2><p class="btnmore" aria-hidden="true"><a href="Franchise.aspx#1" tabindex="-1"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+
+
+
+</div>
+<div class="responsive hide-p hide-d hide-ds" aria-hidden="true">
+
+<div>
+<div class="flexfrm slideimg one"><div class="bigw" aria-hidden="true"><span></span></div><div class="ll" style="background:#F99B38;"><div class="mm" aria-hidden="true"><img src="images/slide1-main.png" class="rwdimg img-mm" alt=""/><img src="images/slide1-rb.png" class="img-rb" alt=""/><img src="images/slide-lb.png" class="img-lb" alt=""/><img src="images/slide-lf.png" class="img-lf" alt=""/><img src="images/slide-ll.png" class="img-ll" alt=""/><img src="images/slide-rr.png" class="img-rr" alt=""/><img src="images/slide-lt.png" class="img-lt" alt=""/></div></div><div class="rr"><div><h2 aria-hidden="true">COCO BUBBLE TEA<br/>WORLD LEADING BRAND</h2><p class="btnmore"><a href="Products.aspx#0" aria-label="Explore CoCo drinks menu"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+<div>
+<div class="flexfrm slideimg sec"><div class="bigw" aria-hidden="true"><span></span></div>
+  <div class="ll sec" style="background:#1975bc;"><img src="images/slideimg2.jpg?v=2" alt="" style="width:100%; height:100%; object-fit: cover; display: block; object-position: center bottom;"/></div><div class="rr"  style="background:#fff;"><div><h2 aria-hidden="true">
+NEW BUSINESS MODEL<br/>
+BRING COCO TO YOUR<br/>NEIGHBORHOOD</h2><p class="btnmore"><a href="News_detail.aspx?CatID=046927f2-86fe-4875-94f5-5f31b3b3e7#1
+68&ID=a75a164e-8dde-41ed-9e48-463eccfc902c
+" aria-label="Explore CoCo new business model"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+<div>
+<div class="flexfrm slideimg four"><div class="bigw" aria-hidden="true"><span></span></div><div class="ll" style="background:#8AA431;"><div class="mm" aria-hidden="true"><img src="images/slide3-main.png" class="rwdimg img-mm" alt=""/><img src="images/slide3-rb.png" class="img-rb" alt=""/><img src="images/slide3-lb.png" class="img-lb" alt=""/><img src="images/slide3-rf1.png" class="img-rf1" alt=""/><img src="images/slide3-r2.png" class="img-rf" alt=""/><img src="images/slide3-rf.png" class="img-rf2" alt=""/></div></div><div class="rr"><div><h2 aria-hidden="true">COCO BUBBLE TEA<br/>WORLD LEADING BRAND</h2><p class="btnmore"><a href="Store.aspx#1" aria-hidden="true" tabindex="-1"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+
+<div>
+<div class="flexfrm slideimg three"><div class="bigw" aria-hidden="true"><span></span></div><div class="ll" style="background:#A8829C;"><div class="mm" aria-hidden="true"><img src="images/slide2-main.png?v=2608261" class="rwdimg img-mm" alt=""/><img src="images/slide2-rb.png" class="img-rb" alt=""/><img src="images/slide2-lb.png" class="img-lb" alt=""/></div></div><div class="rr"><div><h2 aria-hidden="true">COCO BUBBLE TEA<br/>WORLD LEADING BRAND</h2><p class="btnmore" aria-hidden="true"><a href="Franchise.aspx#2" tabindex="-1"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p></div></div></div>
+</div>
+
+
+</div>
+<div class="mask"></div>
+</div></div>
+<script type="text/javascript">
+
+var y=$('input[name="slider"]').val()
+var p
+if(y==0){p=false}else{p=true}
+
+$('.responsive').on('init reInit afterChange setPosition', function() {
+  $(this).find('[aria-describedby]').removeAttr('aria-describedby');
+  $(this).find('a').removeAttr('tabindex');
+}).slick({
+  dots: true,
+  autoplay:true,
+  infinite: true,
+  speed: 1000,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  adaptiveHeight: true,
+  arrows:false,
+  fade:p,
+});
+
+
+</script>
+	<!--dbk1-->
+<div class="col-12 linecenter">
+<div class="col-12 dbk1">
+<div class="page">
+<div class="flexfrm">
+<div class="ii"><div><img src="images/dbk1-03.jpg" alt=""/><img src="images/dbk1-01.jpg" alt=""/><img src="images/dbk1-02.jpg" alt=""/><img src="images/dbk1-04_2500x2430px.jpg" alt=""/></div></div>
+<div class="ww">
+<h2 class="dtit">DISCOVER FRESHLY-MADE<br/>
+COCO DRINKS</h2>
+<p>Discover CoCo's innovative and creative beverages that offer exceptional drink experiences. Explore our menu and indulge in a refreshing drink today.</p>
+<p class="btnmore"><a href="Products.aspx#1" aria-label="Explore Our Menu"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p>
+</div>
+</div>
+</div>
+</div>
+<!--dbk2-->
+<div class="col-12 dbk2">
+<div class="page">
+<div class="flexfrm">
+
+<div class="ww">
+<h2 class="dtit">JOIN COCO TO BE PART OF<br/>
+A THRIVING BUSINESS</h2>
+<p>Join CoCo franchise network and become a valued member of the global CoCo Bubble Tea family.</p>
+<p class="btnmore"><a href="Franchise.aspx#0" title="Join CoCo Franchise">JOIN US<span class="arr" aria-hidden="true">➝</span></a></p>
+</div>
+<div class="ii"><div><img src="images/dbk2-01.jpg" alt=""/><img src="images/dbk2-02.jpg" alt=""/><img src="images/dbk2-03.jpg" alt=""/><img src="images/dbk2-04.jpg" alt=""/></div></div>
+</div>
+</div>
+</div>
+</div>
+<!--dbk3-->
+<div class="col-12 dbk3">
+<div class="page">
+  <p><img src="images/Frame-20260729.png" width="200" height="82" alt=""/><img src="images/csm_2022_Awards_EN_1080x1080_01_7e27e20693 1.png" width="84" height="84" alt=""/></p>
+  <h2 class="dtit">WORLD BRANDING AWARDS</h2>
+  <p>CoCo has won the World Branding Awards in the bubble tea category for three years in a row, recognizing our commitment to exceptional quality and taste. <br/>We are proud to set the industry standard and will continue to strive for excellence.</p>
+  <p class="btnmore"><a href="https://awards.brandingforum.org/brands/coco/" title="Explore CoCo World Branding Awards">EXPLORE MORE<span class="arr" aria-hidden="true">➝</span></a></p>
+  
+  </div>
+</div>
+<div class="col-12 lineleft">
+<div class="logoani hide-m"><img src="images/cocologo_animation.png" alt="" width="101" height="150" class="rwdimgmax"/>
+ </div>
+<!--dbk4-->
+<div class="col-12 dbk4"><div class="page">
+
+<div class="flexfrm">
+<h2 class="col-12 dtit">SIGNATURE DRINKS</h2>
+<div class='list'><a href='Products.aspx?c=0&CatID=58409539-5144-4a1d-9d13-963af6e10caf#anchor'><figure><img src='webfiles/a7a1aac2-dfcf-49b2-9dcc-ee85385a98ad.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Fresh Tea</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=1&CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e#anchor'><figure><img src='webfiles/cc1027af-0998-4ebe-ac37-b79d779878cc.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Milk Tea</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=2&CatID=4db1debe-b90c-4502-b995-0fd7e74504f3#anchor'><figure><img src='webfiles/15656bc0-a823-49b8-bcf4-b111e8651b5c.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Macchiato</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=3&CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9#anchor'><figure><img src='webfiles/4371c572-1657-42cf-b1c9-4037b3a9e6c3.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Fresh Milk</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=4&CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f#anchor'><figure><img src='webfiles/d09d430a-8765-4109-8e5b-184a588af104.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Chocolate</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=5&CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398#anchor'><figure><img src='webfiles/4adbfb9d-3c58-4833-92d1-acc090eb8376.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Fruit Tea</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=6&CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf#anchor'><figure><img src='webfiles/5a417491-5121-450f-a7a4-21c06c2c7b36.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Yakult</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=7&CatID=2b4f05bd-45fc-4926-b989-38d77264f110#anchor'><figure><img src='webfiles/1206d5dd-ae1f-43e3-ac00-50a5e4a25c75.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Slush & Smoothie</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div><div class='list'><a href='Products.aspx?c=8&CatID=0557df2c-1627-4c53-9510-d59dd98f0431#anchor'><figure><img src='webfiles/2919de78-fc44-4c97-a7fc-1e392bc73fa6.png?v=2608131' class='rwdimg' alt=''/></figure><section><h3 class='subject'>Popping Series</h3><p class='more'><span aria-hidden='true'>LEARN MORE</span></p></section></a></div>
+</div>
+  <p class="col-12 btnmore"><a href="Products.aspx#3" aria-label="Explore CoCo signature drinks"><span aria-hidden="true">EXPLORE MORE</span><span class="arr" aria-hidden="true">➝</span></a></p>
+</div></div>
+
+<!--dbk5-->
+<div class="col-12 dbk5"><div class="page">
+
+<div class="col-12 flexfrm" style="position:relative;">
+<h2 class="col-12 dtit hide-m">FIND A LOCAL COCO<br/>
+CoCo Bubble Tea STORE</h2><h2 class="col-12 dtit hide-d hide-ds hide-p">FIND A LOCAL COCO STORE</h2>
+
+<div class="map"><div class='col-12 d2'><div class='page'><div class='innerhtml hide-m'><a href="Stores.aspx#global"><img alt="FIND A LOCAL COCO FRESH TEA &amp; JUICE STORE" src="../WebFiles/e583d196-efd2-4db3-a48d-f53b8bbfecd4.png" /></a></div><div class='innerhtml hide-d hide-ds hide-p' aria-hidden='true'><a href="Stores.aspx#globalm"><img alt="FIND A LOCAL COCO FRESH TEA &amp; JUICE STORE" src="../WebFiles/e583d196-efd2-4db3-a48d-f53b8bbfecd4.png" /></a></div></div></div>
+				
+
+</div>
+
+  <p class="col-12 btnmore"><a href="Stores.aspx#2" title="Find a local CoCo store">FIND STORE<span class="arr" aria-hidden="true">➝</span></a></p>
+  
+
+</div></div></div>
+
+<!--dbk6-->
+<div class="col-12 dbk6"><div class="page">
+<div class="wfrm">
+<h2 class="dtit">FOLLOW US ON INSTAGRAM</h2>
+<div role="link" tabindex="0" aria-label="Visit CoCo Bubble Tea on Instagram (opens in new tab)" onClick="window.open('https://www.instagram.com/cocobubbletea.official/')" onKeyDown="if(event.key==='Enter'||event.key===' '){window.open('https://www.instagram.com/cocobubbletea.official/')}" style="cursor:pointer;"><img src="images/dbk6-06.jpg?v=2608131" alt="" aria-hidden="true"/><div class="more"><p aria-hidden="true"><img src="images/icon-ig.png" width="23" height="23" alt="" style="width:23px; height:23px; vertical-align: middle; margin-right:5px;" />TAG US WITH #CoCoBubbleTea</p></div>
+<div class="ll"><img src="images/dbk6-01.jpg?v=2608131" alt=""/><img src="images/dbk6-05.jpg?v=2608131" alt=""/></div>
+<div class="rr hide-m"><img src="images/dbk6-07.jpg?v=2608131" alt=""/></div>
+<div class="tt"><img src="images/dbk6-02.jpg?v=2608131" alt=""/><img src="images/dbk6-03.jpg?v=2608131" alt="" class="hide-m"/><img src="images/dbk6-04.jpg?v=2608131" alt="" class="hide-m"/></div>
+
+</div></div>
+
+</div></div>
+<div class="col-12 syisdnews"><div class="page">
+<div class="wfrm">
+
+<div class="col-12 dedit">
+
+	
+	
+<h2 class="dtit">GLOBAL NEWS</h2>
+
+<div class='col-12 newsblock'><div class='list'><a class='frm' href='News_detail.aspx?ID=c3ed6e4c-003e-4d0e-a0af-c5bcc9864366'><figure><img src='WebFiles/c122d275-0b23-423b-b7b5-bb072f763c69.jpg' class='rwdimg' alt=''></figure><section><div class='date'>COCO NEWS</div><h3 class='subject'>CoCo Fresh Tea & Juice Wins World Branding Awards for Exceptional Quality and Innovation</h3><p class='more'><span aria-hidden='true'> READ MORE</span></p></section></a></div><div class='list'><a class='frm' href='News_detail.aspx?ID=820b8519-95b9-4ba5-865d-f6068c54a383'><figure><img src='WebFiles/6313dfcb-523d-4c63-82c9-5edfb11a1504.jpg' class='rwdimg' alt=''></figure><section><div class='date'>COCO CARE</div><h3 class='subject'>CoCo Fresh Tea & Juice 's Commitment to Sustainability and Social Responsibility</h3><p class='more'><span aria-hidden='true'> READ MORE</span></p></section></a></div></div><div class='col-12 btnmore' style='text-align:right; margin-top:20px;'><a href='Coco-news' title='See more CoCo news articles'>SEE MORE ARTICLES<span class='arr' aria-hidden='true'>➝</span></a></div>
+
+<script type="text/javascript">
+
+
+$('.newsblock').on('init reInit afterChange setPosition', function() {
+  $(this).find('[aria-describedby]').removeAttr('aria-describedby');
+}).slick({
+  dots: false,
+  autoplay:true,
+  infinite: true,
+  speed: 1000,
+  slidesToShow: 3,
+  slidesToScroll: 1,
+  adaptiveHeight: true,
+  arrows:false,
+  fade:false,
+  arrows:false,
+  prevArrow: '<button type="image" data-role="none" style="background:none; border-radius:100%; position:absolute; top:50%; left:-20px; z-index:200; transform: translateY(-50%); width:50px; height:50px; display:inline-block; border:none;"><div style="width:20px; height:20px; transform:rotate(45deg); border:1px solid #666; border-right:0; border-top:0;"></div></button>',
+  nextArrow: '<button type="image" data-role="none" style="background:none; border-radius:100%; position:absolute; top:50%; right:-35px; z-index:200; transform:translateY(-50%); width:50px; height:50px; display:inline-block; border:none;"><div style="width:20px; height:20px; transform:rotate(45deg); border:1px solid #666; border-left:0; border-bottom:0;"></div></button>',
+  responsive: [
+    {
+      breakpoint: 767,
+      settings: {
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        infinite: true,
+        arrows:true,
+      }
+    },
+    
+    // You can unslick at a given breakpoint now by adding:
+    // settings: "unslick"
+    // instead of a settings object
+  ]
+});
+</script>
+
+
+</div></div>
+</div></div>
+</div>
+</main>
+<!--footer -->
+
+
+
+<footer id="footer" role="contentinfo">
+<div class="page">
+<div class="flexfrm">
+<div class="ll">
+  <a href="https://www.coco-tea.com" title="Go to CoCo Bubble Tea homepage"><img src="../images/footer-logo-0731.png?v=07313" class="rwdimgmax" style="vertical-align: middle; width:136px; height:auto;" alt="CoCo Bubble Tea - Go to homepage"/></a></div>
+<ul class="navb"><li><a href="Accessibility">ACCESSIBILITY</a></li><li><a href="Privacy">PRIVACY POLICY</a></li><li><a href="Terms">TERMS OF USE</a></li></ul>
+<div class="rr">
+	<a href="https://www.instagram.com/cocobubbletea.official/" target="_blank" title="CoCo Bubble Tea on Instagram (opens in new tab)"><img src="../images/icon-ig-w.png" width="38" height="36" alt="Instagram"/></a><a href="https://www.facebook.com/official.cocotea" target="_blank" title="CoCo Bubble Tea on Facebook (opens in new tab)"><img src="../images/icon-fb.png" width="38" height="36" alt="Facebook"/></a><a href="https://www.tiktok.com/@cocobubbletea.official" target="_blank" title="CoCo Bubble Tea on TikTok (opens in new tab)"><img src="../images/icon-tik.png" width="38" height="36" alt="TikTok"/></a>
+  <a href="https://twitter.com/cocoteaofficial" target="_blank" title="CoCo Bubble Tea on Twitter (opens in new tab)"><img src="../images/icon-tw.png" width="38" height="36" alt="Twitter"/></a></div>
+</div>
+</div>
+
+
+</footer>
+<div id="Bottom_privicy" class="privicy" style="display:block;"><div class="page"><div class="blk"><p>This website uses cookies to ensure that you have the best experience on our website. CoCo Bubble Tea and our partners utilise cookies on this site for various purposes. By using this site, you consent to the use of cookies. For more information, please refer to our <a href="Privacy">Privacy Policy</a>.</p>    
+<div class="cross" onClick="agreeCookies()" role="button" aria-label="Close cookie notice" tabindex="0" title="Close">✕</div></div></div></div>
+<script type="text/javascript">
+function agreeCookies()
+{	
+	//呼叫webservice回傳資料
+	$.ajax({
+		type: "GET",
+		contentType: "application/json; charset=utf-8",
+		url: "/ws_files/WebService_cookie.aspx",
+		dataType: "jsonp",
+		data: { "chk": 1 },
+		success: function (data) {
+			
+            //alert(data.chk);
+			$(".privicy").hide();
+		   
+		},
+		error: function (data) {
+			//alert("0");
+			//$("#show").html(data.status + " / 資料錯誤請聯繫我們 /" + data.statusText);
+		}
+
+
+	});
+
+}
+</script>
+
+<script src="../js.js"></script>
+
+
+<script type="text/javascript">
+
+$(window).on('scroll',function(){
+var p = $(window).scrollTop()
+for(var i = 1;i < 5;i++){
+var n = $('.dbk'+i).offset().top - $(window).height()*0.7
+if(p > n){$('.dbk'+i).addClass('anit')}else{$('.dbk'+i).removeClass('anit')
+}
+
+}
+
+})
+
+leftanimation()//假如lineleft碰到header,logoani的位置要隨時變動定在畫面上
+function leftanimation(){
+var l = $('.lineleft').offset().top - $('#header').height()
+var y = $('.logoani').position().top + $('#header').height()
+var dbk5 = $('.dbk5').offset().top - $('#header').height() - $('.logoani').position().top
+var dbk6 = $('.dbk6').offset().top - $('#header').height() - $('.logoani').position().top
+var syisdnews = $('.syisdnews').offset().top - $('#header').height() - $('.logoani').position().top
+$(window).on('scroll',function(){
+var p = $(window).scrollTop()
+
+console.log($('.logoani').position().top)
+if(p >= l){
+$('.lineleft').addClass('fixed').children('.logoani').css('top',y)
+}else{
+$('.lineleft').removeClass('fixed')
+
+}
+if(p >= l && p <= dbk5){$('.logoani img').attr('src','images/cocologo_animation.svg')}
+else if(p >= dbk5 && p <= dbk6){$('.logoani img').attr('src','cocologo_animation.svg')}
+else if(p >= dbk6 && p <= syisdnews){$('.logoani img').attr('src','images/cocologo_animation.svg')}
+else if(p >= syisdnews){$('.logoani img').attr('src','cocologo_animation.svg')}else{
+$('.logoani img').attr('src','images/cocologo_animation.png')
+}
+})
+
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "_note": "Fixed demo login accounts for teammates (docx/SPEC.md 二.2 users). The plain-text passwords are test credentials for this course project only and will be listed in README_FOR_TEAMMATE.md. simulate_data.py hashes each one separately with bcrypt; validate_data.py checks every password against its hash. Owners get stores of the given brand in the given city from the real stores (the last 'closed' of them are set CLOSED, so both states can be demoed).",
+  "accounts": [
+    {"user_id": "demo_user_1", "password": "Boba#2026u1", "role": "normal_user", "created_at": "2025-02-14T20:15:00+08:00",
+     "home_city": "台北市", "ratings": 30, "favorites": 12},
+    {"user_id": "demo_user_2", "password": "Boba#2026u2", "role": "normal_user", "created_at": "2025-08-03T12:40:00+08:00",
+     "home_city": "台中市", "ratings": 10, "favorites": 5},
+    {"user_id": "demo_user_3", "password": "Boba#2026u3", "role": "normal_user", "created_at": "2026-12-01T09:30:00+08:00",
+     "home_city": "高雄市", "ratings": 0, "favorites": 0},
+    {"user_id": "demo_owner_1", "password": "Owner#2026o1", "role": "store_owner", "created_at": "2025-01-05T10:00:00+08:00",
+     "stores": {"brand": "清心福全", "city": "台北市", "count": 3, "closed": 1}},
+    {"user_id": "demo_owner_2", "password": "Owner#2026o2", "role": "store_owner", "created_at": "2025-01-08T15:20:00+08:00",
+     "stores": {"brand": "迷客夏", "city": "台北市", "count": 1, "closed": 0}}
+  ]
+}

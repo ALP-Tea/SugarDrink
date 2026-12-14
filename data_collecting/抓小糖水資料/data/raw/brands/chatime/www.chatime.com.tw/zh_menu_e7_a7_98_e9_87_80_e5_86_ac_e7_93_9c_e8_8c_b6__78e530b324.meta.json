@@ -1,0 +1,15 @@
+{
+ "url": "https://www.chatime.com.tw/zh/menu/%e7%a7%98%e9%87%80%e5%86%ac%e7%93%9c%e8%8c%b6/",
+ "final_url": "https://www.chatime.com.tw/zh/menu/%E7%A7%98%E9%87%80%E5%86%AC%E7%93%9C%E8%8C%B6/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 130256,
+ "body_file": "zh_menu_e7_a7_98_e9_87_80_e5_86_ac_e7_93_9c_e8_8c_b6__78e530b324.html",
+ "error": "",
+ "elapsed_s": 1.38,
+ "fetched_at": "2026-12-13T01:06:05+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

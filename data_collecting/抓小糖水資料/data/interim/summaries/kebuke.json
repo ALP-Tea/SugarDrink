@@ -1,0 +1,19 @@
+{
+ "slug": "kebuke",
+ "brand_name": "可不可熟成紅茶",
+ "homepage": "https://kebuke.com/",
+ "menu_items": 40,
+ "stores": 0,
+ "menu_items_with_price": 40,
+ "menu_sources": [
+  "https://kebuke.com/menu/"
+ ],
+ "store_sources": [],
+ "issues": [
+  "stores not scraped: store finder is loaded via POST admin-ajax (no static list)"
+ ],
+ "requests": {
+  "cache_hit": 1
+ },
+ "ran_at": "2026-12-13T01:31:47+08:00"
+}

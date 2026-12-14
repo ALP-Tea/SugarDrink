@@ -53,6 +53,26 @@ def search_stores(
         cur.execute(sql, params)
         return cur.fetchall()
 
+def get_regions(conn: psycopg.Connection) -> list[dict]:
+    """回傳資料庫中所有城市及其行政區，供前端篩選下拉選單使用。"""
+    with conn.cursor() as cur:
+        cur.execute(
+            """
+            SELECT
+                city_name,
+                COALESCE(
+                    array_agg(DISTINCT district_name ORDER BY district_name)
+                        FILTER (WHERE district_name IS NOT NULL AND btrim(district_name) <> ''),
+                    '{}'
+                ) AS districts
+            FROM stores
+            WHERE city_name IS NOT NULL AND btrim(city_name) <> ''
+            GROUP BY city_name
+            ORDER BY city_name;
+            """
+        )
+        return cur.fetchall()
+
 def get_top5_by_month(conn: psycopg.Connection, year_month: str) -> list[dict]:
     with conn.cursor() as cur:
         cur.execute(
@@ -85,6 +105,9 @@ def increment_store_view(conn: psycopg.Connection, store_id: int) -> None:
         cur.execute("SELECT increment_store_view(%s);", (store_id,))
 
 def get_store_menu(conn: psycopg.Connection, store_id: int) -> list[dict]:
+    # 先在子查詢中只彙總「未刪除」的評分，再和菜單合併：
+    # 已刪除（is_deleted = TRUE）的評分不會算進平均分數與評分人數，
+    # 也避免一杯飲料屬於多個分類時，評分在分組前被重複展開。
     with conn.cursor() as cur:
         cur.execute(
             """
@@ -93,20 +116,25 @@ def get_store_menu(conn: psycopg.Connection, store_id: int) -> list[dict]:
                 p.product_name,
                 sp.sell_price,
                 sp.is_available,
-                COALESCE(
-                    array_agg(DISTINCT pc.category_name) FILTER (WHERE pc.category_name IS NOT NULL),
-                    '{}'
-                ) AS categories,
-                ROUND(AVG(pr.score), 1) AS avg_rating,
-                COUNT(DISTINCT pr.user_id) AS rating_count
+                COALESCE(c.categories, '{}') AS categories,
+                r.avg_rating,
+                COALESCE(r.rating_count, 0) AS rating_count
             FROM store_products sp
             JOIN products p ON p.product_id = sp.product_id
-            LEFT JOIN product_categories pc ON pc.product_id = p.product_id
-            LEFT JOIN product_ratings pr ON pr.store_id = sp.store_id AND pr.product_id = sp.product_id
+            LEFT JOIN LATERAL (
+                SELECT array_agg(pc.category_name ORDER BY pc.category_name) AS categories
+                FROM product_categories pc
+                WHERE pc.product_id = sp.product_id
+            ) c ON TRUE
+            LEFT JOIN (
+                SELECT product_id, ROUND(AVG(score), 1) AS avg_rating, COUNT(*) AS rating_count
+                FROM product_ratings
+                WHERE store_id = %s AND is_deleted = FALSE
+                GROUP BY product_id
+            ) r ON r.product_id = sp.product_id
             WHERE sp.store_id = %s
-            GROUP BY p.product_id, p.product_name, sp.sell_price, sp.is_available
             ORDER BY p.product_id;
             """,
-            (store_id,),
+            (store_id, store_id),
         )
         return cur.fetchall()

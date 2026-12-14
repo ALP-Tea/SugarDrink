@@ -1,0 +1,277 @@
+[
+  {
+    "table_name": "brands",
+    "constraint_name": "2200_17775_1_not_null",
+    "check_clause": "brand_name IS NOT NULL"
+  },
+  {
+    "table_name": "categories",
+    "constraint_name": "2200_17780_1_not_null",
+    "check_clause": "category_name IS NOT NULL"
+  },
+  {
+    "table_name": "categories",
+    "constraint_name": "chk_fixed_categories",
+    "check_clause": "((category_name)::text = ANY ((ARRAY['純茶'::character varying, '奶類'::character varying, '調飲'::character varying, '果茶'::character varying, '其他'::character varying])::text[]))"
+  },
+  {
+    "table_name": "cities",
+    "constraint_name": "2200_17760_1_not_null",
+    "check_clause": "city_name IS NOT NULL"
+  },
+  {
+    "table_name": "districts",
+    "constraint_name": "2200_17765_1_not_null",
+    "check_clause": "city_name IS NOT NULL"
+  },
+  {
+    "table_name": "districts",
+    "constraint_name": "2200_17765_2_not_null",
+    "check_clause": "district_name IS NOT NULL"
+  },
+  {
+    "table_name": "ip_rate_limits",
+    "constraint_name": "2200_17903_1_not_null",
+    "check_clause": "ip_address IS NOT NULL"
+  },
+  {
+    "table_name": "ip_rate_limits",
+    "constraint_name": "2200_17903_2_not_null",
+    "check_clause": "failed_attempts IS NOT NULL"
+  },
+  {
+    "table_name": "ip_rate_limits",
+    "constraint_name": "2200_17903_4_not_null",
+    "check_clause": "last_attempt_at IS NOT NULL"
+  },
+  {
+    "table_name": "product_categories",
+    "constraint_name": "2200_17826_1_not_null",
+    "check_clause": "product_id IS NOT NULL"
+  },
+  {
+    "table_name": "product_categories",
+    "constraint_name": "2200_17826_2_not_null",
+    "check_clause": "category_name IS NOT NULL"
+  },
+  {
+    "table_name": "product_categories",
+    "constraint_name": "chk_product_fixed_categories",
+    "check_clause": "((category_name)::text = ANY ((ARRAY['純茶'::character varying, '奶類'::character varying, '調飲'::character varying, '果茶'::character varying, '其他'::character varying])::text[]))"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_1_not_null",
+    "check_clause": "user_id IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_2_not_null",
+    "check_clause": "store_id IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_3_not_null",
+    "check_clause": "product_id IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_4_not_null",
+    "check_clause": "score IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_5_not_null",
+    "check_clause": "updated_at IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_7_not_null",
+    "check_clause": "is_edited IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "2200_17870_8_not_null",
+    "check_clause": "is_deleted IS NOT NULL"
+  },
+  {
+    "table_name": "product_ratings",
+    "constraint_name": "product_ratings_score_check",
+    "check_clause": "((score >= 1) AND (score <= 10))"
+  },
+  {
+    "table_name": "products",
+    "constraint_name": "2200_17813_1_not_null",
+    "check_clause": "product_id IS NOT NULL"
+  },
+  {
+    "table_name": "products",
+    "constraint_name": "2200_17813_2_not_null",
+    "check_clause": "brand_name IS NOT NULL"
+  },
+  {
+    "table_name": "products",
+    "constraint_name": "2200_17813_3_not_null",
+    "check_clause": "product_name IS NOT NULL"
+  },
+  {
+    "table_name": "products",
+    "constraint_name": "2200_17813_4_not_null",
+    "check_clause": "default_price IS NOT NULL"
+  },
+  {
+    "table_name": "products",
+    "constraint_name": "products_default_price_check",
+    "check_clause": "(default_price >= 0)"
+  },
+  {
+    "table_name": "store_monthly_views",
+    "constraint_name": "2200_17858_1_not_null",
+    "check_clause": "store_id IS NOT NULL"
+  },
+  {
+    "table_name": "store_monthly_views",
+    "constraint_name": "2200_17858_2_not_null",
+    "check_clause": "year_month IS NOT NULL"
+  },
+  {
+    "table_name": "store_monthly_views",
+    "constraint_name": "2200_17858_3_not_null",
+    "check_clause": "view_count IS NOT NULL"
+  },
+  {
+    "table_name": "store_monthly_views",
+    "constraint_name": "store_monthly_views_view_count_check",
+    "check_clause": "(view_count >= 0)"
+  },
+  {
+    "table_name": "store_products",
+    "constraint_name": "2200_17841_1_not_null",
+    "check_clause": "store_id IS NOT NULL"
+  },
+  {
+    "table_name": "store_products",
+    "constraint_name": "2200_17841_2_not_null",
+    "check_clause": "product_id IS NOT NULL"
+  },
+  {
+    "table_name": "store_products",
+    "constraint_name": "2200_17841_3_not_null",
+    "check_clause": "sell_price IS NOT NULL"
+  },
+  {
+    "table_name": "store_products",
+    "constraint_name": "2200_17841_4_not_null",
+    "check_clause": "is_available IS NOT NULL"
+  },
+  {
+    "table_name": "store_products",
+    "constraint_name": "store_products_sell_price_check",
+    "check_clause": "(sell_price >= 0)"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_1_not_null",
+    "check_clause": "store_id IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_2_not_null",
+    "check_clause": "owner_id IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_3_not_null",
+    "check_clause": "brand_name IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_4_not_null",
+    "check_clause": "city_name IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_5_not_null",
+    "check_clause": "district_name IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_6_not_null",
+    "check_clause": "store_name IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_7_not_null",
+    "check_clause": "operating_status IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_8_not_null",
+    "check_clause": "created_at IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "2200_17786_9_not_null",
+    "check_clause": "updated_at IS NOT NULL"
+  },
+  {
+    "table_name": "stores",
+    "constraint_name": "stores_operating_status_check",
+    "check_clause": "((operating_status)::text = ANY ((ARRAY['OPEN'::character varying, 'CLOSED'::character varying, 'BREAK'::character varying])::text[]))"
+  },
+  {
+    "table_name": "user_favorites",
+    "constraint_name": "2200_17887_1_not_null",
+    "check_clause": "user_id IS NOT NULL"
+  },
+  {
+    "table_name": "user_favorites",
+    "constraint_name": "2200_17887_2_not_null",
+    "check_clause": "store_id IS NOT NULL"
+  },
+  {
+    "table_name": "user_favorites",
+    "constraint_name": "2200_17887_3_not_null",
+    "check_clause": "product_id IS NOT NULL"
+  },
+  {
+    "table_name": "user_favorites",
+    "constraint_name": "2200_17887_4_not_null",
+    "check_clause": "created_at IS NOT NULL"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "2200_17746_1_not_null",
+    "check_clause": "user_id IS NOT NULL"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "2200_17746_2_not_null",
+    "check_clause": "password_hashed IS NOT NULL"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "2200_17746_4_not_null",
+    "check_clause": "role IS NOT NULL"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "2200_17746_5_not_null",
+    "check_clause": "failed_login_attempts IS NOT NULL"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "2200_17746_7_not_null",
+    "check_clause": "created_at IS NOT NULL"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "users_role_check",
+    "check_clause": "((role)::text = ANY ((ARRAY['normal_user'::character varying, 'store_owner'::character varying])::text[]))"
+  },
+  {
+    "table_name": "users",
+    "constraint_name": "users_user_id_check",
+    "check_clause": "(length(TRIM(BOTH FROM user_id)) >= 2)"
+  }
+]

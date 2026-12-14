@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+<title>Menu - CoCo Bubble Tea</title>
+<link rel='icon' href='WebFiles/573d690b-5f21-4a34-96f8-2dc2bd0b860f.svg' type='image/x-icon'>
+<meta name="description" content="Discover a diverse collection of delicious bubble tea flavors, featuring freshly-made on every drink and providing exquisite taste and satisfaction.">
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<!-- Import stylesheet -->
+<link href='css_/normalize.css' rel='stylesheet' type='text/css' /><link href='css_/BasicCssSet.css?v=1341' rel='stylesheet' type='text/css' /><link href='css_/2002111.css?v=1341' rel='stylesheet' type='text/css' /><link href='css_/Selfedit.css?v=1341' rel='stylesheet' type='text/css' />
+
+<script type="text/javascript" src="js/slick/slick.min.js"></script>
+<link rel="stylesheet" type="text/css" href="js/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="js/slick/slick-theme.css"/>
+<script src="js/jquery.easeScroll.js"></script>
+<link href="Animate.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="js/waypoints.min.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-28LPWXED62"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-28LPWXED62');
+</script>
+<style type="text/css">
+/*for products defaultimg words*/
+#defaultimg .mask{
+  max-width: 1920px;
+width:100%;
+	height:32%;
+	padding-left: 13vw;
+	bottom:45%; transform:translate(-50%, 50%);
+}
+	@media screen and (min-width:1900px){/*desktop*/
+	#defaultimg .mask{width:1900px; padding-left:260px;}
+}
+		@media screen and (max-width:1200px){/*desktop*/
+			#defaultimg .mask{
+	padding-left: clamp(16px, 1vw, 13vw);
+			}
+}
+@media screen and (max-width:767px){/*desktop*/
+	#defaultimg .mask{
+	padding-left:0;
+}
+	}
+	
+	
+	
+	
+	
+	
+
+/*products*/
+.productsintro .page{max-width:1170px; width:1170px;}
+.productsintro .flexfrm{align-content: center; margin:80px 0;}
+.productsintro .flexfrm *{transition:1s; }
+.productsintro .flexfrm:nth-of-type(1),.productsintro .flexfrm:nth-of-type(3){padding-right:5%;}
+.productsintro .flexfrm:nth-of-type(2){padding-left:5%;}
+.productsintro .flexfrm figure{position:relative;}
+.productsintro .flexfrm figure div{overflow: hidden; position:relative;}
+.productsintro .flexfrm figure img{position:absolute; top:15%; left:0;}
+.productsintro .flexfrm figure figcaption{position:absolute; color:#B34300; font-weight: 700; font-size: 45px; line-height: 220px; letter-spacing: 0.45em; text-shadow: 3px 3px 0px rgba(255, 255, 255, 0.75); top:30%; left:-1.5em; transform:translateY(-55%); transition:1s;}
+.productsintro .flexfrm:nth-of-type(3) figure figcaption{letter-spacing:.2em;}
+.productsintro .flexfrm.anit figure figcaption{line-height:35px; top:70%;}
+.productsintro .flexfrm.anit section div{top:50%;}
+.productsintro .flexfrm.anit figure img{top:0;}
+.productsintro .flexfrm figure figcaption::after{content:""; position:absolute; bottom:-.7em; left:0; width:3.3em; height:2px; background:#B34300;}
+.productsintro .flexfrm figure, .productsintro .flexfrm section{padding:20px;}
+
+.productsintro .flexfrm:nth-of-type(2) figure figcaption{left:auto; right:-1.5em;}
+.productsintro .flexfrm:nth-of-type(2) figure figcaption::after{left:auto; right:0;}
+.productsintro .flexfrm section div{width:125%; z-index: 2; position:relative; right:20%; top:40%; transform:translateY(-60%); transition-delay: .2s; animation-delay: .2s;}
+.productsintro .flexfrm:nth-of-type(2) section div{right:0;}
+.productsintro .flexfrm section h2{text-align:right; color:#B34300; font-weight: 700; font-size: 18px; line-height: 22px; letter-spacing: 0.1em; padding-left:30px; padding-right:30px;}
+.productsintro .flexfrm:nth-of-type(2) section h2{text-align:left;}
+.productsintro .flexfrm section p{font-size:12px; font-weight:500; line-height:25px; padding:20px 30px; background:#fff;}
+.prolist{background:#fff;}
+.prolist .subtoggle{padding:0;}
+.prolist .subnav ul li{border:none; padding:1em 1em 1em 28px;}
+.prolist .subnav ul li a{display:inline-block; padding:0; font-size:16px; color:#333; font-weight: 400; position:relative;}
+.prolist .subnav ul li a:hover{color:#B34300;}
+.prolist .subnav ul li a.hit{background:none; border-bottom:1px solid #B34300; color:#B34300;}
+.prolist .subnav ul li a.hit::before{content:""; display:block; width:22px; height:53px; background:url("../images/cup.png") no-repeat center; position:absolute; left:-28px; bottom:-3px;}
+.prolist .hitname{width:100%; font-weight:700; color:#B34300; font-size:16px; padding:1em 1em 1em 28px; position:relative; display: block;}
+
+.prolist .list h3.subject{font-weight: 600; font-size: 16px; line-height: 30px; color:#000;}
+.prolist .list .innerhtml{font-size:12px; font-weight: 500; line-height:20px; color:#000;}
+@media screen and (max-width:1199px){/*desktop-small pad*/
+.productsintro .flexfrm:nth-of-type(1),.productsintro .flexfrm:nth-of-type(3){padding-right:0%;}
+.productsintro .flexfrm:nth-of-type(2),.productsintro .flexfrm:nth-of-type(2){padding-left:0%;}
+.productsintro .page{max-width:100%; width:100%;}
+.productsintro .flexfrm section div{right:20%;}
+.productsintro .flexfrm:nth-of-type(2) figure figcaption{left:auto; right:0;}
+.productsintro .flexfrm figure figcaption{font-size:30px; left:0; letter-spacing: 0.2em;}
+.productsintro .flexfrm:nth-of-type(1) figure figcaption,.productsintro .flexfrm:nth-of-type(2) figure figcaption,.productsintro .flexfrm:nth-of-type(3) figure figcaption{letter-spacing: 0.2em;}
+}
+@media screen and (max-width:1024px){/*desktop-small pad*/
+.productsintro .flexfrm{margin:50px 0;}
+.productsintro .flexfrm section h2{letter-spacing: 0;}
+.productsintro .flexfrm section div{width:130%; right:30%;}
+
+.productsintro .flexfrm section p{line-height:21px;}
+.productsintro .flexfrm.anit figure figcaption{line-height:35px; top:60%;}
+
+.productsintro .flexfrm:nth-of-type(3) figure figcaption{letter-spacing:.1em;}
+}
+@media screen and (max-width:767px){/*phone*/
+#defaultimg .mask{bottom:auto; transform:translate(-50%, 0%);}
+
+.aside{position:relative; height:50px; z-index: 199;}
+.aside .side{position:absolute; top:0; left:0; padding:0;}
+.aside.fixed{position:fixed; z-index: 200; left:0; width:100%; padding:0; margin:0;}
+.productsintro .page{padding:0 8%;}
+.productsintro, .productsintro .flexfrm section h2,.productsintro .flexfrm figure figcaption,.productsintro .flexfrm:nth-of-type(2) section h2{text-align:center; padding-left:0; padding-right:0;}
+.productsintro .flexfrm figure figcaption{position:relative; width:auto; display:inline-block; top:0; left:0; transform:translateY(0); font-size:30px; padding-top:20px;}
+
+.productsintro .flexfrm:nth-of-type(2) figure figcaption{right:0;}
+.productsintro .flexfrm figure figcaption::after{width:100%; bottom:0;}
+
+.productsintro .flexfrm{flex-direction: column; margin:10px 0;}
+.productsintro .flexfrm figure, .productsintro .flexfrm section{padding:0px;}
+.productsintro .flexfrm section div{width:100%; top:50%; left:0 !important; right:0 !important; transform:translateY(0);}
+.productsintro .flexfrm section h2{font-size:16px; letter-spacing: .1em;}
+.productsintro .flexfrm:nth-of-type(2){flex-direction: column-reverse;}
+.productsintro .flexfrm figure figcaption{line-height:35px; top:70%;}
+
+.productsintro .flexfrm figure img{top:0;}
+.prolist #submenu{border:none; border-bottom:2px solid #B34300; box-shadow:none; border-radius:0;}
+.prolist .subtoggle span{background:none; border:2px solid #B34300; border-top:none; border-left:none;}
+}
+</style>
+<script>history.pushState(null, null, '/Products?c=0#anchor');</script>
+<link rel="canonical" href="https://www.coco-tea.com/Products">
+
+</head>
+
+<body>
+<!--header -->
+<header>
+
+
+ <script language="javascript" type="text/javascript">
+        function chk1(){
+			var re = /^[\w\u4e00-\u9fa5]+$/gi;
+
+			if (document.getElementById("search").value==''){
+				alert('請填寫搜尋關鍵字!')
+				document.getElementById("search").focus()
+			}
+            //else if (!re.test(document.getElementById("search").value)){
+            //    alert('請勿輸入特殊字元!');
+            //    document.getElementById("search").focus();
+            //}
+			else{
+			SearchForm.submit();
+			}
+        }
+
+
+    </script> 
+
+
+
+
+	
+<div id="header" role="banner">
+  <div class="page">
+
+    <div class="logo"><a href='https://www.coco-tea.com' aria-label='CoCo Bubble Tea - Go to homepage'><img src='WebFiles/c0c3cbbb-24d3-44c6-9375-d7a819dd24c6.png' alt='CoCo Bubble Tea' style='width:136px; height:auto;'></a><div class="menu toggle hide-d hide-ds hide-p" role="button" aria-label="Open navigation menu" tabindex="0" aria-expanded="false"><div></div></div></div>
+      <div class="nav" role="navigation" aria-label="Main navigation">
+
+	  <ul class="syisnav">
+		 <li><a target='_self' href='About'>CoCo Story</a></li><li><a target='_self' href='Products'>Products</a></li><li><a target='_self' href='News'>News</a></li><li><a target='_self' href='Stores'>Store</a></li><li><a target='_self' href='Franchise'>Franchise</a></li><li><a target='_self' href='Contact'>Contact</a></li>
+
+      </ul>
+	  <div class="syistop" style="display: none;"><form id="SearchForm" action="Product_SearchResult.aspx" method="get" onSubmit="chk1();return false;" aria-label="Site search"><div class="searcharea"><input placeholder="SEARCH" type="text" name="search" id="search" value="" aria-label="Search keywords">
+		  <button type="button" onClick="chk1();" aria-label="Submit search" style="background:none;border:none;padding:0;cursor:pointer;"><img src="../images/icon-search.png" width="24" height="24" alt=""/></button></div></form></div>
+  </div>
+
+	</div></div>
+
+
+
+</header>
+<!--defaultimg -->
+<div id="defaultimg"><div class='page banner'><img src='Webfiles/bab397fb-c72f-44aa-95ee-1d0a4626a92e.jpg' class='rwdimg hide-m' alt=''/><img src='Webfiles/dc0f21c6-0d36-486e-a300-38b1d88fa448.jpg' class='rwdimg hide-d hide-ds hide-p' alt=''/></div>
+<div class='mask'><h1>SEASONAL <br/>RECOMMENDATION</h1></div>
+</div>
+<!--content -->
+<div class="col-12 content productsintro"><div class="page">
+<div class="col-12 flexfrm aniblk1"><figure class="col-12"><div><img src="images/Products-1.jpg" class="rwdimg" alt="CoCo bobarista crafting bubble tea with expertise"/></div><figcaption aria-hidden="true">CRAFT</figcaption></figure><section class="col-12"><div><h2>CRAFTSMANSHIP AND EXPERTISE</h2><p>CoCo's bobaristas are highly skilled professionals with a deep understanding of various types of tea, ingredients, and techniques. They are dedicated to crafting each drink to perfection with a focus on quality and consistency. CoCo's bobaristas are passionate about using their expertise to create delicious and high-quality beverages while providing exceptional customer service, making every visit to CoCo an enjoyable experience.</p></div></section>
+</div>
+<div class="col-12 flexfrm aniblk2"><section class="col-12"><div><h2>INNOVATION AND CREATIVITY</h2><p>CoCo's Mixology Lab is a hub of innovation, constantly experimenting with new flavors and ingredients to create unique and exciting drinks. With an expert understanding of the principles of mixology, including the balance of flavors and textures, CoCo’s mixology lab creates custom drinks tailored to each customer's preferences. CoCo's commitment to creativity and innovation drives our exploration of new flavor combinations and use of unique ingredients, ensuring that our beverages remain at the forefront of the industry.</p></div></section><figure class="col-12"><div><img src="images/Products-2.jpg" class="rwdimg" alt="CoCo Mixology Lab creating innovative bubble tea flavors"/></div><figcaption aria-hidden="true">MIXOLOGY</figcaption></figure>
+</div>
+<div class="col-12 flexfrm aniblk3"><figure class="col-12"><div><img src="images/Products-3.jpg" class="rwdimg" alt="Fresh quality ingredients sourced for CoCo bubble tea"/></div><figcaption aria-hidden="true">INGREDIENTS</figcaption></figure><section class="col-12"><div><h2>QUALITY INGREDIENTS AND SOURCING</h2><p>CoCo takes pride in sourcing only the finest quality ingredients from around the world, while also supporting local communities through responsible sourcing practices. Every drink crafted by CoCo uses only the freshest and most flavorful ingredients, ensuring an exceptional bubble tea experience for our customers. With a strong commitment to sustainability and responsible sourcing, CoCo prioritizes the environment while providing exceptional quality and taste.</p></div></section>
+</div>
+</div></div>
+<div class='col-12' id='anchor'></div><div class='col-12 content prolist' id='problk'><div class='page'><h2 class='dtit anchor' >SIGNATURE DRINKS</h2><aside class='aside'><div class='col-3 col-p4 col-m12 side '>
+
+<!--side content default start -->
+<div id='submenu'><div class='subtoggle hide-d hide-ds hide-p'><a class='hitname'>Fresh Tea<span></span></a></div><span class='subnav' style=' width:100%; height:auto; float:left;'><ul><li><a href='Products.aspx?c=99&CatID=11111111-0000-0000-0000-000000000000#anchor'>Recommend</a></li><li><a href='Products.aspx?c=0&CatID=58409539-5144-4a1d-9d13-963af6e10caf#anchor' class='hit'>Fresh Tea</a><ul><li><a href='Products_detail.aspx?CatID=58409539-5144-4a1d-9d13-963af6e10caf&ID=f2c4210c-ff17-4bd4-a392-4d47c8d9997d'>Black Tea</a></li><li><a href='Products_detail.aspx?CatID=58409539-5144-4a1d-9d13-963af6e10caf&ID=cb1bb32b-fce9-4f2b-a58a-b721a930f71d'>Green Tea</a></li><li><a href='Products_detail.aspx?CatID=58409539-5144-4a1d-9d13-963af6e10caf&ID=35e0ab41-1bc0-4d61-8014-31853d590f38'>Roasted Tea</a></li></ul></li><li><a href='Products.aspx?c=1&CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e#anchor'>Milk Tea</a><ul><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=f1c10881-b1b7-40d7-8c38-777159e16d63'>Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=db0ce393-1a63-48af-b398-9558c78c8cc5'>Roasted Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=683acf59-0904-4306-8f3f-21798f60a2bf'>Jasmine Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=a61d8ef4-727a-4770-b897-e1630e8350ca'>Taro Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=551e5913-5a02-403a-a63a-61c10307ff5f'>Caramel Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=b53950f2-40b7-4069-b987-943521e660c7'>Japanese Matcha Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=25b9b199-1423-4fdf-9760-4b5cc6837436'>Taro Milk Tea with Sago</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=12a286c9-f392-4af1-b4a3-af7a8401ade6'>Two Ladies</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=68e919a4-8508-4602-810f-4cb44167c45c'>Panda Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=667d4b4a-4665-464e-8c30-00fcaede3080'>Fresh Taro Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=44e1af6d-0205-4bb6-ac2b-162649c39882'>Pearl Milk Tea</a></li><li><a href='Products_detail.aspx?CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e&ID=8cf7afbc-1aba-4048-8090-d265febcce61'>3 Guys</a></li></ul></li><li><a href='Products.aspx?c=2&CatID=4db1debe-b90c-4502-b995-0fd7e74504f3#anchor'>Macchiato</a><ul><li><a href='Products_detail.aspx?CatID=4db1debe-b90c-4502-b995-0fd7e74504f3&ID=f1446d80-754c-414c-97fe-5d42f4148896'>Black Tea Macchiato</a></li><li><a href='Products_detail.aspx?CatID=4db1debe-b90c-4502-b995-0fd7e74504f3&ID=410eafbf-01e1-44d3-9686-cdbf2c3e6c69'>Green Tea Macchiato</a></li><li><a href='Products_detail.aspx?CatID=4db1debe-b90c-4502-b995-0fd7e74504f3&ID=7394bfe2-7109-45af-a4aa-7c224a637e56'>Matcha Macchiato</a></li><li><a href='Products_detail.aspx?CatID=4db1debe-b90c-4502-b995-0fd7e74504f3&ID=6253df90-159e-478a-8d26-8275ff0cfd9d'>Strawberry Black Tea Macchiato</a></li><li><a href='Products_detail.aspx?CatID=4db1debe-b90c-4502-b995-0fd7e74504f3&ID=5090246b-bf40-40ed-a5b9-481790e00c1f'>Chocolate Macchiato</a></li></ul></li><li><a href='Products.aspx?c=3&CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9#anchor'>Fresh Milk</a><ul><li><a href='Products_detail.aspx?CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9&ID=413807c0-743a-4a09-8adc-70d91fbbfb00'>Fresh Taro with Milk</a></li><li><a href='Products_detail.aspx?CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9&ID=8e101c04-1e09-4dbc-92d3-26a6a522ec2a'>Brown Sugar Pearl Latte</a></li><li><a href='Products_detail.aspx?CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9&ID=ceb44177-c365-476c-8162-ef2b009e58fd'>3 Guys with Milk</a></li><li><a href='Products_detail.aspx?CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9&ID=4a2bd193-a3ab-4496-abca-f547d51a0287'>Strawberry Latte</a></li><li><a href='Products_detail.aspx?CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9&ID=e7c69533-f64a-4e12-982f-7cda143695e8'>Matcha Latte</a></li></ul></li><li><a href='Products.aspx?c=4&CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f#anchor'>Chocolate</a><ul><li><a href='Products_detail.aspx?CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f&ID=68ce94a0-6bc6-48cb-90de-3cd346c2bbe1'>Chocolate</a></li><li><a href='Products_detail.aspx?CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f&ID=b9e4a971-3b29-45c1-a63a-bd86c603393f'>Two Ladies Chocolate</a></li><li><a href='Products_detail.aspx?CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f&ID=d9b4c5da-b925-48fa-884a-4e4bbd161aff'>Oreo Chocolate</a></li><li><a href='Products_detail.aspx?CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f&ID=f44d7395-2630-4075-b7d6-0ef42dd76782'>CoCo Dinosaur</a></li><li><a href='Products_detail.aspx?CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f&ID=fb95c3e5-3bc0-4253-90b4-5079e1e3a581'>Oreo Caramel Chocolate</a></li></ul></li><li><a href='Products.aspx?c=5&CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398#anchor'>Fruit Tea</a><ul><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=654ab0cf-6caf-4117-995d-e7604fb1088f'>Mango Green Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=54b5c55c-a8ff-49dc-a61d-8e04ea6bb7ff'>Passion Fruit Black Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=ff6afc25-fad5-46ba-8003-5b85908a2ddc'>Passion Fruit Green Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=2cd3eac0-9a97-4bf4-a5ce-c08ac106c53d'>Fresh Lemon Green Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=7f92da14-802d-45e7-a4ff-bd05bd8b4c0f'>Fresh Lemon Black Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=9bdb1dd4-50e5-4b48-822f-19e39b6362bc'>Lemon King</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=d3c5636c-7073-4ac1-9716-37163eac06fe'>Fresh Orange Green Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=b2dd86f8-d972-4afb-a3ab-3a6fd6e37ce9'>Fresh Grapefruit Green Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=e95ea757-5de3-46c7-aa79-0dab65c0a06a'>Grapefruit Orange Green Tea with Jelly</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=54b59fa6-e6ef-4c89-a478-6b05e9713799'>Strawberry Black Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=9abd0066-1dee-4624-a704-2848f6e40bd7'>Bubble Gaga</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=d9146fba-3d2e-4d8d-b211-c14f2143a5fe'>Peach Iced Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=75d7b559-4031-4d25-8f98-3c311213179f'>Lychee Green Tea</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=bee4615a-db07-4a37-9042-29167d86d783'>Passion Fruit Lemon Tea with Honey Jelly</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=3830fd93-e818-45af-aa4c-24a4fcb91d64'>Chunky Mango Pomelo Sago</a></li><li><a href='Products_detail.aspx?CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398&ID=b5af360b-51da-4a27-99e1-2f64db30948f'>Chunky Mango Green Tea</a></li></ul></li><li><a href='Products.aspx?c=6&CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf#anchor'>Yakult</a><ul><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=97da09e6-a0ab-4a76-840e-3bd8048264f7'>Chunky Mango Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=57502cdc-750b-40b2-99f0-94e3a5c75505'>Mango Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=58f89bd7-035c-4fbd-824f-ed92c39831c6'>Lychee Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=9de427d0-fd05-4d09-8710-8622888dfb99'>Grapefruit Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=4468bf16-b5ce-4bb7-9c7d-f90c1b7b1ffa'>Lemon Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=9c4304b9-d705-4625-b23c-b1b2a3836c80'>Peach Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=ecd577d2-1da3-40e4-b2b0-5f29af173eb2'>Green Tea Yakult</a></li><li><a href='Products_detail.aspx?CatID=8cec8db7-54a8-43cd-a8bc-e3578454ccdf&ID=d19cbe64-2b79-4018-ae46-0d1545cf0ddf'>Fresh Orange Yakult</a></li></ul></li><li><a href='Products.aspx?c=7&CatID=2b4f05bd-45fc-4926-b989-38d77264f110#anchor'>Slush & Smoothie</a><ul><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=912de393-551c-4a19-8c6b-87f615ff3729'>Avocado Pudding Smoothie</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=b60494a5-41ca-465d-8689-c997f358598c'>Dragon Fruit Yogurt</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=77e32401-e04f-48bc-b6af-f3641ee15238'>Passion Fruit Slush with Honey Jelly</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=f3f81e72-6fef-4b0e-8bf2-af859868e5f1'>White Grape Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=5593f3a8-19e9-4b41-81de-b83608d1861c'>Chunky Mango Dream</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=4a0af3cc-83fa-4c28-b00d-b5379c647bdc'>Lychee Rose</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=c8620c5e-c03d-4038-a4ca-c2daece7a220'>Passion Fruit & Mango Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=488042f1-3465-4648-861e-cfbce821179d'>Taro Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=9962cc04-4359-41be-97b7-50545513044e'>Chocolate Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=f0fe592e-eccf-4a21-a349-b1e3fa5aa9b0'>Mango Fresh Milk Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=8930cf5d-5edb-4b31-baee-b313e986c11f'>Mango Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=50098c46-17cb-431d-b2a4-820d1a1a2810'>Matcha Slush Macchiato</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=c01ed865-ac2b-4ce5-b33d-251b462a5cf1'>Strawberry Slush</a></li><li><a href='Products_detail.aspx?CatID=2b4f05bd-45fc-4926-b989-38d77264f110&ID=7341dc0e-4909-431c-9fbd-16f4b2a3e926'>Brown Sugar Pearl Matcha Smoothie with Macchiato</a></li></ul></li><li><a href='Products.aspx?c=8&CatID=0557df2c-1627-4c53-9510-d59dd98f0431#anchor'>Popping Series</a><ul><li><a href='Products_detail.aspx?CatID=0557df2c-1627-4c53-9510-d59dd98f0431&ID=209993b5-275b-4aa4-9286-a994cb7ba7a8'>Popping Blue Moon</a></li><li><a href='Products_detail.aspx?CatID=0557df2c-1627-4c53-9510-d59dd98f0431&ID=f73a3108-9fa1-414f-a99d-655138f8c4bf'>Popping Mars</a></li></ul></li></ul></span></div>
+<!--side content default end -->
+</div></aside><main><div class='col-9 col-p8 col-m12 main '>
+<!--內容頁start -->
+
+<div class='col-4 col-m6 list '><a class='frm' ><figure style='background:#e5ede7;'><img src='WebFiles/37e3ceb1-12ff-43ea-a937-465b320f69dc.png?v=2608131' class='rwdimg' alt=''></figure><section><h3 class='subject'>Black Tea</h3><div class='innerhtml'><span style="white-space:pre-wrap;">Classic Black Tea with Strong and Bold Taste</span></div></section></a></div><div class='col-4 col-m6 list '><a class='frm' ><figure style='background:#F6DBA6;'><img src='WebFiles/e611fd28-1774-4667-a8d8-812e95701ba8.png?v=2608131' class='rwdimg' alt=''></figure><section><h3 class='subject'>Green Tea</h3><div class='innerhtml'><span style="white-space:pre-wrap;">Classic Green Tea with Flowery Aroma</span></div></section></a></div><div class='col-12 hide-d hide-ds hide-p'></div><div class='col-4 col-m6 list '><a class='frm' ><figure style='background:#F1D8D8;'><img src='WebFiles/ea9457cb-36b1-4111-a459-4d458ed72018.png?v=2608131' class='rwdimg' alt=''></figure><section><h3 class='subject'>Roasted Tea</h3><div class='innerhtml'><span style="white-space:pre-wrap;">Premium Tea Enriched with Roasted Aroma</span></div></section></a></div><div class='col-12 hide-m'></div>
+  
+<!--內容頁end -->
+</main>
+</div>
+</div>
+<div class="col-12 content ig" style="overflow: hidden;" id="ig"><div class="page">
+
+<div class="wfrm">
+<h2 class="dtit">FOLLOW US ON INSTAGRAM</h2>
+<div role="link" tabindex="0" aria-label="Visit CoCo Bubble Tea on Instagram (opens in new tab)" onClick="window.open('https://www.instagram.com/cocobubbletea.official/')" onKeyDown="if(event.key==='Enter'||event.key===' '){window.open('https://www.instagram.com/cocobubbletea.official/')}" style="cursor:pointer;"><img src="images/dbk6-06.jpg?v=2608132" alt="" aria-hidden="true"/><div class="more"><p aria-hidden="true"><img src="images/icon-ig.png?v=2608132" width="23" height="23" alt="" style="width:23px; height:23px; vertical-align: middle; margin-right:5px;" />TAG US WITH #CoCoBubbleTea</p></div>
+<div class="ll"><img src="images/dbk6-01.jpg?v=2608132" alt=""/><img src="images/dbk6-05.jpg?v=2608132" alt=""/></div>
+<div class="rr hide-m"><img src="images/dbk6-07.jpg?v=2608132" alt=""/></div>
+<div class="tt"><img src="images/dbk6-02.jpg?v=2608132" alt=""/><img src="images/dbk6-03.jpg?v=2608132" alt="" class="hide-m"/><img src="images/dbk6-04.jpg?v=2608132" alt="" class="hide-m"/></div>
+
+</div>
+
+</div>
+
+
+<style type="text/css">
+.wfrm{position:relative; height:760px; min-height:760px;}
+.wfrm div{position:absolute; width:40%; left:33%; top:40%; line-height: 0;}
+.wfrm div img{position:relative; width:100%; height:auto;}
+.wfrm div > div{transform:translate(0,0);}
+.wfrm div > div.ll{width:76%; height:auto; left:-76%; top:-30%; text-align: right;}
+.wfrm div > div.rr{width:70%; height:auto; left:100%; top:0;}
+.wfrm div > div.tt{width:120%; height:auto; left:0; top:-40%; text-align: left;}
+.wfrm div > div.tt img{width:33%; display:inline-block;}
+.wfrm div > div.ll img:nth-of-type(2){width:60%; height:auto;}
+.wfrm .more{position:absolute; top:calc(100% + 1em); left:0; height:2em; width:100%; text-align: center; font-weight:700; letter-spacing:3px;}
+@media screen and (max-width:1199px){
+.wfrm{width:100%; max-width:100%;}
+.wfrm div{width:40%; left:30%;}
+}
+@media screen and (max-width:960px){
+.wfrm{height:600px; min-height:600px;}
+}
+@media screen and (max-width:767px){/*phone*/
+.wfrm{position:relative; padding-top:0px; width:100%; max-width:100%; height:600px; min-height:600px;}
+.wfrm div{position:absolute; width:50%; left:47%; top:40%; line-height: 0;}
+.wfrm div > div.tt{width:250%; top:-81%;}
+.wfrm div > div.ll img:nth-of-type(2){width:80%; height:auto;}
+.wfrm div > div.ll{top:-50%; width:90%; left:-90%;}
+.News .btnmore{text-align:center !important;}
+.wfrm .more{position:absolute; top:calc(100% + 5em); left:-70%; height:2em; width:160%; text-align: center; font-weight:700; letter-spacing:3px;}
+
+</style>
+
+</div></div>
+<div class="col-12 content News" style="border-top:1px solid #ccc;"><div class="page">
+
+<h2 class="dtit">GLOBAL NEWS</h2>
+
+<div class='col-12 newsblock'><div class='list'><a class='frm' href='News_detail.aspx?ID=c3ed6e4c-003e-4d0e-a0af-c5bcc9864366'><figure><img src='WebFiles/c122d275-0b23-423b-b7b5-bb072f763c69.jpg' class='rwdimg' alt=''></figure><section><div class='date'>COCO NEWS</div><h3 class='subject'>CoCo Fresh Tea & Juice Wins World Branding Awards for Exceptional Quality and Innovation</h3><p class='more'><span aria-hidden='true'> READ MORE</span></p></section></a></div><div class='list'><a class='frm' href='News_detail.aspx?ID=820b8519-95b9-4ba5-865d-f6068c54a383'><figure><img src='WebFiles/6313dfcb-523d-4c63-82c9-5edfb11a1504.jpg' class='rwdimg' alt=''></figure><section><div class='date'>COCO CARE</div><h3 class='subject'>CoCo Fresh Tea & Juice 's Commitment to Sustainability and Social Responsibility</h3><p class='more'><span aria-hidden='true'> READ MORE</span></p></section></a></div></div><div class='col-12 btnmore' style='text-align:right; margin-top:20px;'><a href='Coco-news' title='See more CoCo news articles'>SEE MORE ARTICLES<span class='arr' aria-hidden='true'>➝</span></a></div>
+
+<script type="text/javascript">
+
+
+$('.newsblock').on('init reInit afterChange setPosition', function() {
+  $(this).find('[aria-describedby]').removeAttr('aria-describedby');
+}).slick({
+  dots: false,
+  autoplay:true,
+  infinite: true,
+  speed: 1000,
+  slidesToShow: 3,
+  slidesToScroll: 1,
+  adaptiveHeight: true,
+  arrows:false,
+  fade:false,
+  arrows:false,
+  prevArrow: '<button type="image" data-role="none" style="background:none; border-radius:100%; position:absolute; top:50%; left:-20px; z-index:200; transform: translateY(-50%); width:50px; height:50px; display:inline-block; border:none;"><div style="width:20px; height:20px; transform:rotate(45deg); border:1px solid #666; border-right:0; border-top:0;"></div></button>',
+  nextArrow: '<button type="image" data-role="none" style="background:none; border-radius:100%; position:absolute; top:50%; right:-35px; z-index:200; transform:translateY(-50%); width:50px; height:50px; display:inline-block; border:none;"><div style="width:20px; height:20px; transform:rotate(45deg); border:1px solid #666; border-left:0; border-bottom:0;"></div></button>',
+  responsive: [
+    {
+      breakpoint: 767,
+      settings: {
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        infinite: true,
+        arrows:true,
+      }
+    },
+    
+    // You can unslick at a given breakpoint now by adding:
+    // settings: "unslick"
+    // instead of a settings object
+  ]
+});
+</script>
+
+
+</div></div>
+<!--footer -->
+
+
+<footer id="footer" role="contentinfo">
+<div class="page">
+<div class="flexfrm">
+<div class="ll">
+  <a href="https://www.coco-tea.com" title="Go to CoCo Bubble Tea homepage"><img src="../images/footer-logo-0731.png?v=07313" class="rwdimgmax" style="vertical-align: middle; width:136px; height:auto;" alt="CoCo Bubble Tea - Go to homepage"/></a></div>
+<ul class="navb"><li><a href="Accessibility">ACCESSIBILITY</a></li><li><a href="Privacy">PRIVACY POLICY</a></li><li><a href="Terms">TERMS OF USE</a></li></ul>
+<div class="rr">
+	<a href="https://www.instagram.com/cocobubbletea.official/" target="_blank" title="CoCo Bubble Tea on Instagram (opens in new tab)"><img src="../images/icon-ig-w.png" width="38" height="36" alt="Instagram"/></a><a href="https://www.facebook.com/official.cocotea" target="_blank" title="CoCo Bubble Tea on Facebook (opens in new tab)"><img src="../images/icon-fb.png" width="38" height="36" alt="Facebook"/></a><a href="https://www.tiktok.com/@cocobubbletea.official" target="_blank" title="CoCo Bubble Tea on TikTok (opens in new tab)"><img src="../images/icon-tik.png" width="38" height="36" alt="TikTok"/></a>
+  <a href="https://twitter.com/cocoteaofficial" target="_blank" title="CoCo Bubble Tea on Twitter (opens in new tab)"><img src="../images/icon-tw.png" width="38" height="36" alt="Twitter"/></a></div>
+</div>
+</div>
+
+
+</footer>
+<div id="Bottom_privicy" class="privicy" style="display:block;"><div class="page"><div class="blk"><p>This website uses cookies to ensure that you have the best experience on our website. CoCo Bubble Tea and our partners utilise cookies on this site for various purposes. By using this site, you consent to the use of cookies. For more information, please refer to our <a href="Privacy">Privacy Policy</a>.</p>    
+<div class="cross" onClick="agreeCookies()" role="button" aria-label="Close cookie notice" tabindex="0" title="Close">✕</div></div></div></div>
+<script type="text/javascript">
+function agreeCookies()
+{	
+	//呼叫webservice回傳資料
+	$.ajax({
+		type: "GET",
+		contentType: "application/json; charset=utf-8",
+		url: "/ws_files/WebService_cookie.aspx",
+		dataType: "jsonp",
+		data: { "chk": 1 },
+		success: function (data) {
+			
+            //alert(data.chk);
+			$(".privicy").hide();
+		   
+		},
+		error: function (data) {
+			//alert("0");
+			//$("#show").html(data.status + " / 資料錯誤請聯繫我們 /" + data.statusText);
+		}
+
+
+	});
+
+}
+</script>
+
+<script src="../js.js"></script>
+
+<script type="text/javascript">
+procatfix()
+prointroani()
+$(window).on('resize',prointroani)
+$(window).on('resize',procatfix)
+$(window).on('load',function(){
+var URLstr = window.location.hash
+console.log(URLstr)
+var anchor = $('#anchor').position().top
+
+if(URLstr == '#anchor'){
+$('body,html').stop(true,false).animate({scrollTop:anchor}, 1200)
+}
+})
+
+
+function procatfix(){
+
+
+$(window).on('scroll', function(){
+var ig = $('.ig').offset().top
+var l = $('#anchor').offset().top
+var w = $(window).scrollTop()
+//console.log(w,l)
+if(w > l){$('.aside').addClass('fixed').css('top',$('#header').height())}
+if(w > ig || w < l){$('.aside').removeClass('fixed').removeAttr('style')}
+})
+}
+function prointroani(){
+$('.flexfrm figure div').each(function(){
+$(this).height($('.flexfrm figure div img').width()*0.75)
+console.log($('.flexfrm figure div img').width())
+})
+var w
+var p = $(window).height()*0.7
+var n = $('.aniblk1').offset().top - $(window).height()*0.7
+
+if(p > n){$('.aniblk1').addClass('anit')}else{$('.aniblk1').removeClass('anit')}
+$(window).on('scroll', function(){
+w = $(window).scrollTop()
+for(var i = 1;i < 4;i++){
+n = $('.aniblk'+i).offset().top - $(window).height()*0.7
+if(w > n){$('.aniblk'+i).addClass('anit')}else{$('.aniblk'+i).removeClass('anit')}
+}
+
+})
+}
+
+</script>
+</body>
+</html>

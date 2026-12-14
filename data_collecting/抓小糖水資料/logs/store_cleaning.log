@@ -1,0 +1,362 @@
+# store cleaning log -- 353 entries
+#   district_from_store_name: 1
+#   district_inferred_from_road: 7
+#   exclude_brand: 2
+#   merge_duplicate: 1
+#   page_status: 3
+#   rename_duplicate_name: 312
+#   resolved_via_note: 1
+#   unresolved: 26
+[exclude_brand] Mr. Wish | www.mr-wish.com 的 robots.txt 明確禁止 Anthropic AI 代理（anthropic-ai, claude-web, claudebot）；本專案爬蟲雖符合 User-agent: * 規則，但由 AI 助理操作，預設不採用（可在 src/config/source_policy.json 開啟）
+[exclude_brand] 鮮茶道 | www.presotea.com 的 robots.txt 明確禁止 Anthropic AI 代理（anthropic-ai, claude-web, claudebot）；本專案爬蟲雖符合 User-agent: * 規則，但由 AI 助理操作，預設不採用（可在 src/config/source_policy.json 開啟）
+[resolved_via_note] 清心福全 | 條通店 | '長安東路一段53巷19號1樓' + heading '台北市中山區' -> 台北市中山區長安東路一段53巷19號1樓
+[merge_duplicate] 迷客夏 | '桃園中正店' == '桃園桃鶯店' @ 桃園市桃園區桃鶯路349號
+[page_status] 茶湯會 | 【整修中】彰化中正店 | page says: 整修中
+[page_status] 烏弄 | 板橋府中店 | page says: 裝修
+[page_status] 烏弄 | 橋頭隆豐店 | page says: 整修中
+[district_inferred_from_road] 珍煮丹 | 新竹清大店 | '新竹市建功一路45-3號' -> 新竹市東區建功一路45-3號 (3 other store(s) on 建功一路)
+[district_inferred_from_road] COMEBUY | 台北德行東 | '台北市天母區德行東路250號' -> 台北市士林區德行東路250號 (4 other store(s) on 德行東路)
+[district_inferred_from_road] COMEBUY | 台北西松 | '台北市南京東路五段123巷2弄1-1號' -> 台北市松山區南京東路五段123巷2弄1-1號 (6 other store(s) on 南京東路五段)
+[district_inferred_from_road] 烏弄 | 台北西湖店 | '台北市內湖路一段285巷27弄2號1樓' -> 台北市內湖區內湖路一段285巷27弄2號1樓 (13 other store(s) on 內湖路一段)
+[district_inferred_from_road] 先喝道 | 新竹竹科光復店 | '新竹市光復路一段364號' -> 新竹市東區光復路一段364號 (3 other store(s) on 光復路一段)
+[district_inferred_from_road] 先喝道 | 嘉義友愛店 | '嘉義市友愛路215號' -> 嘉義市西區友愛路215號 (3 other store(s) on 友愛路)
+[district_inferred_from_road] 青山 | 台北伊通店 | '台北市伊通街68-2號' -> 台北市中山區伊通街68-2號 (3 other store(s) on 伊通街)
+[district_from_store_name] 上宇林 | 新竹東區林森店 | '新竹市林森路22號' -> 新竹市東區林森路22號
+[unresolved] 迷客夏 | 新竹關新店 | '新竹市關新二街51號' -> city found but district not in districts.csv; road '關新二街' not seen in other stores of 新竹市
+[unresolved] 麻古茶坊 | 嘉義秀泰店 | '嘉義市文化路291號' -> city found but district not in districts.csv; road '文化路' seen in {'西區': 1, '東區': 4}
+[unresolved] 珍煮丹 | 台北合江店 | '台北市合江街152號一樓' -> city found but district not in districts.csv; road '合江街' not seen in other stores of 台北市
+[unresolved] COMEBUY | 台北光華 | '台北市市民大道三段8號' -> city found but district not in districts.csv; road '市民大道三段' seen in {'大安區': 1}
+[unresolved] 烏弄 | 新竹金山店 | '新竹市金山九街52號' -> city found but district not in districts.csv; road '金山九街' not seen in other stores of 新竹市
+[unresolved] TEA TOP第一味 | Spring Store | '453 Sawdust Rd #102, Spring, TX 77380' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Carrollton Store | '4070 State Highway 121, Suite 408, Carrollton,TX 75010' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Chinatown Store | '9889 Bellaire Blvd, Suite E203 A, Houston, TX 77036' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Flowery Branch Oakwood Store | '3446 Winder Hwy Suite 201, Flowery Branch, GA 30542' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Baltimore Store | '3105 Saint Paul St, Baltimore, MD 21218' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Owings Mills Store | '9616 Reisterstown Rd, Owings Mills, MD 21117' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | 香港火炭店 | '香港火炭坳背灣街1號' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | 香港鰂魚涌店 | '鰂魚涌海光街4A號地舖' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | 香港元朗店 | '元朗康樂路8號 康樂廣場地下2號鋪' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Ellicott Store | '10030 Baltimore National Pike D-160 Ellicott City, MD 21042' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Doraville Store | '6035 Peachtree Road Suite A117 Doraville GA 30360' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Katy Store | '23119 Colonial Parkway, C7 Katy, TX. 77449' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Newark Store | '82 Ranch Drive, Milpitas, CA 95035' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | Milpitas Store | '82 Ranch Drive, Milpitas, CA 95035' -> overseas store (outside Taiwan)
+[unresolved] TEA TOP第一味 | San Jose Store | '6158 Bollinger Road, San Jose, CA 95129' -> overseas store (outside Taiwan)
+[unresolved] 拾汣茶屋 | 宜蘭三星店 | '宜蘭縣三星路三星鄉二段19號' -> city found but district not in districts.csv; road '三星路' not seen in other stores of 宜蘭縣
+[unresolved] 拾汣茶屋 | 嘉義文化店 | '嘉義市文化路149號' -> city found but district not in districts.csv; road '文化路' seen in {'西區': 1, '東區': 4}
+[unresolved] 上宇林 | 上宇林基隆站前店 | '基隆市港西街15號' -> city found but district not in districts.csv; road '港西街' not seen in other stores of 基隆市
+[unresolved] 上宇林 | 上宇林台北中山林森北店 | '台北市林森北路410-2號' -> city found but district not in districts.csv; road '林森北路' seen in {'中山區': 1}
+[unresolved] 上宇林 | 上宇林桃園同德店 | '桃園市區同德十街42號' -> city found but district not in districts.csv; road '同德十街' not seen in other stores of 桃園市
+[unresolved] 上宇林 | 上宇林嘉義吳鳳店 | '嘉義市吳鳳北路243號' -> city found but district not in districts.csv; road '吳鳳北路' seen in {'東區': 1}
+[rename_duplicate_name] 清心福全 | '陽明店' -> '陽明店(士林區)' @ 台北市士林區文林路22號
+[rename_duplicate_name] 清心福全 | '陽明店' -> '陽明店(宜蘭市)' @ 宜蘭縣宜蘭市校舍路133號
+[rename_duplicate_name] 清心福全 | '站前店' -> '站前店(大同區)' @ 台北市大同區長安西路52-1號
+[rename_duplicate_name] 清心福全 | '站前店' -> '站前店(桃園區)' @ 桃園市桃園區復興路119-1號
+[rename_duplicate_name] 清心福全 | '站前店' -> '站前店(苑裡鎮)' @ 苗栗縣苑裡鎮為公路58號
+[rename_duplicate_name] 清心福全 | '站前店' -> '站前店(豐原區)' @ 台中市豐原區三民路90號
+[rename_duplicate_name] 清心福全 | '站前店' -> '站前店(岡山區)' @ 高雄市岡山區民有路18號
+[rename_duplicate_name] 清心福全 | '站前店' -> '站前店(羅東鎮)' @ 宜蘭縣羅東鎮公正路59號
+[rename_duplicate_name] 清心福全 | '成功店' -> '成功店(大安區)' @ 台北市大安區復興南路二段151巷49號
+[rename_duplicate_name] 清心福全 | '成功店' -> '成功店(桃園區)' @ 桃園市桃園區民生路142號
+[rename_duplicate_name] 清心福全 | '成功店' -> '成功店(湖口鄉)' @ 新竹縣湖口鄉成功路92號
+[rename_duplicate_name] 清心福全 | '成功店' -> '成功店(沙鹿區)' @ 台中市沙鹿區成功東街95號
+[rename_duplicate_name] 清心福全 | '成功店' -> '成功店(烏日區)' @ 台中市烏日區中山路三段593號
+[rename_duplicate_name] 清心福全 | '成功店' -> '成功店(豐原區)' @ 台中市豐原區成功路173號
+[rename_duplicate_name] 清心福全 | '光華店' -> '光華店(中山區)' @ 台北市中山區長安東路二段46號
+[rename_duplicate_name] 清心福全 | '光華店' -> '光華店(蘆洲區)' @ 新北市蘆洲區光華路85號
+[rename_duplicate_name] 清心福全 | '光華店' -> '光華店(苓雅區)' @ 高雄市苓雅區光華二路432號
+[rename_duplicate_name] 清心福全 | '北安店' -> '北安店(中山區)' @ 台北市中山區北安路595巷35號
+[rename_duplicate_name] 清心福全 | '北安店' -> '北安店(安南區)' @ 台南市安南區北安路三段149號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(中正區)' @ 台北市中正區中華路二段307巷6號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(三重區)' @ 新北市三重區中華路71號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(三峽區)' @ 新北市三峽區中華路21號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(蘆洲區)' @ 新北市蘆洲區中華街25-1號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(中山區)' @ 基隆市中山區中華路5巷12號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(大園區)' @ 桃園市大園區中華路13號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(新屋區)' @ 桃園市新屋區中華路247號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(竹南鎮)' @ 苗栗縣竹南鎮中華路105號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(烏日區)' @ 台中市烏日區中華路581號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(清水區)' @ 台中市清水區中華路470號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(北斗鎮)' @ 彰化縣北斗鎮中華路340號
+[rename_duplicate_name] 清心福全 | '中華店' -> '中華店(吉安鄉)' @ 花蓮縣吉安鄉中華路二段229號
+[rename_duplicate_name] 清心福全 | '新明店' -> '新明店(內湖區)' @ 台北市內湖區新明路244號
+[rename_duplicate_name] 清心福全 | '新明店' -> '新明店(中壢區)' @ 桃園市中壢區中山路513號
+[rename_duplicate_name] 清心福全 | '西湖店' -> '西湖店(內湖區)' @ 台北市內湖區內湖路一段285巷3號
+[rename_duplicate_name] 清心福全 | '西湖店' -> '西湖店(大里區)' @ 台中市大里區西湖路63號
+[rename_duplicate_name] 清心福全 | '光明店' -> '光明店(北投區)' @ 台北市北投區光明路148號
+[rename_duplicate_name] 清心福全 | '光明店' -> '光明店(三重區)' @ 新北市三重區光明路67-1號
+[rename_duplicate_name] 清心福全 | '光明店' -> '光明店(竹北市)' @ 新竹縣竹北市光明六路東一段255號
+[rename_duplicate_name] 清心福全 | '光明店' -> '光明店(大甲區)' @ 台中市大甲區光明路19號
+[rename_duplicate_name] 清心福全 | '光明店' -> '光明店(大寮區)' @ 高雄市大寮區大寮路583號
+[rename_duplicate_name] 清心福全 | '中和店' -> '中和店(北投區)' @ 台北市北投區中和街331號
+[rename_duplicate_name] 清心福全 | '中和店' -> '中和店(中壢區)' @ 桃園市中壢區中和路124號
+[rename_duplicate_name] 清心福全 | '東興店' -> '東興店(松山區)' @ 台北市松山區南京東路五段234-2號
+[rename_duplicate_name] 清心福全 | '東興店' -> '東興店(南屯區)' @ 台中市南屯區東興路二段276號
+[rename_duplicate_name] 清心福全 | '延吉店' -> '延吉店(松山區)' @ 台北市松山區延吉街2-4號
+[rename_duplicate_name] 清心福全 | '延吉店' -> '延吉店(土城區)' @ 新北市土城區延吉街90號
+[rename_duplicate_name] 清心福全 | '忠孝東店' -> '忠孝東店(信義區)' @ 台北市信義區忠孝東路五段743巷5號
+[rename_duplicate_name] 清心福全 | '忠孝東店' -> '忠孝東店(汐止區)' @ 新北市汐止區忠孝東路394號
+[rename_duplicate_name] 清心福全 | '龍山店' -> '龍山店(萬華區)' @ 台北市萬華區廣州街217號
+[rename_duplicate_name] 清心福全 | '龍山店' -> '龍山店(竹南鎮)' @ 苗栗縣竹南鎮龍山路三段333號
+[rename_duplicate_name] 清心福全 | '光復店' -> '光復店(三重區)' @ 新北市三重區光復路一段68巷42號
+[rename_duplicate_name] 清心福全 | '光復店' -> '光復店(竹南鎮)' @ 苗栗縣竹南鎮光復路204號
+[rename_duplicate_name] 清心福全 | '光復店' -> '光復店(虎尾鎮)' @ 雲林縣虎尾鎮光復路379號
+[rename_duplicate_name] 清心福全 | '光復店' -> '光復店(光復鄉)' @ 花蓮縣光復鄉中山路二段309號
+[rename_duplicate_name] 清心福全 | '長壽店' -> '長壽店(三重區)' @ 新北市三重區三和路二段65號
+[rename_duplicate_name] 清心福全 | '長壽店' -> '長壽店(龜山區)' @ 桃園市龜山區長壽路148號
+[rename_duplicate_name] 清心福全 | '自強店' -> '自強店(三重區)' @ 新北市三重區自強路一段208號
+[rename_duplicate_name] 清心福全 | '自強店' -> '自強店(北區)' @ 台中市北區進化路388號
+[rename_duplicate_name] 清心福全 | '自強店' -> '自強店(彰化市)' @ 彰化縣彰化市自強路185-1號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(三重區)' @ 新北市三重區中正北路413號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(龍潭區)' @ 桃園市龍潭區中興路481-2號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(龜山區)' @ 桃園市龜山區中興路370號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(竹東鎮)' @ 新竹縣竹東鎮長春路三段273號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(大里區)' @ 台中市大里區中興路二段183-7號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(太平區)' @ 台中市太平區中興路140號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(沙鹿區)' @ 台中市沙鹿區向上路七段18號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(伸港鄉)' @ 彰化縣伸港鄉中興路二段346號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(南投市)' @ 南投縣南投市南崗一路13號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(國姓鄉)' @ 南投縣國姓鄉中興路213號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(麥寮鄉)' @ 雲林縣麥寮鄉中興路65號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(大樹區)' @ 高雄市大樹區九曲路646號
+[rename_duplicate_name] 清心福全 | '中興店' -> '中興店(屏東市)' @ 屏東縣屏東市大連路7-26號
+[rename_duplicate_name] 清心福全 | '大學店' -> '大學店(三峽區)' @ 新北市三峽區國際一街36號
+[rename_duplicate_name] 清心福全 | '大學店' -> '大學店(東區)' @ 新竹市東區光復路二段22號
+[rename_duplicate_name] 清心福全 | '文化店' -> '文化店(三峽區)' @ 新北市三峽區文化路16號
+[rename_duplicate_name] 清心福全 | '文化店' -> '文化店(平鎮區)' @ 桃園市平鎮區文化街229號
+[rename_duplicate_name] 清心福全 | '文化店' -> '文化店(楊梅區)' @ 桃園市楊梅區文化街238號
+[rename_duplicate_name] 清心福全 | '文化店' -> '文化店(頭份市)' @ 苗栗縣頭份市文化街231號
+[rename_duplicate_name] 清心福全 | '文化店' -> '文化店(梧棲區)' @ 台中市梧棲區文化路二段268號
+[rename_duplicate_name] 清心福全 | '文化店' -> '文化店(斗六市)' @ 雲林縣斗六市文化路191號
+[rename_duplicate_name] 清心福全 | '學府店' -> '學府店(土城區)' @ 新北市土城區學府路一段144巷2號
+[rename_duplicate_name] 清心福全 | '學府店' -> '學府店(東區)' @ 新竹市東區學府路327號
+[rename_duplicate_name] 清心福全 | '學府店' -> '學府店(大雅區)' @ 台中市大雅區學府路162號
+[rename_duplicate_name] 清心福全 | '安和店' -> '安和店(土城區)' @ 新北市土城區延和路35號
+[rename_duplicate_name] 清心福全 | '安和店' -> '安和店(安南區)' @ 台南市安南區安和路四段562號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(中和區)' @ 新北市中和區自立路187號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(板橋區)' @ 新北市板橋區漢生東路179號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(新店區)' @ 新北市新店區中正路503號之6
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(新莊區)' @ 新北市新莊區中正路891-46號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(鶯歌區)' @ 新北市鶯歌區中正三路83號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(桃園區)' @ 桃園市桃園區中正路475號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(龍潭區)' @ 桃園市龍潭區中正路498號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(蘆竹區)' @ 桃園市蘆竹區南崁路296號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(觀音區)' @ 桃園市觀音區中山路143號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(新埔鎮)' @ 新竹縣新埔鎮中正路716號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(橫山鄉)' @ 新竹縣橫山鄉中正路83號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(頭份市)' @ 苗栗縣頭份市中正一路507號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(銅鑼鄉)' @ 苗栗縣銅鑼鄉中正路162-1號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(苗栗市)' @ 苗栗縣苗栗市中正路1062號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(豐原區)' @ 台中市豐原區中正路729號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(霧峰區)' @ 台中市霧峰區中正路822號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(彰化市)' @ 彰化縣彰化市中正路二段580號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(員林市)' @ 彰化縣員林市中正路254號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(南投市)' @ 南投縣南投市中正路222-1號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(埔里鎮)' @ 南投縣埔里鎮中山路二段283號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(草屯鎮)' @ 南投縣草屯鎮中正路618號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(四湖鄉)' @ 雲林縣四湖鄉中正路418號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(虎尾鎮)' @ 雲林縣虎尾鎮中正路294號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(仁德區)' @ 台南市仁德區中正路二段474號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(歸仁區)' @ 台南市歸仁區中正一街65號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(新興區)' @ 高雄市新興區林森一路174號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(東港鎮)' @ 屏東縣東港鎮長春一路65號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(崁頂鄉)' @ 屏東縣崁頂鄉中正路98號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(五結鄉)' @ 宜蘭縣五結鄉中正路二段111號
+[rename_duplicate_name] 清心福全 | '中正店' -> '中正店(吉安鄉)' @ 花蓮縣吉安鄉中正路一段104號
+[rename_duplicate_name] 清心福全 | '員山店' -> '員山店(中和區)' @ 新北市中和區員山路357號
+[rename_duplicate_name] 清心福全 | '員山店' -> '員山店(員山鄉)' @ 宜蘭縣員山鄉員山路一段156號
+[rename_duplicate_name] 清心福全 | '民權店' -> '民權店(汐止區)' @ 新北市汐止區民權路二段102號
+[rename_duplicate_name] 清心福全 | '民權店' -> '民權店(八德區)' @ 桃園市八德區介壽路二段1157號
+[rename_duplicate_name] 清心福全 | '民權店' -> '民權店(中壢區)' @ 桃園市中壢區新明路271號
+[rename_duplicate_name] 清心福全 | '民權店' -> '民權店(湖口鄉)' @ 新竹縣湖口鄉民權街36-2號
+[rename_duplicate_name] 清心福全 | '民權店' -> '民權店(北區)' @ 台中市北區民權路472-6號
+[rename_duplicate_name] 清心福全 | '民權店' -> '民權店(鹿港鎮)' @ 彰化縣鹿港鎮民權路273號
+[rename_duplicate_name] 清心福全 | '金門店' -> '金門店(板橋區)' @ 新北市板橋區金門街314號
+[rename_duplicate_name] 清心福全 | '金門店' -> '金門店(金城鎮)' @ 金門縣金城鎮民生路37-3號
+[rename_duplicate_name] 清心福全 | '莒光店' -> '莒光店(板橋區)' @ 新北市板橋區莒光路31號
+[rename_duplicate_name] 清心福全 | '莒光店' -> '莒光店(桃園區)' @ 桃園市桃園區莒光街7號
+[rename_duplicate_name] 清心福全 | '民治店' -> '民治店(板橋區)' @ 新北市板橋區民治街130號
+[rename_duplicate_name] 清心福全 | '民治店' -> '民治店(竹南鎮)' @ 苗栗縣竹南鎮民治街42號
+[rename_duplicate_name] 清心福全 | '四維店' -> '四維店(板橋區)' @ 新北市板橋區四維路157號
+[rename_duplicate_name] 清心福全 | '四維店' -> '四維店(新莊區)' @ 新北市新莊區龍安路238號
+[rename_duplicate_name] 清心福全 | '四維店' -> '四維店(北區)' @ 新竹市北區林森路261號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(板橋區)' @ 新北市板橋區中山路二段183號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(淡水區)' @ 新北市淡水區中山路166號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(金山區)' @ 新北市金山區中山路127號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(蘆竹區)' @ 桃園市蘆竹區中山路85-1號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(北區)' @ 新竹市北區西大路416號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(卓蘭鎮)' @ 苗栗縣卓蘭鎮中山路89號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(通霄鎮)' @ 苗栗縣通霄鎮通西里中山路165號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(太平區)' @ 台中市太平區中山路三段74號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(外埔區)' @ 台中市外埔區甲后路三段912號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(東勢區)' @ 台中市東勢區中山路58號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(烏日區)' @ 台中市烏日區中山路一段310號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(神岡區)' @ 台中市神岡區中山路1196-1號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(豐原區)' @ 台中市豐原區中山路458-2號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(二林鎮)' @ 彰化縣二林鎮中山路139號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(永靖鄉)' @ 彰化縣永靖鄉中山路三段465號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(田尾鄉)' @ 彰化縣田尾鄉中山路二段509號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(秀水鄉)' @ 彰化縣秀水鄉中山路369號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(花壇鄉)' @ 彰化縣花壇鄉中山路二段20號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(員林市)' @ 彰化縣員林市中山路二段53號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(溪州鄉)' @ 彰化縣溪州鄉中山路三段297號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(南投市)' @ 南投縣南投市中山街228號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(埔里鎮)' @ 南投縣埔里鎮中山路三段597號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(二崙鄉)' @ 雲林縣二崙鄉中山路207號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(元長鄉)' @ 雲林縣元長鄉中山路22-10號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(崙背鄉)' @ 雲林縣崙背鄉中山路242號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(莿桐鄉)' @ 雲林縣莿桐鄉中山路163號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(梅山鄉)' @ 嘉義縣梅山鄉中山路276號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(新化區)' @ 台南市新化區中山路471號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(白河區)' @ 台南市白河區中山路6-1號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(車城鄉)' @ 屏東縣車城鄉中山路5-2號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(枋寮鄉)' @ 屏東縣枋寮鄉中山路232號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(礁溪鄉)' @ 宜蘭縣礁溪鄉中山路二段180號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(蘇澳鎮)' @ 宜蘭縣蘇澳鎮中山路一段349號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(宜蘭市)' @ 宜蘭縣宜蘭市中山路三段200號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(玉里鎮)' @ 花蓮縣玉里鎮中山路二段66號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(壽豐鄉)' @ 花蓮縣壽豐鄉中山路二段218號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(花蓮市)' @ 花蓮縣花蓮市中山路568號
+[rename_duplicate_name] 清心福全 | '中山店' -> '中山店(台東市)' @ 台東縣台東市正氣路201號
+[rename_duplicate_name] 清心福全 | '仁愛店' -> '仁愛店(林口區)' @ 新北市林口區仁愛路二段15號
+[rename_duplicate_name] 清心福全 | '仁愛店' -> '仁愛店(竹北市)' @ 新竹縣竹北市三民路257號
+[rename_duplicate_name] 清心福全 | '仁愛店' -> '仁愛店(大里區)' @ 台中市大里區仁化路458-2號
+[rename_duplicate_name] 清心福全 | '仁愛店' -> '仁愛店(虎尾鎮)' @ 雲林縣虎尾鎮中正路91號
+[rename_duplicate_name] 清心福全 | '仁愛店' -> '仁愛店(西區)' @ 嘉義市西區仁愛路472號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(林口區)' @ 新北市林口區忠孝路292號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(中壢區)' @ 桃園市中壢區忠孝路276號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(東區)' @ 新竹市東區忠孝路245號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(南區)' @ 台中市南區忠孝路186號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(埔里鎮)' @ 南投縣埔里鎮忠孝路158號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(苓雅區)' @ 高雄市苓雅區忠孝二路113號
+[rename_duplicate_name] 清心福全 | '忠孝店' -> '忠孝店(路竹區)' @ 高雄市路竹區大社路37號
+[rename_duplicate_name] 清心福全 | '新市店' -> '新市店(淡水區)' @ 新北市淡水區新市一路一段95號
+[rename_duplicate_name] 清心福全 | '新市店' -> '新市店(新豐鄉)' @ 新竹縣新豐鄉新市路57號
+[rename_duplicate_name] 清心福全 | '水源店' -> '水源店(淡水區)' @ 新北市淡水區水源街二段64號
+[rename_duplicate_name] 清心福全 | '水源店' -> '水源店(豐原區)' @ 台中市豐原區水源路227號
+[rename_duplicate_name] 清心福全 | '淡金店' -> '淡金店(淡水區)' @ 新北市淡水區淡金路四段536號
+[rename_duplicate_name] 清心福全 | '淡金店' -> '淡金店(三芝區)' @ 新北市三芝區淡金路二段14號
+[rename_duplicate_name] 清心福全 | '民族店' -> '民族店(淡水區)' @ 新北市淡水區民族路29巷2號
+[rename_duplicate_name] 清心福全 | '民族店' -> '民族店(新店區)' @ 新北市新店區民族路191號
+[rename_duplicate_name] 清心福全 | '民族店' -> '民族店(蘆洲區)' @ 新北市蘆洲區民族路208號
+[rename_duplicate_name] 清心福全 | '民族店' -> '民族店(中壢區)' @ 桃園市中壢區民族路二段114號
+[rename_duplicate_name] 清心福全 | '中原店' -> '中原店(新莊區)' @ 新北市新莊區中原路337號
+[rename_duplicate_name] 清心福全 | '中原店' -> '中原店(龍潭區)' @ 桃園市龍潭區中原路二段559號
+[rename_duplicate_name] 清心福全 | '八德店' -> '八德店(新莊區)' @ 新北市新莊區八德街92號
+[rename_duplicate_name] 清心福全 | '八德店' -> '八德店(湖口鄉)' @ 新竹縣湖口鄉八德路三段67號
+[rename_duplicate_name] 清心福全 | '八德店' -> '八德店(新興區)' @ 高雄市新興區八德一路384號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(蘆洲區)' @ 新北市蘆洲區復興路114號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(中山區)' @ 基隆市中山區復興路160號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(大溪區)' @ 桃園市大溪區復興路19號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(桃園區)' @ 桃園市桃園區復興路369-1號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(南區)' @ 台中市南區復興路三段262號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(前鎮區)' @ 高雄市前鎮區復興三路327號
+[rename_duplicate_name] 清心福全 | '復興店' -> '復興店(羅東鎮)' @ 宜蘭縣羅東鎮復興路二段215號
+[rename_duplicate_name] 清心福全 | '三民店' -> '三民店(蘆洲區)' @ 新北市蘆洲區中山一路115號
+[rename_duplicate_name] 清心福全 | '三民店' -> '三民店(後龍鎮)' @ 苗栗縣後龍鎮三民路121號
+[rename_duplicate_name] 清心福全 | '三民店' -> '三民店(北區)' @ 台中市北區三民路三段253-3號
+[rename_duplicate_name] 清心福全 | '三民店' -> '三民店(神岡區)' @ 台中市神岡區三民路626號
+[rename_duplicate_name] 清心福全 | '三民店' -> '三民店(員林市)' @ 彰化縣員林市三民東街328號
+[rename_duplicate_name] 清心福全 | '三民店' -> '三民店(南州鄉)' @ 屏東縣南州鄉三民路163號
+[rename_duplicate_name] 清心福全 | '建國店' -> '建國店(鶯歌區)' @ 新北市鶯歌區光明街113號
+[rename_duplicate_name] 清心福全 | '建國店' -> '建國店(桃園區)' @ 桃園市桃園區桃鶯路347號
+[rename_duplicate_name] 清心福全 | '建國店' -> '建國店(頭份市)' @ 苗栗縣頭份市建國路85號
+[rename_duplicate_name] 清心福全 | '南雅店' -> '南雅店(鶯歌區)' @ 新北市鶯歌區南雅路41號
+[rename_duplicate_name] 清心福全 | '南雅店' -> '南雅店(名間鄉)' @ 南投縣名間鄉南雅街84號
+[rename_duplicate_name] 清心福全 | '明德店' -> '明德店(七堵區)' @ 基隆市七堵區明德一路117號
+[rename_duplicate_name] 清心福全 | '明德店' -> '明德店(關西鎮)' @ 新竹縣關西鎮明德路99號
+[rename_duplicate_name] 清心福全 | '介壽店' -> '介壽店(八德區)' @ 桃園市八德區介壽路一段14號
+[rename_duplicate_name] 清心福全 | '介壽店' -> '介壽店(岡山區)' @ 高雄市岡山區介壽西路65號
+[rename_duplicate_name] 清心福全 | '博愛店' -> '博愛店(八德區)' @ 桃園市八德區介壽路二段408號
+[rename_duplicate_name] 清心福全 | '博愛店' -> '博愛店(竹北市)' @ 新竹縣竹北市博愛街436號
+[rename_duplicate_name] 清心福全 | '嘉興店' -> '嘉興店(中壢區)' @ 桃園市中壢區中北路二段477號
+[rename_duplicate_name] 清心福全 | '嘉興店' -> '嘉興店(岡山區)' @ 高雄市岡山區嘉興路222號
+[rename_duplicate_name] 清心福全 | '莊敬店' -> '莊敬店(中壢區)' @ 桃園市中壢區莊敬路854號
+[rename_duplicate_name] 清心福全 | '莊敬店' -> '莊敬店(桃園區)' @ 桃園市桃園區莊敬路二段40號
+[rename_duplicate_name] 清心福全 | '莊敬店' -> '莊敬店(觀音區)' @ 桃園市觀音區莊敬路416號
+[rename_duplicate_name] 清心福全 | '長春店' -> '長春店(中壢區)' @ 桃園市中壢區長春路69號
+[rename_duplicate_name] 清心福全 | '長春店' -> '長春店(竹東鎮)' @ 新竹縣竹東鎮長春路二段61號
+[rename_duplicate_name] 清心福全 | '新生店' -> '新生店(中壢區)' @ 桃園市中壢區新生路84號
+[rename_duplicate_name] 清心福全 | '新生店' -> '新生店(二林鎮)' @ 彰化縣二林鎮新生路10號
+[rename_duplicate_name] 清心福全 | '大觀店' -> '大觀店(大園區)' @ 桃園市大園區大觀路582號
+[rename_duplicate_name] 清心福全 | '大觀店' -> '大觀店(觀音區)' @ 桃園市觀音區大觀路二段111號
+[rename_duplicate_name] 清心福全 | '中正東店' -> '中正東店(大園區)' @ 桃園市大園區中正東路67號
+[rename_duplicate_name] 清心福全 | '中正東店' -> '中正東店(竹北市)' @ 新竹縣竹北市中正東路172號
+[rename_duplicate_name] 清心福全 | '中豐店' -> '中豐店(平鎮區)' @ 桃園市平鎮區中豐路南勢二段159號
+[rename_duplicate_name] 清心福全 | '中豐店' -> '中豐店(竹東鎮)' @ 新竹縣竹東鎮中豐路二段17號
+[rename_duplicate_name] 清心福全 | '中央店' -> '中央店(平鎮區)' @ 桃園市平鎮區中央路171號
+[rename_duplicate_name] 清心福全 | '中央店' -> '中央店(龍井區)' @ 台中市龍井區中央路二段239號
+[rename_duplicate_name] 清心福全 | '中央店' -> '中央店(梧棲區)' @ 台中市梧棲區中央路一段914-3號
+[rename_duplicate_name] 清心福全 | '寶山店' -> '寶山店(桃園區)' @ 桃園市桃園區寶山街70號
+[rename_duplicate_name] 清心福全 | '寶山店' -> '寶山店(東區)' @ 新竹市東區寶山路122號
+[rename_duplicate_name] 清心福全 | '寶山店' -> '寶山店(南屯區)' @ 台中市南屯區五權西路三段97號
+[rename_duplicate_name] 清心福全 | '大興店' -> '大興店(桃園區)' @ 桃園市桃園區大興路191號
+[rename_duplicate_name] 清心福全 | '大興店' -> '大興店(北區)' @ 台南市北區中華北路一段136號
+[rename_duplicate_name] 清心福全 | '南平店' -> '南平店(桃園區)' @ 桃園市桃園區南平路256號
+[rename_duplicate_name] 清心福全 | '南平店' -> '南平店(大城鄉)' @ 彰化縣大城鄉南平路339號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(桃園區)' @ 桃園市桃園區民生路383號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(東區)' @ 新竹市東區民生路262號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(大雅區)' @ 台中市大雅區民生路一段185號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(神岡區)' @ 台中市神岡區民生路27-5號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(霧峰區)' @ 台中市霧峰區吉峰路154號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(彰化市)' @ 彰化縣彰化市民生路46號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(水里鄉)' @ 南投縣水里鄉民生路303號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(集集鎮)' @ 南投縣集集鎮民生路192號
+[rename_duplicate_name] 清心福全 | '民生店' -> '民生店(新市區)' @ 台南市新市區民生路5號
+[rename_duplicate_name] 清心福全 | '工業店' -> '工業店(觀音區)' @ 桃園市觀音區成功路二段893號
+[rename_duplicate_name] 清心福全 | '工業店' -> '工業店(湖口鄉)' @ 新竹縣湖口鄉工業一路25號
+[rename_duplicate_name] 清心福全 | '工業店' -> '工業店(西屯區)' @ 台中市西屯區工業一路98-22號
+[rename_duplicate_name] 清心福全 | '延平店' -> '延平店(北區)' @ 新竹市北區延平路一段262號
+[rename_duplicate_name] 清心福全 | '延平店' -> '延平店(大埤鄉)' @ 雲林縣大埤鄉延平路三段6-2號
+[rename_duplicate_name] 清心福全 | '延平店' -> '延平店(佳里區)' @ 台南市佳里區延平路20號
+[rename_duplicate_name] 清心福全 | '延平店' -> '延平店(旗山區)' @ 高雄市旗山區延平一路722-2號
+[rename_duplicate_name] 清心福全 | '延平店' -> '延平店(潮州鎮)' @ 屏東縣潮州鎮延平路84號
+[rename_duplicate_name] 清心福全 | '文山店' -> '文山店(芎林鄉)' @ 新竹縣芎林鄉文山路521號
+[rename_duplicate_name] 清心福全 | '文山店' -> '文山店(新埔鎮)' @ 新竹縣新埔鎮文山路犂頭山段889號
+[rename_duplicate_name] 清心福全 | '文山店' -> '文山店(南屯區)' @ 台中市南屯區忠勇路99-1號
+[rename_duplicate_name] 清心福全 | '文山店' -> '文山店(鳳山區)' @ 高雄市鳳山區青年路二段372號
+[rename_duplicate_name] 清心福全 | '勝利店' -> '勝利店(湖口鄉)' @ 新竹縣湖口鄉勝利路二段116號
+[rename_duplicate_name] 清心福全 | '勝利店' -> '勝利店(潭子區)' @ 台中市潭子區勝利路127號
+[rename_duplicate_name] 清心福全 | '勝利店' -> '勝利店(左營區)' @ 高雄市左營區左營大路45號
+[rename_duplicate_name] 清心福全 | '勝利店' -> '勝利店(屏東市)' @ 屏東縣屏東市勝利路196-3號
+[rename_duplicate_name] 清心福全 | '新興店' -> '新興店(新豐鄉)' @ 新竹縣新豐鄉新興路39號
+[rename_duplicate_name] 清心福全 | '新興店' -> '新興店(龍井區)' @ 台中市龍井區新興路38-5號
+[rename_duplicate_name] 清心福全 | '大同店' -> '大同店(公館鄉)' @ 苗栗縣公館鄉玉泉村362號
+[rename_duplicate_name] 清心福全 | '大同店' -> '大同店(員林市)' @ 彰化縣員林市大同路二段134號
+[rename_duplicate_name] 清心福全 | '信義店' -> '信義店(頭份市)' @ 苗栗縣頭份市信義路55號
+[rename_duplicate_name] 清心福全 | '信義店' -> '信義店(伸港鄉)' @ 彰化縣伸港鄉中山路47號
+[rename_duplicate_name] 清心福全 | '青年店' -> '青年店(大甲區)' @ 台中市大甲區青年路55號
+[rename_duplicate_name] 清心福全 | '青年店' -> '青年店(鳳山區)' @ 高雄市鳳山區青年路一段337號
+[rename_duplicate_name] 清心福全 | '大明店' -> '大明店(大里區)' @ 台中市大里區大明路288號
+[rename_duplicate_name] 清心福全 | '大明店' -> '大明店(鳳山區)' @ 高雄市鳳山區大明路164號
+[rename_duplicate_name] 清心福全 | '中清店' -> '中清店(大雅區)' @ 台中市大雅區中清路四段863號
+[rename_duplicate_name] 清心福全 | '中清店' -> '中清店(北屯區)' @ 台中市北屯區中清路二段222號
+[rename_duplicate_name] 清心福全 | '興安店' -> '興安店(北屯區)' @ 台中市北屯區興安路一段290號
+[rename_duplicate_name] 清心福全 | '興安店' -> '興安店(新社區)' @ 台中市新社區興安路18-40號
+[rename_duplicate_name] 清心福全 | '熱河店' -> '熱河店(北屯區)' @ 台中市北屯區熱河路二段180號
+[rename_duplicate_name] 清心福全 | '熱河店' -> '熱河店(三民區)' @ 高雄市三民區熱河一街142號
+[rename_duplicate_name] 清心福全 | '林森店' -> '林森店(西區)' @ 台中市西區林森路249號
+[rename_duplicate_name] 清心福全 | '林森店' -> '林森店(新興區)' @ 高雄市新興區林森一路35號
+[rename_duplicate_name] 清心福全 | '竹林店' -> '竹林店(沙鹿區)' @ 台中市沙鹿區中山路184-1號
+[rename_duplicate_name] 清心福全 | '竹林店' -> '竹林店(竹塘鄉)' @ 彰化縣竹塘鄉竹林路一段168號
+[rename_duplicate_name] 清心福全 | '彰美店' -> '彰美店(彰化市)' @ 彰化縣彰化市彰美路一段241號(過溝仔)
+[rename_duplicate_name] 清心福全 | '彰美店' -> '彰美店(和美鎮)' @ 彰化縣和美鎮彰美路六段101號
+[rename_duplicate_name] 清心福全 | '彰南店' -> '彰南店(彰化市)' @ 彰化縣彰化市彰南路一段270號
+[rename_duplicate_name] 清心福全 | '彰南店' -> '彰南店(芬園鄉)' @ 彰化縣芬園鄉彰南路四段107號
+[rename_duplicate_name] 清心福全 | '彰南店' -> '彰南店(南投市)' @ 南投縣南投市集賢路42號
+[rename_duplicate_name] 清心福全 | '中州店' -> '中州店(北斗鎮)' @ 彰化縣北斗鎮中州路二段532號
+[rename_duplicate_name] 清心福全 | '中州店' -> '中州店(田中鎮)' @ 彰化縣田中鎮中州路一段90號
+[rename_duplicate_name] 清心福全 | '彰水店' -> '彰水店(埔鹽鄉)' @ 彰化縣埔鹽鄉彰水路一段300號
+[rename_duplicate_name] 清心福全 | '彰水店' -> '彰水店(埤頭鄉)' @ 彰化縣埤頭鄉彰水路三段458號
+[rename_duplicate_name] 清心福全 | '彰水店' -> '彰水店(溪湖鎮)' @ 彰化縣溪湖鎮彰水路三段273號
+[rename_duplicate_name] 清心福全 | '彰水店' -> '彰水店(福興鄉)' @ 彰化縣福興鄉彰水路86號
+[rename_duplicate_name] 清心福全 | '沿海店' -> '沿海店(福興鄉)' @ 彰化縣福興鄉沿海路五段324號
+[rename_duplicate_name] 清心福全 | '沿海店' -> '沿海店(線西鄉)' @ 彰化縣線西鄉沿海路一段904號
+[rename_duplicate_name] 清心福全 | '公正店' -> '公正店(西螺鎮)' @ 雲林縣西螺鎮中山路91號
+[rename_duplicate_name] 清心福全 | '公正店' -> '公正店(羅東鎮)' @ 宜蘭縣羅東鎮公正路289-3號
+[rename_duplicate_name] 清心福全 | '中正南店' -> '中正南店(永康區)' @ 台南市永康區中正南路362號
+[rename_duplicate_name] 清心福全 | '中正南店' -> '中正南店(羅東鎮)' @ 宜蘭縣羅東鎮中正南路133號
+[rename_duplicate_name] 清心福全 | '大武店' -> '大武店(永康區)' @ 台南市永康區大武街22號
+[rename_duplicate_name] 清心福全 | '大武店' -> '大武店(屏東市)' @ 屏東縣屏東市大武路142號
+[rename_duplicate_name] 清心福全 | '東港店' -> '東港店(東港鎮)' @ 屏東縣東港鎮中山路83號
+[rename_duplicate_name] 清心福全 | '東港店' -> '東港店(宜蘭市)' @ 宜蘭縣宜蘭市東港路二段426號

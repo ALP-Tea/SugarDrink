@@ -1,0 +1,27 @@
+{
+ "slug": "comebuy",
+ "brand_name": "COMEBUY",
+ "homepage": "https://www.comebuy2002.com.tw/",
+ "menu_items": 75,
+ "stores": 186,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.comebuy2002.com.tw/products/drink/",
+  "https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/",
+  "https://www.comebuy2002.com.tw/products/drink/82/",
+  "https://www.comebuy2002.com.tw/products/drink/latte-1/",
+  "https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/",
+  "https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/",
+  "https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/",
+  "https://www.comebuy2002.com.tw/products/drink/SUMMER-SEASONAL-1/",
+  "https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/"
+ ],
+ "store_sources": [
+  "https://www.comebuy2002.com.tw/store/Taiwan/"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 10
+ },
+ "ran_at": "2026-12-13T01:31:46+08:00"
+}

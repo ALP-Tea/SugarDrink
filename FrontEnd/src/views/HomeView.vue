@@ -55,6 +55,7 @@
             v-model="filters.city"
             placeholder="全部城市"
             clearable
+            filterable
             @change="handleCityChange"
             style="width: 130px"
           >
@@ -178,6 +179,7 @@ const getSessionId = () => {
 const router = useRouter()
 const marqueeDrinks = ref([])
 const allStoresCache = ref([])
+const regions = ref([])
 
 const filters = ref({
   city: '',
@@ -191,17 +193,30 @@ const loading = ref(false)
 
 const cityDistrictMap = computed(() => {
   const map = new Map()
-  const sourceList = allStoresCache.value.length ? allStoresCache.value : stores.value
-
-  for (const s of sourceList) {
-    const city = normalizeRegionText(s?.city_name)
-    const district = normalizeRegionText(s?.district_name)
-    if (!city) continue
+  const addRegion = (rawCity, rawDistricts) => {
+    const city = normalizeRegionText(rawCity)
+    if (!city) return
     if (!map.has(city)) {
       map.set(city, new Set())
     }
-    if (district) {
-      map.get(city).add(district)
+    for (const raw of rawDistricts) {
+      const district = normalizeRegionText(raw)
+      if (district) {
+        map.get(city).add(district)
+      }
+    }
+  }
+
+  if (regions.value.length) {
+    // 完整的城市／行政區清單（來自 /stores/regions）
+    for (const r of regions.value) {
+      addRegion(r?.city_name, Array.isArray(r?.districts) ? r.districts : [])
+    }
+  } else {
+    // 備援：取不到 /stores/regions 時，從店家列表推算（搜尋最多 50 筆，選項可能不完整）
+    const sourceList = allStoresCache.value.length ? allStoresCache.value : stores.value
+    for (const s of sourceList) {
+      addRegion(s?.city_name, [s?.district_name])
     }
   }
   return map
@@ -304,6 +319,15 @@ const fetchTopMarquee = async () => {
   }
 }
 
+const fetchRegions = async () => {
+  try {
+    const res = await request.get('/stores/regions', { silentError: true })
+    regions.value = Array.isArray(res?.regions) ? res.regions : []
+  } catch {
+    regions.value = []
+  }
+}
+
 const goToDrinkStore = (drink) => {
   const matched = drink?.store_id
     ? { store_id: drink.store_id }
@@ -341,8 +365,12 @@ const storeHasExactCategory = async (storeId, categoryName) => {
   try {
     const res = await request.get(`/stores/${storeId}/menu`, { silentError: true })
     const menu = Array.isArray(res) ? res : (res?.menu || res?.products || [])
+    // 只看上架中的飲料：店主下架的飲料不算這家店有賣
     return menu.some(
-      (item) => Array.isArray(item.categories) && item.categories.includes(categoryName)
+      (item) =>
+        item.is_available !== false &&
+        Array.isArray(item.categories) &&
+        item.categories.includes(categoryName)
     )
   } catch {
     return false
@@ -383,7 +411,7 @@ const fetchStores = async ({ trackSearch = false } = {}) => {
 }
 
 onMounted(async () => {
-  await Promise.all([fetchStores({ trackSearch: false }), fetchTopMarquee()])
+  await Promise.all([fetchStores({ trackSearch: false }), fetchTopMarquee(), fetchRegions()])
 })
 </script>
 

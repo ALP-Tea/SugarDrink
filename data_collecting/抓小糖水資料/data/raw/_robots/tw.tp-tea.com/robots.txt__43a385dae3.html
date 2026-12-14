@@ -1,0 +1,984 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+
+<title>茶湯會TP-TEA │ 外帶茶飲第一品牌</title>
+<meta name="description" content="一杯幸福茶，一份人情味。秉持以茶會友的初衷，茶湯會以融合累積40多年來的調茶技術，以簡便不失美味的方式，將大自然賜予的幸福好茶與您分享，歡迎有空來喝茶。">
+<meta name="keywords" content="茶湯會,外送,菜單,飲料外送">
+<meta property="og:title" content="茶湯會TP-TEA | 珍珠奶茶外送外帶首選飲料品牌" />
+<meta property="og:description" content="一杯幸福茶，一份人情味。將普通茶飲料做為精品，秉持以茶會友的初衷，茶湯會累積40多年調茶技術，傳承珍珠奶茶最精選的好味道。想給不只是一杯飲料，讓茶湯會幫你外送一份幸福的味道。" />
+<meta property="og:url" content="http://tw.tp-tea.com/" />
+<meta property="og:image" content="http://tw.tp-tea.com/upload/banner_home_about_list/15bda1a2a3693a9f6d93eb04b8ff4366.png" />
+<meta property="og:image" content="">
+<meta property="og:title" content="茶湯會TP-TEA │ 外帶茶飲第一品牌">
+<meta property="og:type" content="website">
+<script>
+	var isMobile = false;
+	var isTablet =false;
+	var isAndroidOS =false;
+	var isiOS =false;
+	var isSafari =false;
+</script>
+
+<!--手機解析度-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--css-->
+<link rel="stylesheet" type="text/css" href="css/master.css?v=20260417">
+<link rel="stylesheet" type="text/css" href="css/home.css?v=20260417">
+<!--favor icon-->
+<link rel="shortcut icon" href="images/touch-icon/touch-icon-iphone.png" />
+<!--touch_icon-->
+<link rel="apple-touch-icon" href="images/touch-icon/touch-icon-iphone.png" /> 
+<link rel="apple-touch-icon" sizes="76x76" href="images/touch-icon/touch-icon-ipad.png" /> 
+<link rel="apple-touch-icon" sizes="120x120" href="images/touch-icon/touch-icon-iphone-retina.png" />
+<link rel="apple-touch-icon" sizes="152x152" href="images/touch-icon/touch-icon-ipad-retina.png" />
+
+<!--ga-->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-85000323-46', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1967216206876888');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1967216206876888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+<script src="database/function/jquery-1.8.3.min.js"></script>
+<script src="database/function/ui/jquery.blockUI.js"></script>
+<SCRIPT language=JavaScript src="database/function/ui/jquery.form.js"></SCRIPT> 
+<SCRIPT language=JavaScript src="database/function/ajax_function.js"></SCRIPT> 
+<script language="JavaScript" src="database/function/script.js"></script>
+<script language="javascript">
+function open_layer_detail(div_name,width,height){
+	if(width==''){
+		width=0;
+	}
+	if(height==''){
+		height=0;
+	}
+	$.blockUI({
+	message:$('#'+div_name),
+		css:{ 
+		cursor:'default',
+		width: width + 'px',
+		height:height+ 'px',
+		padding:'0px',
+		top:($(window).height()-height)/2 + 'px',
+		left:($(window).width()-width)/2 + 'px'
+		}
+	});		
+}
+function open_loading_status(loading_name){
+	width=$('#'+loading_name).css('width').replace("px","");
+	height=$('#'+loading_name).css('height').replace("px","");
+	$.blockUI({
+	message:$('#'+loading_name),
+		css:{ 
+		cursor:'default',
+		border:'',
+		backgroundColor:'',
+		width: width + 'px',
+		height:height+ 'px',
+		padding:'0px',
+		top:($(window).height()-height)/2 + 'px',
+		left:($(window).width()-width)/2 + 'px'
+		}
+	});
+}
+function close_layer_detail(){
+	$.unblockUI();
+}
+function close_top_layer_detail(){
+	top.$.unblockUI();
+}
+//建立執行的div
+$(function(){
+	$('body').prepend("<span id='iframe_string'></span>");
+	$('body').prepend('<div id="waiting_action" style="display:none;text-align:center;position: absolute;z-index: 99998;color:#FFF;font-size:12px;border:0px;"><img src="database/function/loading_type/loading_big.gif" hspace="2" align="absmiddle"/><br><img src="database/function/loading_type/loading_text.png" hspace="2" align="absmiddle"/></div>');
+});
+//end
+</script>
+<!--<script type="text/javascript" src="http://code.jquery.com/jquery-1.8.3.min.js"></script>-->
+
+<script type="text/javascript" src="Scripts/jqueryui/jquery.ui.core.min.js"></script>
+
+<!-- IE Fix for HTML5 Tags -->
+<!--[if lt IE 9]>
+<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+
+<!--[if lt IE 10]>
+<script>
+    var r = confirm("您正在使用版本過舊的瀏覽器，是否要下載google瀏覽器?");
+    if (r == true) {
+        window.location="https://www.google.com.tw/chrome/browser/desktop/";
+    }
+</script>
+<![endif]-->
+
+<!-- 標題英文文字 -->
+
+<!--customBox-->
+<link rel="stylesheet" href="Scripts/custombox/custombox.css" type="text/css">
+<script src="Scripts/custombox/custombox.js"></script>
+<script src="Scripts/custombox/legacy.js"></script>
+
+</head>
+
+<body>
+
+<div class="loadingArea"><!-- loadingArea -->
+	<div class="logo" style="text-align: center;"><img src="images/logo_h.png" alt="茶湯會"><br><img src="images/icon_loading.gif" style="width: 30px; margin: 10px 0 0 -15px;"></div>
+</div><!-- loadingArea end -->
+
+<script>
+    (function($) {
+        $('.loadingArea').addClass('show');
+        setTimeout(function() {
+			$('.loadingArea').addClass('ok');
+		},2500);
+    })($);
+</script>
+
+<!--蓋板廣告-->
+<!--首頁彈出視窗-->
+<script type="text/javascript">
+$(document).ready(function(){
+	setTimeout(function() {
+	    Custombox.open({
+    		target: '.popWin',
+    		effect: !isMobile ? 'fadein' : 'fadein'
+    	});
+	},3800)
+});
+</script>
+
+<div class="popWin"><!-- popWin -->
+	<img alt="茶湯會_2026_可可系列視覺_彈跳視窗_960x450" border="0" src="upload/home_hotnews_b/00c83c81baff13db50e0a92533c1afdd.jpg" title="茶湯會_2026_可可系列視覺_彈跳視窗_960x450" /><br />
+<br />
+<br />
+<br />
+<br />
+&nbsp;	<div class="btn"><a onClick="Custombox.close()">關閉說明</a></div>
+</div><!-- popWin end-->
+
+
+<!--mobile menu-->
+<div class="m_menu b-box clearfix "><!--m_menu-->
+    
+    <div class="mask"></div>
+    
+    <div class="controlBox clearfix"><!--controlBox-->    
+		<a href="javascript:;" class="main">
+			<span></span>
+		</a>
+        <div class="m_logo"><a href="/"><img src="images/logo_h.png"></a></div>
+    </div><!--controlBox end-->
+    
+    <div class="hideBox"><!--hideBox-->     
+        <p class="sp sp_menu">MENU</p>
+        <div class="m_languageBox">
+        	<div class="lan">LANGUAGE</div>
+        	<ul>
+        		<li><a href="https://tw.tp-tea.com/" class="cookieLang">繁體版</a></li>
+        		<li><a href="https://cn.tp-tea.com/" class="cookieLang">簡体版</a></li>
+        		<li><a href="https://en.tp-tea.com/" class="cookieLang">English</a></li>      		
+        	</ul>
+        </div>
+    </div><!--hideBox end-->
+</div><!--m_menu end-->
+
+<div class="outerWrap b-box" ><!--outerWrap-->
+    <header><!--header-->
+    	<div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+    		<h1><a href="http://tw.tp-tea.com/" title="茶湯會TP-TEA │ 外帶茶飲第一品牌">茶湯會TP-TEA │ 外帶茶飲第一品牌</a></h1>
+    		<div class="rightBox"><!-- rightBox -->
+    		    <!--social分享-->
+<div class="social"><!--social-->
+    <a class="fb" href="https://www.facebook.com/tptea2005/" target="_blank"><i class="fa fa-facebook-square"></i></a>
+    <a class="line" href="https://line.naver.jp/ti/p/fNRq8TYIaL" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="圖層_1" x="0px" y="0px" viewBox="0 0 183.433 173.511" style="enable-background:new 0 0 183.433 173.511;" xml:space="preserve" class="svg replaced-svg">
+        <path d="M183.386,70.704c-0.289-7.491-1.932-14.663-4.937-21.514c-6.256-14.268-16.528-25.032-29.549-33.255  C131.479,4.932,112.285,0.115,89.979,0c-2.006,0.124-5.82,0.281-9.619,0.606C70.566,1.442,61.08,3.673,51.921,7.219  c-15.101,5.846-28.187,14.56-38.25,27.425C5.831,44.666,1.049,55.975,0.154,68.728C-0.775,82.01,2.507,94.3,9.613,105.544  c8.252,13.058,19.762,22.445,33.436,29.319c11.559,5.811,23.861,9.089,36.684,10.539c2.479,0.28,4.229,2.276,4.166,4.766  c-0.037,1.442-0.242,2.881-0.399,4.319c-0.479,4.4-0.935,8.804-1.468,13.199c-0.539,4.442,3.966,7.116,7.854,5.193  c13.784-6.816,27.194-14.253,39.832-23.035c8.887-6.174,17.255-12.979,24.989-20.56c6.584-6.455,12.108-13.753,17.366-21.295  C179.898,96.765,183.916,84.446,183.386,70.704z M59.079,95.217c-0.9,1.201-2.151,1.811-3.63,1.817  c-6.274,0.025-12.549,0.044-18.824-0.005c-2.623-0.021-4.506-2.028-4.512-4.663c-0.015-5.924-0.004-11.848-0.004-17.772  c0-5.88-0.015-11.76,0.008-17.639c0.008-2.359,1.678-4.124,4.154-4.498c1.938-0.292,4.149,1.142,4.756,3.166  c0.184,0.614,0.196,1.294,0.197,1.944c0.012,9.478,0.008,18.956,0.008,28.434c0,1.845,0.004,1.849,1.9,1.851  c4.081,0.005,8.162-0.001,12.242,0.008c1.941,0.004,3.421,0.871,4.203,2.629C60.296,92.103,60.178,93.75,59.079,95.217z   M73.857,74.81c0,6.015,0.002,12.031-0.002,18.046c0,2.802-1.396,4.201-4.217,4.178c-0.867-0.007-1.768-0.024-2.594-0.253  c-1.339-0.371-2.143-1.354-2.297-2.748c-0.102-0.912-0.079-1.84-0.08-2.761c-0.004-11.372-0.004-22.744-0.002-34.116  c0.001-4.128,3.546-6.211,7.265-4.262c1.392,0.73,1.931,1.947,1.931,3.475C73.854,62.516,73.857,68.663,73.857,74.81z   M117.352,91.996c0,2.34-1.193,4.135-3.168,4.791c-2.013,0.668-3.756,0.049-5.27-1.907c-5.829-7.529-11.651-15.063-17.477-22.595  c-0.285-0.367-0.586-0.72-1.146-1.408c-0.038,0.85-0.076,1.303-0.076,1.755c-0.005,6.629,0.01,13.257-0.012,19.885  c-0.008,2.318-1.668,4.138-4.004,4.502c-2.062,0.321-4.238-1.051-4.897-3.147c-0.166-0.529-0.205-1.117-0.206-1.678  c-0.011-11.589-0.012-23.178-0.005-34.766c0.002-2.299,1.197-4.104,3.077-4.724c2.045-0.674,3.902-0.018,5.4,1.931  c5.804,7.549,11.603,15.101,17.405,22.65c0.283,0.367,0.496,0.715,0.793,1.071c0.122-0.05,0.272-0.101,0.272-0.151V76.66  c0-6.496,0.082-12.993,0.105-19.49c0.01-2.453,1.391-4.067,3.733-4.601c2.692-0.614,5.415,1.475,5.44,4.266  c0.039,3.95,0.035,7.901,0.035,11.852C117.354,76.457,117.355,84.226,117.352,91.996z M133.699,63.151  c0.1,1.751,0.023,3.512,0.025,5.269c0.004,1.769,0.006,1.775,1.846,1.777c4.084,0.004,8.168-0.023,12.252,0.011  c3.113,0.025,5.027,2.303,4.594,5.376c-0.311,2.203-2.268,3.781-4.816,3.799c-4.128,0.027-8.257,0.061-12.384-0.024  c-1.282-0.027-1.562,0.435-1.511,1.585c0.076,1.754,0.091,3.517-0.004,5.268c-0.068,1.251,0.322,1.688,1.613,1.667  c4.127-0.07,8.256-0.054,12.383-0.014c3.187,0.03,5.098,2.204,4.729,5.276c-0.262,2.181-2.11,3.875-4.44,3.89  c-6.28,0.039-12.561,0.045-18.84-0.001c-2.621-0.02-4.531-2.022-4.539-4.65c-0.021-5.885-0.006-11.77-0.006-17.655  c-0.002-5.753-0.006-11.506,0-17.26c0.004-3.1,1.877-5.029,4.98-5.042c6.017-0.027,12.033-0.024,18.05,0  c2.351,0.01,4.292,1.463,4.741,3.438c0.499,2.192-0.364,4.318-2.303,5.237c-0.756,0.359-1.686,0.477-2.539,0.487  c-4.084,0.048-8.168,0.055-12.252,0.002C134.104,61.572,133.63,61.907,133.699,63.151z"></path>
+    </svg>
+    </a>
+        <a class="ig" href="https://www.instagram.com/tptea.taiwan/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+</div><!--social end-->    			<div class="language">
+    				<a href="https://tw.tp-tea.com/" class="cookieLang">繁體版</a><a href="https://cn.tp-tea.com/" class="cookieLang">簡体版</a><a href="https://en.tp-tea.com/" class="cookieLang">English</a>
+    			</div>
+				<nav class="menuBox"><!--menuBox-->
+					<ul class="menu cleafix"><!--menu-->
+						<li class="dropDown">
+                            <a href="news">最新消息</a>
+                            <div class="submenu">
+                                 
+                <a href="news/index.php?index_m_id=6"  id="class_current_6">優惠活動</a>
+                <a href="news/index.php?index_m_id=17"  id="class_current_17">新品上市</a>
+                <a href="news/index.php?index_m_id=19"  id="class_current_19">官方公告</a>
+                <a href="news/"  class="current" id="class_current_0">所有公告</a>
+                            </div>
+                        </li>
+						<li class="dropDown">
+                            <a href="about">瞭解茶湯</a>
+                            <div class="submenu">
+                                        <a href="about/index.php?index_id=25"  class="current">品牌緣起</a>
+                <a href="about/index.php?index_id=24" >茶湯職人</a>
+                <a href="about/index.php?index_id=23" >茶湯事記</a>
+                                    </div>
+                        </li>
+						<li class="dropDown">
+							<a href="menu">茶湯點單</a>
+							<div class="submenu">
+								    <ul>
+        <li>
+        	<a href="menu/index.php?index_m1_id=17" >台灣地區</a>
+        	<dl>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=298" >南區門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=297" >南區輕食門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=296" >北區輕食門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=295" >中區門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=294" >百貨三越門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=293" >北區門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=292" >百貨門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=291" >百貨輕食門市</a></dt>
+                <dt><a href="menu/index.php?index_m1_id=17&index_m2_id=290" >中區輕食門市</a></dt>
+            </dl>
+        </li>
+	</ul>
+                                        <a href="sugar/index.php?index_id=59"  class="current">飲品標示</a>
+                                    </div>
+						</li>
+						<li class="dropDown">
+                            <a href="strict">嚴選食材</a>
+                            <div class="submenu">
+                                <a href="strict/">食材精選</a>
+                                <a href="strict/#sgs">檢測報告</a>
+                            </div>
+                        </li>
+						<li><a href="store">門市專區</a></li>
+                        <li class="dropDown">
+                            <a href="join">加盟專區</a>
+                            <div class="submenu">
+                                        <a href="join/index.php?index_id=27"  class="current">代理創業成功心法</a>
+                <a href="join/index.php?index_id=26" >境內加盟流程</a>
+                <a href="join/index.php?index_id=28" >海外代理流程</a>
+                                    </div>
+                        </li>
+                        <li><a href="careers">菁英招募</a></li>
+						<li><a href="https://member.tp-tea.com/" target="_blank">會員卡專區</a></li>
+				    </ul><!--menu end-->
+				</nav><!--menuBox end-->
+				</div><!-- rightBox end -->
+        </div><!--wrapIndex end-->
+    </header><!--header end-->  
+    
+    <!--banner-->
+    <div class="bannerArea"><!--bannnerArea-->
+    	<div class="flowerTree"><!-- flowerTree -->
+    		<div class="tptea">© TP TEA 2017</div>
+    		<img src="images/bannerTree.jpg" alt="">
+    		<div class="flower flower01"><img src="images/flower01.png" alt=""></div>
+    		<div class="flower flower02"><img src="images/flower02.png" alt=""></div>
+    		<div class="flower flower03"><img src="images/flower03.png" alt=""></div>
+    	</div><!-- flowerTree end -->
+       	<div class="wrapIndex b-box"><!--wrapIndex-->
+			<div class="lantern"><img src="images/lantern.png" alt=""></div>
+			<div class="topTree"></div>
+			<div class="bannerContent"><!-- bannerContent -->
+				<div class="top">
+					<h1><a href="http://tw.tp-tea.com/" title="茶湯會TP-TEA │ 外帶茶飲第一品牌">茶湯會TP-TEA │ 外帶茶飲第一品牌</a></h1>
+					<h2>創立於乙酉年</h2>
+				</div>
+				<p class="Txt">
+					四十年茶湯硬底子，品選茶葉真功夫。<br>
+					堅持以茶會友的初衷，為您真心做到最好。<br>
+					提供最用心的幸福好茶，感受每一杯的人情滋味。
+				</p>
+				<div class="languageBox"><!-- languageBox -->
+					<em>language</em>
+					<ul>
+						<li><a href="https://tw.tp-tea.com/" class="cookieLang">繁體版</a></li>
+						<li><a href="https://cn.tp-tea.com/" class="cookieLang">簡体版</a></li>
+						<li><a href="https://en.tp-tea.com/" class="cookieLang">English</a></li>
+					</ul>
+				</div><!-- languageBox end -->
+			</div><!-- bannerContent end -->
+        </div><!--wrapIndex end-->
+    </div><!--bannerArea end-->
+
+    <div class="mainArea"><!--mainArea-->
+        
+		<div class="newsArea"><!-- newsArea -->
+			<div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+				            
+            <ul class="clearfix" id="newsLink">
+            	<li class="clearfix">
+                	<div class="item clearfix"><!-- item -->
+						                        <div class="Img"><a href="news/ins.php?index_id=569"  title="【12月週三會員日】"><img src="upload/news_list_pic/578768e01a2be59f14051c0884246085.jpg"></a></div>
+                                                <div class="Txt b-box">
+                            <h3><a href="news/ins.php?index_id=569"  title="【12月週三會員日】">【12月週三會員日】</a></h3>
+                            <div class="date">2026.11.25</div>
+                            <p class="ellipsis">每週三專屬會員飲品優惠日～期待和您相見！</p>
+                            <div class="btn"><a href="news/ins.php?index_id=569"  title="【12月週三會員日】" class="btn01 btn01R">了解更多</a></div>
+                        </div>
+                    </div><!-- item end -->
+
+					                </li>
+            	<li class="clearfix">
+                	<div class="item clearfix"><!-- item -->
+						                        <div class="Img"><a href="news/ins.php?index_id=568"  title="海外新店開幕【San Ramon 店】"><img src="upload/news_list_pic/8e4ba4a529d4ce9f36af186cd956961a.jpg"></a></div>
+                                                <div class="Txt b-box">
+                            <h3><a href="news/ins.php?index_id=568"  title="海外新店開幕【San Ramon 店】">海外新店開幕【San Ramon 店】</a></h3>
+                            <div class="date">2026.11.25</div>
+                            <p class="ellipsis">加州據點再加一！</p>
+                            <div class="btn"><a href="news/ins.php?index_id=568"  title="海外新店開幕【San Ramon 店】" class="btn01 btn01R">了解更多</a></div>
+                        </div>
+                    </div><!-- item end -->
+
+					                </li>
+</ul>
+			</div><!--wrapIndex end-->
+		</div><!-- newsArea end-->
+
+        <div class="aboutArea"><!--aboutArea-->
+            <div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+				<h3 class="headerTitle">
+					<em>Creativity <br> Revolution of Tea</em>
+					<p>一杯茶，怎樣才叫好</p>
+					<b>相遇篇</b>
+				</h3>
+            	
+<ul id="banner">
+	<li>
+		<div class="Txt">
+			<h2>幸福之茶，人情之味。</h2>
+			<p>這是茶湯會的訴求與期望，不僅可以喝到幸福茶，更要讓真心調和推往更遠的各地，讓幸福的茶品讓更多人回甘。秉持著「以茶會友」的本念啟動了茶湯會。理想與熱情之外，為了滿足我們的「不滿足」，大膽的踏出縝密的每一步，希望可以更包容、更創新，顛覆千年的飲茶方式，承續現有的模式，更廣也更深入將熱茶冷飲風潮延伸下去！</p>
+		</div>
+		<div class="Img"><img src="upload/banner_home_about_list/15bda1a2a3693a9f6d93eb04b8ff4366.png" alt="幸福之茶，人情之味。"></div>
+	</li>
+	<!--<li><iframe src="https://www.youtube-nocookie.com/embed/Ov2Rq_YRSI0?rel=0;wmode=opaque" width="100%" height="530" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe></li>-->
+</ul>
+            </div><!--wrapIndex end-->
+        </div><!--aboutArea end-->
+		
+               <div class="exploreArea"><!-- exploreArea -->
+        	<div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+				<h3 class="headerTitle">
+					<b>調和篇</b>
+					<em>Creativity <br> Revolution of Tea</em>
+					<p>貼近生活的調茶藝術</p>
+				</h3>
+				<div class="m-sprite2"></div>
+				
+<ul class="exploreList clearfix" id="exploreList">
+    
+     <li class="list"><!--dataBox-->
+        <div class="item clearfix"><!--item-->
+						<div class="Img">
+				<a  title="茶與茶"><img src="upload/ad_explore_list/75626f3d065e3506a89dd7aeb09863b0.png" alt="茶與茶"></a>
+			</div>
+						<div class="Txt"><!--Txt-->
+				<h3><a  title="茶與茶"><b>茶</b>與茶</a></h3>
+				<p>掌握各式各樣茶葉的特性與不同的調泡方式，依各自獨特的風味，搭配精心嚴選的配料食材，調泡出獨家特色商品</p>
+			</div><!--Txt end-->
+        </div><!--item end-->
+    </li><!--dataBox-->
+  
+      
+     <li class="list"><!--dataBox-->
+        <div class="item clearfix"><!--item-->
+						<div class="Img">
+				<a  title="茶與人"><img src="upload/ad_explore_list/9582623d50a71c0e8cea7beebd753c94.png" alt="茶與人"></a>
+			</div>
+						<div class="Txt"><!--Txt-->
+				<h3><a  title="茶與人"><b>茶</b>與人</a></h3>
+				<p>重視員工成長教育，規畫調茶評鑑、口語禮儀等專業訓練課程，並不定期安排主題講座，建立全方位的人文環境，期許員工一同成長前進</p>
+			</div><!--Txt end-->
+        </div><!--item end-->
+    </li><!--dataBox-->
+  
+      
+     <li class="list"><!--dataBox-->
+        <div class="item clearfix"><!--item-->
+						<div class="Img">
+				<a  title="人與人"><img src="upload/ad_explore_list/4c9dd62e477ec476ae834b9e848c2a4e.png" alt="人與人"></a>
+			</div>
+						<div class="Txt"><!--Txt-->
+				<h3><a  title="人與人"><b>人</b>與人</a></h3>
+				<p>以茶會友，伴隨著親切招呼的互動，雙手奉上一杯幸福茶，讓茶友們每一口回甘，喝到的是滿滿的人情味</p>
+			</div><!--Txt end-->
+        </div><!--item end-->
+    </li><!--dataBox-->
+  
+  </ul>
+          	</div><!--wrapIndex end-->
+        </div><!-- exploreArea end-->
+		       
+        <div class="teaArea"><!-- teaArea -->
+            <div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+				<h3 class="headerTitle">
+					<em>Creativity <br> Revolution of Tea</em>
+					<p>品嘗美好幸福的起點</p>
+					<b>分享篇</b>
+				</h3>
+				
+
+
+	    
+	<div class="textBox"><!-- textBox -->
+		<h4>重新認識 什麼是「茶」。</h4>
+		<p>四十年茶湯硬底子，品選茶葉真功夫。堅持卓越的信念，為您真心做到最好。提供最創新、純粹、優質的用心好茶，感動每一個品嘗的味蕾。「好茶不需濃妝豔抹。」每一杯茶飲研發都融入了多年調茶專業的判斷，每一步驟都經過嚴格的重重把關，每一口都感受的到濃濃的人情溫度。</p>
+		<div class="btn"><a href="menu/" title="重新認識 什麼是「茶」。" class="btn01 btn01R">查看飲品菜單</a></div>
+	</div><!-- textBox end -->
+
+
+<ul class="teaList clearfix" id="drinkList">
+
+	    
+     <li><!--data-->
+        <div class="item clearfix"><!--item-->
+	        	        <div class="Img">
+	        	<a  title="觀音拿鐵"><img src="upload/ad_drink_list/2a18d37e00e173eccd31bd6cf2e43c30.jpg" alt="觀音拿鐵"></a>
+	        </div>
+	        	                </div><!--item end-->
+    </li><!--data-->
+
+
+	    
+     <li class="g-tl-4 g-tv-6 g-ml-12"><!--data-->
+        <div class="item clearfix"><!--item-->
+	        	        <div class="Img">
+	        	<a  title="翡翠檸檬"><img src="upload/ad_drink_list/bfde105fd0ef2c2ba5da47a4da11b617.jpg" alt="翡翠檸檬"></a>
+	        </div>
+	        	                </div><!--item end-->
+    </li><!--data-->
+
+	    
+     <li class="g-tl-4 g-tv-6 g-ml-12"><!--data-->
+        <div class="item clearfix"><!--item-->
+	        	        <div class="Img">
+	        	<a  title="珍珠紅豆拿鐵"><img src="upload/ad_drink_list/40aa99802aa874fb286c735fce104d41.jpg" alt="珍珠紅豆拿鐵"></a>
+	        </div>
+	        	                </div><!--item end-->
+    </li><!--data-->
+
+</ul>
+              </div><!--wrapIndex end-->
+        </div><!-- teaArea end -->
+
+        <div class="featureArea"><!-- featureArea -->
+			
+<ul class="clearfix" id="featureList">
+
+    
+     <li class="g-tl-4 g-tv-6 g-ml-12"><!--data-->
+                <div class="Img">
+        	<a href="strict/" title="好茶嚴格把關每一道工序"><img src="upload/ad_list/f48d6490497eca9d1f23b61dffd5df5b.jpg" alt="好茶嚴格把關每一道工序"></a>
+        </div>
+                <div class="item clearfix"><!--item-->
+            <div class="inner"><!-- inner -->
+	            <div class="Txt"><!--Txt-->
+	                <h3><strong><a href="strict/" title="好茶嚴格把關每一道工序">好茶<em>嚴格把關每一道工序</em></a></strong></h3>
+	                <p>從產地到製程，嚴格把關每一道工序，並細心選用各式各樣的茶葉品種，充分掌握其特性與適當的調泡手法，搭配多樣百變的配料食材，凸顯不同茶品其獨特的口感香氣，調泡出獨家特色商品。</p>
+	                <div class="btn">
+	                	<a href="strict/" title="好茶嚴格把關每一道工序" class="btn01 btn01R">了解更多</a>
+	                </div>
+	            </div><!--Txt end-->
+	        </div><!-- inner end -->
+        </div><!--item end-->
+    </li><!--data-->
+  
+      
+     <li class="g-tl-4 g-tv-6 g-ml-12"><!--data-->
+                <div class="Img">
+        	<a href="about/" title="人情一期一會的真誠感動"><img src="upload/ad_list/3654594a07cd2be6aebffbf84889d8ef.jpg" alt="人情一期一會的真誠感動"></a>
+        </div>
+                <div class="item clearfix"><!--item-->
+            <div class="inner"><!-- inner -->
+	            <div class="Txt"><!--Txt-->
+	                <h3><strong><a href="about/" title="人情一期一會的真誠感動">人情<em>一期一會的真誠感動</em></a></strong></h3>
+	                <p>茶湯會用心接承這一份以茶遞情的美好，嚴選每一款好茶，堅持每一杯現調。在競爭激烈、千變萬化的外帶茶飲市場中，始終秉持以真心調和令人回甘的幸福茶。</p>
+	                <div class="btn">
+	                	<a href="about/" title="人情一期一會的真誠感動" class="btn01 btn01R">了解更多</a>
+	                </div>
+	            </div><!--Txt end-->
+	        </div><!-- inner end -->
+        </div><!--item end-->
+    </li><!--data-->
+  
+      
+     <li class="g-tl-4 g-tv-6 g-ml-12"><!--data-->
+                <div class="Img">
+        	<a href="about/index.php?index_id=24" title="職人專業判斷 精準調控"><img src="upload/ad_list/e381da2384ddeaa3e84559e44b8ed72b.jpg" alt="職人專業判斷 精準調控"></a>
+        </div>
+                <div class="item clearfix"><!--item-->
+            <div class="inner"><!-- inner -->
+	            <div class="Txt"><!--Txt-->
+	                <h3><strong><a href="about/index.php?index_id=24" title="職人專業判斷 精準調控">職人<em>專業判斷 精準調控</em></a></strong></h3>
+	                <p>每款幸福上癮的好茶，由歷經數十年調茶經驗的研發團隊專業判斷、反覆測試，精準調控比例的穠纖合度，完美襯托茶感的迷人風味，成就無可取代的好茶滋味。</p>
+	                <div class="btn">
+	                	<a href="about/index.php?index_id=24" title="職人專業判斷 精準調控" class="btn01 btn01R">了解更多</a>
+	                </div>
+	            </div><!--Txt end-->
+	        </div><!-- inner end -->
+        </div><!--item end-->
+    </li><!--data-->
+  
+  
+</ul>
+          </div><!-- featureArea end -->
+
+        <div class="dailyArea"><!-- dailyArea -->
+        	<div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+				
+
+    
+    <!-- <h2>日常篇</h2> -->
+    <div class="left"><!-- left -->
+		<h3 class="headerTitle">
+			<em>Creativity <br> Revolution of Tea</em>
+			<p>享受你我的飲茶日常</p>
+			<b>日常篇</b>
+		</h3>
+		<div class="dailyList">
+<div class="item">
+<div class="icon"><img alt="" src="images/icon_daily01.png" /></div>
+
+<h4>會員集點優惠</h4>
+
+<p>1點折抵現金1元，<br />
+不限杯數、金額皆可折。</p>
+</div>
+
+<div class="item">
+<div class="icon"><img alt="" src="images/icon_daily02.png" /></div>
+
+<h4>網路登錄註冊</h4>
+
+<p>享即時線上點數查詢、<br />
+掛失點數轉移之消費保障。</p>
+</div>
+
+<div class="item">
+<div class="icon"><img alt="" src="images/icon_daily03.png" /></div>
+
+<h4>入會好禮</h4>
+
+<p>好禮優惠不定期更新。</p>
+</div>
+</div>		<div class="btn ">
+			<a href="https://page.line.me/bua8730m?openQrModal=true" target="_blank" class="btn01 btn01R">註冊會員</a>
+			<a href="//member.tp-tea.com/" target="_blank" class="btn01">會員登入</a>
+		</div>
+	</div><!-- left end -->
+
+	<div class="signPage"><img src="images/signImg.png" alt=""></div>
+
+	    
+        	</div><!--wrapIndex end-->
+        </div><!-- dailyArea end -->
+
+        <div class="mapArea"><!-- mapArea -->
+        	<div class="wrapIndex b-box clearfix"><!--wrapIndex-->
+        		<div class="inner"><!-- inner -->
+					<h3 class="headerTitle">
+						<em>Creativity <br> Revolution of Tea</em>
+						<b>久等了<br>與世界分享</b>
+						<p>引領世界茶飲風潮</p>
+					</h3>
+					
+
+	    
+    <!-- <h2>久等了與世界分享</h2> -->
+	<div class="Txt">
+		茶湯會將迎向全球市場，跨足海外。於2016年香港插旗展店，獲得各方好評，2017年前進上海，踏入華東地區，2018年拓展到日本、新加坡和美國區域，2020年邁向加拿大、泰國、菲律賓等地，未來將逐步擴展至東南亞、東北亞、歐美市場，讓茶湯會飲品深入世界的每一個角落。    </div>
+	
+	    
+					<div class="btn btnGroup">
+						<a href="store/" class="btn01 btn01R">尋找門市</a>
+						<a href="join/index.php?index_id=26" class="btn01">加入我們</a>
+					</div>
+				</div><!-- inner end-->
+        	</div><!--wrapIndex end-->
+        </div><!-- mapArea end -->
+
+    </div><!--mainArea end-->
+
+
+	<div class="fMenu ">
+		<ul class="clearfix">
+			<li><a href="store" class="store">門市查詢</a></li>
+			<li><a href="menu" class="menu">飲品一覽</a></li>
+			<li><a href="join/form.php" class="menu">加盟專區</a></li>
+			<li><a href="http://member.tp-tea.com/" target="_blank" class="tcard">會員卡專區</a></li>
+			<li><a class="goTop">回頁首</a></li>
+		</ul>
+	</div>
+    <!--footer-->
+    <footer class="clearfix"><!--footer-->
+		<div class="wrap b-box clearfix"><!--wrapIndex-->
+            <div class="downLogo"><a href="http://tw.tp-tea.com/" title="茶湯會"><img src="images/logo_h.png" alt="茶湯會"></a></div>
+            <div class="row"><!--row-->
+				<h5 class="copyright">
+<p><em>電話</em><a href="tel:886-4-2389-6909">886-4-2389-6909</a></p><br />
+<p><em>傳真</em>886-4-23894277</p><br />
+<p><em>加盟/客服專線</em><a href="tel:0800-800533">0800-800533</a></p><br />
+<p><em>地址</em>台中市南屯區龍富路三段565號2樓之1 <em>/</em><a href="http://tw.tp-tea.com/contact">聯絡我們 <i class="fa fa-envelope-o"></i></a></p></h5>                <!--social分享-->
+<div class="social"><!--social-->
+    <a class="fb" href="https://www.facebook.com/tptea2005/" target="_blank"><i class="fa fa-facebook-square"></i></a>
+    <a class="line" href="https://line.naver.jp/ti/p/fNRq8TYIaL" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="圖層_1" x="0px" y="0px" viewBox="0 0 183.433 173.511" style="enable-background:new 0 0 183.433 173.511;" xml:space="preserve" class="svg replaced-svg">
+        <path d="M183.386,70.704c-0.289-7.491-1.932-14.663-4.937-21.514c-6.256-14.268-16.528-25.032-29.549-33.255  C131.479,4.932,112.285,0.115,89.979,0c-2.006,0.124-5.82,0.281-9.619,0.606C70.566,1.442,61.08,3.673,51.921,7.219  c-15.101,5.846-28.187,14.56-38.25,27.425C5.831,44.666,1.049,55.975,0.154,68.728C-0.775,82.01,2.507,94.3,9.613,105.544  c8.252,13.058,19.762,22.445,33.436,29.319c11.559,5.811,23.861,9.089,36.684,10.539c2.479,0.28,4.229,2.276,4.166,4.766  c-0.037,1.442-0.242,2.881-0.399,4.319c-0.479,4.4-0.935,8.804-1.468,13.199c-0.539,4.442,3.966,7.116,7.854,5.193  c13.784-6.816,27.194-14.253,39.832-23.035c8.887-6.174,17.255-12.979,24.989-20.56c6.584-6.455,12.108-13.753,17.366-21.295  C179.898,96.765,183.916,84.446,183.386,70.704z M59.079,95.217c-0.9,1.201-2.151,1.811-3.63,1.817  c-6.274,0.025-12.549,0.044-18.824-0.005c-2.623-0.021-4.506-2.028-4.512-4.663c-0.015-5.924-0.004-11.848-0.004-17.772  c0-5.88-0.015-11.76,0.008-17.639c0.008-2.359,1.678-4.124,4.154-4.498c1.938-0.292,4.149,1.142,4.756,3.166  c0.184,0.614,0.196,1.294,0.197,1.944c0.012,9.478,0.008,18.956,0.008,28.434c0,1.845,0.004,1.849,1.9,1.851  c4.081,0.005,8.162-0.001,12.242,0.008c1.941,0.004,3.421,0.871,4.203,2.629C60.296,92.103,60.178,93.75,59.079,95.217z   M73.857,74.81c0,6.015,0.002,12.031-0.002,18.046c0,2.802-1.396,4.201-4.217,4.178c-0.867-0.007-1.768-0.024-2.594-0.253  c-1.339-0.371-2.143-1.354-2.297-2.748c-0.102-0.912-0.079-1.84-0.08-2.761c-0.004-11.372-0.004-22.744-0.002-34.116  c0.001-4.128,3.546-6.211,7.265-4.262c1.392,0.73,1.931,1.947,1.931,3.475C73.854,62.516,73.857,68.663,73.857,74.81z   M117.352,91.996c0,2.34-1.193,4.135-3.168,4.791c-2.013,0.668-3.756,0.049-5.27-1.907c-5.829-7.529-11.651-15.063-17.477-22.595  c-0.285-0.367-0.586-0.72-1.146-1.408c-0.038,0.85-0.076,1.303-0.076,1.755c-0.005,6.629,0.01,13.257-0.012,19.885  c-0.008,2.318-1.668,4.138-4.004,4.502c-2.062,0.321-4.238-1.051-4.897-3.147c-0.166-0.529-0.205-1.117-0.206-1.678  c-0.011-11.589-0.012-23.178-0.005-34.766c0.002-2.299,1.197-4.104,3.077-4.724c2.045-0.674,3.902-0.018,5.4,1.931  c5.804,7.549,11.603,15.101,17.405,22.65c0.283,0.367,0.496,0.715,0.793,1.071c0.122-0.05,0.272-0.101,0.272-0.151V76.66  c0-6.496,0.082-12.993,0.105-19.49c0.01-2.453,1.391-4.067,3.733-4.601c2.692-0.614,5.415,1.475,5.44,4.266  c0.039,3.95,0.035,7.901,0.035,11.852C117.354,76.457,117.355,84.226,117.352,91.996z M133.699,63.151  c0.1,1.751,0.023,3.512,0.025,5.269c0.004,1.769,0.006,1.775,1.846,1.777c4.084,0.004,8.168-0.023,12.252,0.011  c3.113,0.025,5.027,2.303,4.594,5.376c-0.311,2.203-2.268,3.781-4.816,3.799c-4.128,0.027-8.257,0.061-12.384-0.024  c-1.282-0.027-1.562,0.435-1.511,1.585c0.076,1.754,0.091,3.517-0.004,5.268c-0.068,1.251,0.322,1.688,1.613,1.667  c4.127-0.07,8.256-0.054,12.383-0.014c3.187,0.03,5.098,2.204,4.729,5.276c-0.262,2.181-2.11,3.875-4.44,3.89  c-6.28,0.039-12.561,0.045-18.84-0.001c-2.621-0.02-4.531-2.022-4.539-4.65c-0.021-5.885-0.006-11.77-0.006-17.655  c-0.002-5.753-0.006-11.506,0-17.26c0.004-3.1,1.877-5.029,4.98-5.042c6.017-0.027,12.033-0.024,18.05,0  c2.351,0.01,4.292,1.463,4.741,3.438c0.499,2.192-0.364,4.318-2.303,5.237c-0.756,0.359-1.686,0.477-2.539,0.487  c-4.084,0.048-8.168,0.055-12.252,0.002C134.104,61.572,133.63,61.907,133.699,63.151z"></path>
+    </svg>
+    </a>
+        <a class="ig" href="https://www.instagram.com/tptea.taiwan/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+</div><!--social end-->            </div><!--row end-->
+    	</div><!--wrapIndex end-->
+    	<div class="copyrightBox"><!-- copyrightBox -->
+	        TP TEA 2017 © Copyright All Rights Reserved.
+	        <!--↓靜態-ibest-->
+	        <div class="translateIbest"><!--translate&ibest-->
+	            <div class="design clearfix">
+	                <span>
+						<a href="https://www.ibest.com.tw" target="_blank">網頁設計</a>‧<a href="https://www.ibest.com.tw" target="_blank">iBest</a>
+	                </span>
+	            </div>
+	        </div><!--translate&ibest end-->
+    	</div><!-- copyrightBox end-->
+    </footer><!--footer end-->
+    <div class="sideFixedBox">
+    <a href="https://tw.tp-tea.com/join/form.php" class="join">加盟申請書</a>
+    <a href="javascript:;" class="goTop">goTop</a>
+</div></div><!--outerWrap end-->
+<!--general Js-->
+<script src="Scripts/svg.js"></script>
+<script type="text/javascript" src="Scripts/jsManage.js"></script>
+<script>
+	$(function() {
+		var $window = $(window);
+		$window.resize(function() {
+			//footer高度
+			// var footerH = $('footer').outerHeight();
+			// $('.mainArea').css('margin-bottom', footerH);
+		}).resize();
+		
+		$window.load(function() {
+			//banner
+			setTimeout(function() {
+				$('.flower, .topTree').addClass('show')
+			},3500);
+			
+			setTimeout(function() {
+				$('.logoSvg').addClass('show')
+			},5000);
+		})
+
+		$(window).scroll(function(){
+			if($(window).scrollTop() > 85 ){
+				$('header, .m_menu').stop().animate({top:0});
+			}else{
+				$('header, .m_menu').stop().animate({top:-90});
+			}
+		});
+
+
+	});
+</script>
+
+<!-- slick -->
+<link rel="stylesheet" href="Scripts/slick-slider/slick-theme.css">
+<link rel="stylesheet" href="Scripts/slick-slider/slick.css">
+<script src="Scripts/slick-slider/slick.min.js"></script>
+<script>
+	$(function() {
+		$('#drinkList').slick({
+			slidesToShow: 3,
+			cssEase: 'ease',
+			responsive:[
+				{
+					breakpoint: 769,
+					settings: {
+						slidesToShow: 2,
+						arrows: false,
+						dots: true
+					}
+				},
+				{
+					breakpoint: 481,
+					settings: {
+						slidesToShow: 1,
+						arrows: false,
+						dots: true
+					}
+				}
+			]
+		})
+
+		$('#newsLink').slick({
+			slidesToShow: 2,
+			cssEase: 'ease',
+			responsive:[
+				{
+					breakpoint: 1025,
+					settings: {
+						slidesToShow: 1,
+						arrows: false,
+						dots: true
+					}
+				}
+			]
+		})
+
+		$('#featureList').slick({
+			slidesToShow: 3,
+			cssEase: 'ease',
+			responsive:[
+				{
+					breakpoint: 1181,
+					settings: {
+						slidesToShow: 2,
+						arrows: false,
+						dots: true
+					}
+				},
+				{
+					breakpoint: 641,
+					settings: {
+						slidesToShow: 1,
+						arrows: false,
+						dots: true
+					}
+				}
+			]
+		})
+
+		// $('.dailyList').slick({
+		// 	slidesToShow: 3,
+		// 	cssEase: 'ease',
+		// 	responsive:[
+		// 		{
+		// 			breakpoint: 481,
+		// 			settings: {
+		// 				slidesToShow: 1,
+		// 				arrows: false,
+		// 				dots: true
+		// 			}
+		// 		}
+		// 	]
+		// })
+
+		$(window).resize(function() {
+
+			if( $(window).width() < 769 ) {
+				$('#exploreList').slick({
+					responsive:[
+						{
+							breakpoint: 769,
+							settings: {
+								slidesToShow: 2,
+								arrows: false,
+								dots: true
+							}
+						},
+						{
+							breakpoint: 481,
+							settings: {
+								slidesToShow: 1,
+								arrows: false,
+								dots: true
+							}
+						}
+					]
+				})
+			}
+
+		}).resize();
+
+
+	});
+</script>
+<!--dotdot-->
+<script type="text/javascript" src="Scripts/jquery.dotdotdot-1.5.3.js"></script>
+<script type="text/javascript">
+	$(document).ready(function() {
+		$('.ellipsis').dotdotdot({
+			 wrap: 'letter',
+			 remove: [ ' ', ',', ';', '.', '!', '?' ]
+		});
+	});
+</script>
+
+<!--fancyBox-->
+<link rel="stylesheet" href="Scripts/fancybox/dist/jquery.fancybox.css">
+<script src="Scripts/fancybox/dist/jquery.fancybox.min.js"></script>
+<script>
+	$(function() {
+		$('.titan-lb').fancybox({
+			  thumbs : {
+			    showOnStart : true
+			  }
+		});
+		$('.openPic').fancybox({
+			  thumbs : {
+			    showOnStart : true
+			  }
+		});
+	})
+</script>
+
+<script src="Scripts/jquery.waypoints.min.js"></script>
+
+<!-- scrollreveal -->
+<script src="Scripts/scrollreveal.js"></script>
+<script>
+
+$(function(){
+
+    window.sr = ScrollReveal({mobile:false, scale:1, duration:800, easing:'linear'});
+
+    // Add class to <html> if ScrollReveal is supported
+
+    if (sr.isSupported()) {
+
+        document.documentElement.classList.add('sr');
+
+    }
+
+});
+$(window).load(function() {
+	sr.reveal('.newsArea ul li',{origin:'left', distance:'15px', delay:0, viewFactor:0.7},400);
+
+	sr.reveal('.aboutArea h3 em',{origin:'left', distance:'15px', delay:0, viewFactor:0.7},400);
+	sr.reveal('.aboutArea h3 p',{origin:'left', distance:'15px', delay:300, viewFactor:0.7},400);
+	sr.reveal('.aboutArea h3 b',{origin:'left', distance:'15px', delay:600, viewFactor:0.7},400);
+	sr.reveal('.aboutArea .Txt',{origin:'top', distance:'15px', delay:0, viewFactor:0.7},400);
+	sr.reveal('.aboutArea .Img',{opacity:0, delay:0, distance:'0px', viewFactor:0},150);
+
+	sr.reveal('.exploreArea h3 b',{origin:'right', distance:'15px', delay:0, viewFactor:0.7},300);
+	sr.reveal('.exploreArea h3 em',{origin:'right', distance:'15px', delay:200, viewFactor:0.7},300);
+	sr.reveal('.exploreArea h3 p',{origin:'right', distance:'15px', delay:400, viewFactor:0.7},300);
+	sr.reveal('.exploreList li',{origin:'top', distance:'15px', delay:600, viewFactor:0.7},300);
+
+	sr.reveal('.teaArea h3 em',{origin:'left', distance:'15px', delay:0, viewFactor:0.7},400);
+	sr.reveal('.teaArea h3 p',{origin:'left', distance:'15px', delay:300, viewFactor:0.7},400);
+	sr.reveal('.teaArea h3 b',{origin:'left', distance:'15px', delay:600, viewFactor:0.7},400);
+	sr.reveal('.teaArea .textBox',{origin:'top', distance:'15px', delay:600, viewFactor:0.7},400);
+	sr.reveal('.teaList li',{origin:'left', distance:'15px', delay:600, viewFactor:0.3},200);
+
+	sr.reveal('.featureArea li',{origin:'bottom', distance:'15px', delay:0, viewFactor:0.4},200);
+	sr.reveal('.featureArea li:nth-child(2)',{origin:'top', distance:'15px', delay:0, viewFactor:0.4},200);
+
+	sr.reveal('.dailyArea h3 em',{origin:'left', distance:'15px', delay:0, viewFactor:0.7},400);
+	sr.reveal('.dailyArea h3 p',{origin:'left', distance:'15px', delay:300, viewFactor:0.7},400);
+	sr.reveal('.dailyArea h3 b',{origin:'left', distance:'15px', delay:400, viewFactor:0.7},400);
+	sr.reveal('.dailyList .item',{origin:'top', distance:'15px', delay:500, viewFactor:0.7},400);
+
+	sr.reveal('.dailyArea .signPage',{origin:'bottom', scale: 1.03, delay:800, viewFactor:0.7},400);
+
+	sr.reveal('.mapArea h3 em',{origin:'top', distance:'15px', delay:0, viewFactor:0.7},400);
+	sr.reveal('.mapArea h3 b',{origin:'top', distance:'15px', delay:300, viewFactor:0.7},400);
+	sr.reveal('.mapArea h3 p',{origin:'top', distance:'15px', delay:600, viewFactor:0.7},400);
+
+	sr.reveal('.mapArea .Txt',{origin:'top', distance:'15px', delay:600, viewFactor:0.7},400);
+
+	sr.reveal('.mapArea .btn',{origin:'bottom', distance:'15px', delay:0, viewFactor:0.7},400);
+
+	sr.reveal('footer',{origin:'top', distance:'15px', delay:0, viewFactor:0.2},200);
+
+	$('.mapArea h3.headerTitle').waypoint(function(){
+		$(this).addClass('show');
+	},{
+		offset: '70%'
+	});
+})
+</script>
+
+<script>
+$(function(){
+	$('.item').click(function(){
+		if($(this).hasClass('hasVideo') && isMobile==true){
+			var href= $(this).siblings().find('a').attr('href');
+			window.open(href);
+		}else if($(this).hasClass('hasVideo') && isMobile==false){
+			$(this).siblings().find('a').eq(0).click();
+		}else if($(this).hasClass('hasAlbum')){
+			$(this).siblings().find('a').eq(0).click();
+		}
+	});
+});
+</script>
+
+<!--ga event-->
+<script>
+$(function(){
+	$('.newsArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '精選訊息');
+		this.destroy()
+	});
+	$('.aboutArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '品牌簡介');
+		this.destroy()
+	});
+	$('.exploreArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '流水動畫');
+		this.destroy()
+	});
+	$('.teaArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '茶飲介紹');
+		this.destroy()
+	});
+	$('.featureArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '三特色');
+		this.destroy()
+	});
+	$('.dailyArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '會員篇');
+		this.destroy()
+	});
+	$('.mapArea').waypoint(function(){
+    	ga('send', 'event', '首頁', 'scroll', '門市篇');
+		this.destroy()
+	});
+	
+	$('.m_menu .main').click(function(){
+    	ga('send', 'event', 'mobileMenu', 'click', '打開選單');
+	});
+	$('.m_menu .m_logo').click(function(){
+    	ga('send', 'event', 'mobileMenu', 'click', '回首頁LOGO');
+	});
+	
+	$('.fMenu .store').click(function(){
+    	ga('send', 'event', 'FooterMenu', 'click', '門市查詢');
+	});
+	$('.fMenu .menu').click(function(){
+    	ga('send', 'event', 'FooterMenu', 'click', '飲品一覽');
+	});
+	$('.fMenu .tcard').click(function(){
+    	ga('send', 'event', 'FooterMenu', 'click', '會員卡專區');
+	});
+	$('.fMenu .goTop').click(function(){
+    	ga('send', 'event', 'FooterMenu', 'click', '回頁首');
+	});
+});
+</script>
+</body>
+</html>

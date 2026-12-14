@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /artware_cms/
+Disallow: /includes/
+Disallow: /upload/
+
+
+

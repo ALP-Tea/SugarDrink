@@ -1,0 +1,22 @@
+{
+ "slug": "peaktea",
+ "brand_name": "青山",
+ "homepage": "https://peak-tea.com/",
+ "menu_items": 42,
+ "stores": 92,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://peak-tea.com/classic-tea/",
+  "https://peak-tea.com/limited/"
+ ],
+ "store_sources": [
+  "https://peak-tea.com/all-stores/"
+ ],
+ "issues": [
+  "no prices in text: product cards/detail pages print none; full menu /tea-menu/ is an image"
+ ],
+ "requests": {
+  "cache_hit": 13
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

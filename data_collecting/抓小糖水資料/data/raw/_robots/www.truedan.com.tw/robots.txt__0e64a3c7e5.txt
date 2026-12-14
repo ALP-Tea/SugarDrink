@@ -1,0 +1,11 @@
+Sitemap: http://sample.dodobo.net/sitemap.xml
+User-agent: *
+Disallow: /manager_admin/
+Disallow: /*.html$
+Disallow: /css/
+Disallow: /assets/
+Disallow: /js/
+Disallow: /xml/
+Disallow: /web_customer_field/
+Disallow: /manager_admin/upload_file/
+//Allow

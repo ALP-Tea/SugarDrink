@@ -1,0 +1,15 @@
+{
+ "url": "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=4",
+ "final_url": "https://hechaloutea.com.tw/shops/page/4/?location=taiwan-area",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 107844,
+ "body_file": "shops_location_taiwan-area_paged_4__e3715ce727.html",
+ "error": "",
+ "elapsed_s": 0.81,
+ "fetched_at": "2026-12-13T01:05:34+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

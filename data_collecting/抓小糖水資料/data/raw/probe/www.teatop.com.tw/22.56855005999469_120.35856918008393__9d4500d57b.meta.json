@@ -1,0 +1,15 @@
+{
+ "url": "https://www.teatop.com.tw/22.56855005999469, 120.35856918008393",
+ "final_url": "https://www.teatop.com.tw/22.56855005999469,%20120.35856918008393/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 404,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 56366,
+ "body_file": "22.56855005999469_120.35856918008393__9d4500d57b.html",
+ "error": "",
+ "elapsed_s": 0.06,
+ "fetched_at": "2026-12-13T00:44:48+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,21 @@
+併行測試｜PostgreSQL 17.11｜default_transaction_isolation=read committed
+
+T1 原子累加 increment_store_view(9)｜50 個連線同時呼叫
+   before=6 after=56 增加=50（預期 50）
+
+T2 對照組：SELECT 後在應用端 +1 再 UPDATE｜50 個連線同時執行
+   before=6 after=7 增加=1（遺失 49 次更新）
+
+T3 登入失敗計數（現行寫法：讀出次數，驗證密碼約 0.2 秒，再寫回 次數+1）｜同一帳號 20 次錯誤密碼同時送出
+   最終 failed_login_attempts=1（實際失敗 20 次）；被鎖定=f；讀到「未鎖定」而得以驗證密碼的請求=20
+
+T3-fix 改寫：UPDATE ... SET failed_login_attempts = failed_login_attempts + 1 ... WHERE 未鎖定 RETURNING
+   最終 failed_login_attempts=5；拿到計數（可繼續驗證密碼）的請求=5（預期 5）
+
+T4 同一使用者對同一飲品同時送出 20 次評分（INSERT ... ON CONFLICT DO UPDATE）
+   該使用者對此飲品的列數=1（預期 1）；最後狀態 score=2 / is_edited=true；錯誤數=0
+
+T5 同一使用者對同一飲品同時按 10 次收藏（toggle_favorite 的 DELETE→INSERT）
+   最後收藏列數=1；因主鍵衝突失敗（SQLSTATE 23505，API 會回 500）的請求=9
+
+（測試資料庫 sugardrink_cc 已刪除）

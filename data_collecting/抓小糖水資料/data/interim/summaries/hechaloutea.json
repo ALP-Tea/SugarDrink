@@ -1,0 +1,31 @@
+{
+ "slug": "hechaloutea",
+ "brand_name": "鶴茶樓",
+ "homepage": "https://hechaloutea.com.tw/",
+ "menu_items": 12,
+ "stores": 69,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://hechaloutea.com.tw/",
+  "https://hechaloutea.com.tw/new_hcl_2_07/",
+  "https://hechaloutea.com.tw/new_hcl_blackoolongtea_series/",
+  "https://hechaloutea.com.tw/new_hcl_redoolongtea_series/",
+  "https://hechaloutea.com.tw/new_hcl_whiteoolongtea_series/"
+ ],
+ "store_sources": [
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area",
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=2",
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=3",
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=7",
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=4",
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=5",
+  "https://hechaloutea.com.tw/shops/?location=taiwan-area&paged=6"
+ ],
+ "issues": [
+  "menu: prices only in the JPG menu on /drinks/ -> names from the 2.0 series news posts, no prices"
+ ],
+ "requests": {
+  "cache_hit": 13
+ },
+ "ran_at": "2026-12-13T01:31:47+08:00"
+}

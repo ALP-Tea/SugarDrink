@@ -1,0 +1,998 @@
+product_id,brand_name,product_name,raw_category,categories_joined,base,default_price,price_source,price_basis,price_m,price_l,price_single,sizes,price_region,note,source_url
+1,清心福全,烏龍綠茶(翡翠烏龍),茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+2,清心福全,特級綠茶,茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+3,清心福全,錫蘭紅茶,茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+4,清心福全,極品菁茶,茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+5,清心福全,原鄉四季,茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+6,清心福全,特選普洱,茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+7,清心福全,嚴選高山茶,茗品系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+8,清心福全,相思紅豆奶茶,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+9,清心福全,琥珀黑糖奶茶,奶茶系列／奶茶推薦,奶類、調飲,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+10,清心福全,茶凍奶綠,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+11,清心福全,珍珠奶茶,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,official alias: 波霸奶茶,https://www.chingshin.tw/product.php
+12,清心福全,錫蘭奶紅,奶茶系列／奶茶推薦,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+13,清心福全,烏龍奶茶,奶茶系列／奶茶推薦,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+14,清心福全,特級奶綠,奶茶系列／奶茶推薦,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+15,清心福全,仙草凍奶茶,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+16,清心福全,椰果奶茶,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+17,清心福全,布丁奶茶,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+18,清心福全,咖啡凍奶茶,奶茶系列／奶茶推薦,奶類,coffee,60,estimated_model,base[coffee]=65 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+19,清心福全,粉圓奶茶,奶茶系列／奶茶推薦,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+20,清心福全,蜜香奶茶,奶茶系列／奶茶推薦,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+21,清心福全,芝麻奶茶,奶茶系列／奶茶推薦,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+22,清心福全,相思紅豆鮮奶茶,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+23,清心福全,珍珠琥珀黑糖鮮奶,鮮奶／拿鐵系列,奶類、調飲,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+24,清心福全,甘蔗鮮奶,鮮奶／拿鐵系列,奶類、調飲,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+25,清心福全,雙凍拿鐵,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+26,清心福全,茉綠茶凍拿鐵,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,official alias: 茉綠茶凍綠茶拿鐵,https://www.chingshin.tw/product.php
+27,清心福全,紅茶拿鐵,鮮奶／拿鐵系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,official alias: 鮮奶茶,https://www.chingshin.tw/product.php
+28,清心福全,珍珠紅茶拿鐵,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,official alias: 珍珠鮮奶茶,https://www.chingshin.tw/product.php
+29,清心福全,清心隱藏版 - 珍珠蜜香鮮奶普洱,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+30,清心福全,頂級可可拿鐵,鮮奶／拿鐵系列,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+31,清心福全,鮮奶冬瓜,鮮奶／拿鐵系列,奶類、調飲,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+32,清心福全,咖啡拿鐵,鮮奶／拿鐵系列,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+33,清心福全,粉圓鮮奶茶,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,official alias: 粉圓紅茶拿鐵,https://www.chingshin.tw/product.php
+34,清心福全,珍珠芝麻紅茶拿鐵,鮮奶／拿鐵系列,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+35,清心福全,濃情巧克力拿鐵,鮮奶／拿鐵系列,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+36,清心福全,妃嚐美荔(蘆薈荔枝紅茶),特調系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+37,清心福全,荔枝紅茶,特調系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+38,清心福全,Red Bull巨峰葡萄能量果醋,特調系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+39,清心福全,Red Bull巨峰葡萄能量優多,特調系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+40,清心福全,Red Bull 紅牛能量藍莓蜜,特調系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+41,清心福全,Red Bull紅牛能量紅茶,特調系列,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+42,清心福全,梅子綠茶,特調系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+43,清心福全,蜂蜜烏龍,特調系列,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+44,清心福全,蜜香綠茶,特調系列,純茶、調飲,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+45,清心福全,頂級可可,特調系列,其他,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+46,清心福全,濃情巧克力,特調系列,其他,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+47,清心福全,蜜茶,特調系列,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+48,清心福全,情人茶,特調系列,純茶、調飲,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+49,清心福全,咖啡奶茶,特調系列,奶類,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+50,清心福全,紅柚茶凍綠,季節鮮果系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+51,清心福全,紅柚綠茶,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+52,清心福全,紅心芭樂檸檬,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+53,清心福全,蜜桃凍紅茶,季節鮮果系列,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+54,清心福全,甘蔗金桔,季節鮮果系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+55,清心福全,甘蔗菁茶,季節鮮果系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+56,清心福全,甘蔗四季,季節鮮果系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+57,清心福全,柳橙綠,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+58,清心福全,鳳梨紅茶,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+59,清心福全,蜜香檸檬,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+60,清心福全,蘆薈蜜香檸檬,季節鮮果系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+61,清心福全,金桔檸檬,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+62,清心福全,檸檬紅茶,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+63,清心福全,檸檬綠茶,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+64,清心福全,檸檬汁,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+65,清心福全,桔茶,季節鮮果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+66,清心福全,雙Q百香果綠茶,冬瓜／百香果系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+67,清心福全,百香果綠茶,冬瓜／百香果系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+68,清心福全,冬瓜茶,冬瓜／百香果系列,調飲,herbal,40,estimated_model,base[herbal]=50 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+69,清心福全,冬瓜菁茶,冬瓜／百香果系列,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+70,清心福全,冬瓜檸檬,冬瓜／百香果系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+71,清心福全,優多紅柚茶凍,優多系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+72,清心福全,紅心芭樂優多,優多系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+73,清心福全,優多百香果綠茶,優多系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+74,清心福全,優多綠茶,優多系列,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+75,清心福全,蘆薈優多綠茶,優多系列,純茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+76,清心福全,優多檸檬,優多系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+77,清心福全,優多藍莓醋,優多系列,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+78,清心福全,冰淇淋紅茶,冰淇淋系列,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+79,清心福全,冰淇淋奶茶,冰淇淋系列,奶類、調飲,milk,55,estimated_model,base[milk]=58 +foam10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+80,清心福全,珍珠冰淇淋布丁紅茶,冰淇淋系列,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +foam10 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+81,清心福全,荔枝蘋果醋,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+82,清心福全,蘋果醋,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+83,清心福全,蘋果醋紅茶,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+84,清心福全,蜜香蘋果醋,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+85,清心福全,藍莓醋,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+86,清心福全,蘆薈藍莓醋,果醋系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+87,清心福全,蜜香藍莓醋,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+88,清心福全,蘆薈蘋果醋,果醋系列,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+89,清心福全,蜜香蘋果醋紅茶,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+90,清心福全,藍莓醋紅茶,果醋系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+91,清心福全,白韻杏仁頂級可可,冬季熱飲系列,其他,coffee,65,estimated_model,base[coffee]=65 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+92,清心福全,白韻杏仁鮮奶,冬季熱飲系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+93,清心福全,白韻杏仁奶,冬季熱飲系列,奶類,milk,55,estimated_model,base[milk]=58 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+94,清心福全,桂圓茶,冬季熱飲系列,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+95,清心福全,桂圓鮮奶茶,冬季熱飲系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+96,清心福全,薑薑好茶,冬季熱飲系列,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+97,清心福全,薑薑奶茶,冬季熱飲系列,奶類,milk,55,estimated_model,base[milk]=58 +seasonal10 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+98,清心福全,益生菌纖維奶茶,益生菌纖維系列,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+99,清心福全,益生菌纖維綠茶,益生菌纖維系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+100,清心福全,益生菌纖維紅茶,益生菌纖維系列,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chingshin.tw/product.php
+101,迷客夏,太妃伯爵布朗拿鐵,季節限定,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,L,,,https://www.milksha.com/products_detail.php?cID=13
+102,迷客夏,娜杯太妃QQ,季節限定,調飲,fruit,75,estimated_model,base[fruit]=60 +chewy5 +seasonal10,,,,L,,,https://www.milksha.com/products_detail.php?cID=13
+103,迷客夏,太妃烏龍拿鐵,季節限定,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,L,,,https://www.milksha.com/products_detail.php?cID=13
+104,迷客夏,太妃焙焙拿鐵,季節限定,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,L,,,https://www.milksha.com/products_detail.php?cID=13
+105,迷客夏,伯爵可可拿鐵,季節限定,奶類,coffee,90,estimated_model,base[coffee]=65 +fresh_milk15 +seasonal10,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=13
+106,迷客夏,法芙娜可可鮮奶,季節限定,奶類,coffee,90,estimated_model,base[coffee]=65 +fresh_milk15 +seasonal10,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=13
+107,迷客夏,京都極選抹茶鮮奶,季節限定,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=13
+108,迷客夏,京都極選抹茶,季節限定,純茶,tea,50,estimated_model,base[tea]=40 +seasonal10,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=13
+109,迷客夏,靜岡焙焙烏龍拿鐵,季節限定,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=13
+110,迷客夏,靜岡焙焙鮮奶,季節限定,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=13
+111,迷客夏,娜杯紅茶,醇萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.milksha.com/products_detail.php?cID=1
+112,迷客夏,英倫伯爵紅茶,醇萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.milksha.com/products_detail.php?cID=1
+113,迷客夏,大正醇香紅茶,醇萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.milksha.com/products_detail.php?cID=1
+114,迷客夏,原片初露青茶,醇萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.milksha.com/products_detail.php?cID=1
+115,迷客夏,茉莉原淬綠茶,醇萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.milksha.com/products_detail.php?cID=1
+116,迷客夏,琥珀高峰烏龍,醇萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.milksha.com/products_detail.php?cID=1
+117,迷客夏,娜杯紅茶拿鐵,醇濃鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+118,迷客夏,伯爵紅茶拿鐵,醇濃鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+119,迷客夏,大正紅茶拿鐵,醇濃鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.milksha.com/products_detail.php?cID=5
+120,迷客夏,琥珀烏龍拿鐵,醇濃鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+121,迷客夏,茉香綠茶拿鐵,醇濃鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+122,迷客夏,原片青茶拿鐵,醇濃鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+123,迷客夏,珍珠伯爵紅茶拿鐵,醇濃鮮奶茶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+124,迷客夏,珍珠大正紅茶拿鐵,醇濃鮮奶茶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+125,迷客夏,珍珠娜杯紅茶拿鐵,醇濃鮮奶茶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=5
+126,迷客夏,輕纖蕎麥茶,無咖啡因,其他,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.milksha.com/products_detail.php?cID=10
+127,迷客夏,桂香輕蕎麥,無咖啡因,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://www.milksha.com/products_detail.php?cID=10
+128,迷客夏,輕纖蕎麥拿鐵,無咖啡因,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=10
+129,迷客夏,焙香決明大麥,無咖啡因,其他,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.milksha.com/products_detail.php?cID=10
+130,迷客夏,焙香大麥拿鐵,無咖啡因,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=10
+131,迷客夏,原鄉冬瓜茶,無咖啡因,調飲,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.milksha.com/products_detail.php?cID=10
+132,迷客夏,冬瓜檸檬,無咖啡因,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=10
+133,迷客夏,冬瓜麥茶,無咖啡因,調飲,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.milksha.com/products_detail.php?cID=10
+134,迷客夏,芋頭鮮奶,醇濃綠光鮮奶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=3
+135,迷客夏,珍珠鮮奶,醇濃綠光鮮奶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=3
+136,迷客夏,手炒黑糖鮮奶,醇濃綠光鮮奶,奶類、調飲,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=3
+137,迷客夏,嫩仙草凍奶,醇濃綠光鮮奶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,M/L,,,https://www.milksha.com/products_detail.php?cID=3
+138,迷客夏,桂香原片青,鮮調果茶,果茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+139,迷客夏,桂香青檸蜂蜜粉粿,鮮調果茶,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+140,迷客夏,白甘蔗青茶,鮮調果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+141,迷客夏,冬瓜青茶,鮮調果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+142,迷客夏,柳丁綠茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+143,迷客夏,柳丁青茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.milksha.com/products_detail.php?cID=6
+144,迷客夏,青檸香茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+145,迷客夏,蜂蜜檸檬晶凍,鮮調果茶,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+146,迷客夏,香柚綠茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+147,迷客夏,養樂多綠,鮮調果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+148,迷客夏,冰萃柳丁,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.milksha.com/products_detail.php?cID=6
+149,可不可熟成紅茶,極上焙茶烏龍奶,季節限定,奶類,milk,70,official_L,printed L (北部及離島),55,70,,M/L,北部及離島,,https://kebuke.com/menu/
+150,可不可熟成紅茶,白玉紅豆烏龍歐蕾,季節限定,奶類、調飲,milk,85,official_L,printed L (北部及離島),70,85,,M/L,北部及離島,,https://kebuke.com/menu/
+151,可不可熟成紅茶,黑葉荔枝烏龍,季節限定,果茶,fruit,65,official_L,printed L (北部及離島),55,65,,M/L,北部及離島,,https://kebuke.com/menu/
+152,可不可熟成紅茶,熟成紅茶,乎乾 好茶 Classic,純茶,tea,40,official_L,printed L (北部及離島),35,40,,M/L,北部及離島,,https://kebuke.com/menu/
+153,可不可熟成紅茶,麗春紅茶,乎乾 好茶 Classic,純茶,tea,40,official_L,printed L (北部及離島),35,40,,M/L,北部及離島,,https://kebuke.com/menu/
+154,可不可熟成紅茶,春芽綠茶,乎乾 好茶 Classic,純茶,tea,40,official_L,printed L (北部及離島),35,40,,M/L,北部及離島,,https://kebuke.com/menu/
+155,可不可熟成紅茶,胭脂紅茶,乎乾 好茶 Classic,純茶,tea,50,official_L,printed L (北部及離島),45,50,,M/L,北部及離島,,https://kebuke.com/menu/
+156,可不可熟成紅茶,茶花輕焙烏龍,乎乾 好茶 Classic,純茶,tea,50,official_L,printed L (北部及離島),45,50,,M/L,北部及離島,,https://kebuke.com/menu/
+157,可不可熟成紅茶,半熟烏龍,乎乾 好茶 Classic,純茶,tea,40,official_L,printed L (北部及離島),35,40,,M/L,北部及離島,,https://kebuke.com/menu/
+158,可不可熟成紅茶,雪花冷露,乎乾 冬瓜 White gourd,調飲,herbal,40,official_L,printed L (北部及離島),35,40,,M/L,北部及離島,,https://kebuke.com/menu/
+159,可不可熟成紅茶,熟成冷露,乎乾 冬瓜 White gourd,純茶、調飲,fruit,45,official_L,printed L (北部及離島),40,45,,M/L,北部及離島,,https://kebuke.com/menu/
+160,可不可熟成紅茶,春芽冷露,乎乾 冬瓜 White gourd,純茶、調飲,fruit,45,official_L,printed L (北部及離島),40,45,,M/L,北部及離島,,https://kebuke.com/menu/
+161,可不可熟成紅茶,胭脂冷露,乎乾 冬瓜 White gourd,調飲,herbal,50,official_L,printed L (北部及離島),45,50,,M/L,北部及離島,,https://kebuke.com/menu/
+162,可不可熟成紅茶,檸檬冷露,乎乾 冬瓜 White gourd,果茶、調飲,fruit,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+163,可不可熟成紅茶,半熟烏龍冷露,乎乾 冬瓜 White gourd,純茶、調飲,fruit,45,official_L,printed L (北部及離島),40,45,,M/L,北部及離島,,https://kebuke.com/menu/
+164,可不可熟成紅茶,熟檸紅茶,乎乾 手作 Mix tea,果茶,fruit,55,official_L,printed L (北部及離島),45,55,,M/L,北部及離島,,https://kebuke.com/menu/
+165,可不可熟成紅茶,春檸綠茶,乎乾 手作 Mix tea,果茶,fruit,55,official_L,printed L (北部及離島),45,55,,M/L,北部及離島,,https://kebuke.com/menu/
+166,可不可熟成紅茶,春梅冰茶,乎乾 手作 Mix tea,果茶,fruit,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+167,可不可熟成紅茶,金蜜熟成,乎乾 手作 Mix tea,純茶、調飲,fruit,63,official_L,printed L (北部及離島),53,63,,M/L,北部及離島,,https://kebuke.com/menu/
+168,可不可熟成紅茶,金蜜檸檬,乎乾 手作 Mix tea,果茶、調飲,fruit,63,official_L,printed L (北部及離島),53,63,,M/L,北部及離島,,https://kebuke.com/menu/
+169,可不可熟成紅茶,金蜜烏龍,乎乾 手作 Mix tea,純茶、調飲,fruit,63,official_L,printed L (北部及離島),53,63,,M/L,北部及離島,,https://kebuke.com/menu/
+170,可不可熟成紅茶,胭脂多多,乎乾 手作 Mix tea,調飲,tea,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+171,可不可熟成紅茶,茶花烏龍梅,乎乾 手作 Mix tea,果茶,fruit,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+172,可不可熟成紅茶,茶花烏龍多多,乎乾 手作 Mix tea,純茶、調飲,fruit,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+173,可不可熟成紅茶,蘋果麗春,乎乾 手作 Mix tea,果茶,fruit,69,official_L,printed L (北部及離島),59,69,,M/L,北部及離島,,https://kebuke.com/menu/
+174,可不可熟成紅茶,蘋果春芽,乎乾 手作 Mix tea,果茶,fruit,69,official_L,printed L (北部及離島),59,69,,M/L,北部及離島,,https://kebuke.com/menu/
+175,可不可熟成紅茶,蘋果茶花烏龍,乎乾 手作 Mix tea,果茶,fruit,75,official_L,printed L (北部及離島),65,75,,M/L,北部及離島,,https://kebuke.com/menu/
+176,可不可熟成紅茶,熟成歐蕾,乎乾 鮮奶茶 Tea Latte,奶類,milk,65,official_L,printed L (北部及離島),55,65,,M/L,北部及離島,,https://kebuke.com/menu/
+177,可不可熟成紅茶,冷露歐蕾,乎乾 鮮奶茶 Tea Latte,奶類、調飲,milk,65,official_L,printed L (北部及離島),55,65,,M/L,北部及離島,,https://kebuke.com/menu/
+178,可不可熟成紅茶,金蜜歐蕾,乎乾 鮮奶茶 Tea Latte,奶類、調飲,milk,70,official_L,printed L (北部及離島),60,70,,M/L,北部及離島,,https://kebuke.com/menu/
+179,可不可熟成紅茶,胭脂歐蕾,乎乾 鮮奶茶 Tea Latte,奶類,milk,69,official_L,printed L (北部及離島),59,69,,M/L,北部及離島,,https://kebuke.com/menu/
+180,可不可熟成紅茶,白玉歐蕾,乎乾 鮮奶茶 Tea Latte,奶類,milk,70,official_L,printed L (北部及離島),60,70,,M/L,北部及離島,,https://kebuke.com/menu/
+181,可不可熟成紅茶,半熟烏龍歐蕾,乎乾 鮮奶茶 Tea Latte,奶類,milk,69,official_L,printed L (北部及離島),59,69,,M/L,北部及離島,,https://kebuke.com/menu/
+182,可不可熟成紅茶,熟成奶茶,乎乾 奶茶 Milk Tea,奶類,milk,55,official_L,printed L (北部及離島),45,55,,M/L,北部及離島,,https://kebuke.com/menu/
+183,可不可熟成紅茶,春芽奶茶,乎乾 奶茶 Milk Tea,奶類,milk,55,official_L,printed L (北部及離島),45,55,,M/L,北部及離島,,https://kebuke.com/menu/
+184,可不可熟成紅茶,胭脂奶茶,乎乾 奶茶 Milk Tea,奶類,milk,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+185,可不可熟成紅茶,白玉奶茶,乎乾 奶茶 Milk Tea,奶類,milk,60,official_L,printed L (北部及離島),50,60,,M/L,北部及離島,,https://kebuke.com/menu/
+186,可不可熟成紅茶,茶花烏龍厚乳,乎乾 厚乳 Rich Latte,奶類,milk,69,official_L,printed L (北部及離島),59,69,,M/L,北部及離島,,https://kebuke.com/menu/
+187,可不可熟成紅茶,蘋果春芽厚乳,乎乾 厚乳 Rich Latte,奶類、果茶,milk,80,estimated_from_M,M 69 + brand L-M gap 10,69,,,M,北部及離島,,https://kebuke.com/menu/
+188,可不可熟成紅茶,半熟烏龍厚乳,乎乾 厚乳 Rich Latte,奶類,milk,69,official_L,printed L (北部及離島),59,69,,M/L,北部及離島,,https://kebuke.com/menu/
+189,麻古茶坊,濃厚芋泥鮮奶,季節限定,奶類,milk,90,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 +seasonal10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+190,麻古茶坊,芋泥波波鮮奶2.0,季節限定,奶類、調飲,milk,90,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 +seasonal10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+191,麻古茶坊,金絨芋泥鮮奶,季節限定,奶類,milk,90,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 +seasonal10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+192,麻古茶坊,葡萄果粒波波,季節限定,果茶、調飲,fruit,90,estimated_model,base[fruit]=60 +chewy5 +seasonal10 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+193,麻古茶坊,芝芝葡萄果粒,季節限定,果茶、調飲,fruit,100,estimated_model,base[fruit]=60 +foam10 +chewy5 +seasonal10 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+194,麻古茶坊,開心果椰水,季節限定,其他,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+195,麻古茶坊,開心果可可,季節限定,其他,coffee,75,estimated_model,base[coffee]=65 +seasonal10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=13
+196,麻古茶坊,芝芝金萱,芝芝系列,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=12
+197,麻古茶坊,芝芝金萱雙Q,芝芝系列,純茶、調飲,fruit,75,estimated_model,base[fruit]=60 +foam10 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=12
+198,麻古茶坊,芝芝阿華田,芝芝系列,調飲,coffee,75,estimated_model,base[coffee]=65 +foam10,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=12
+199,麻古茶坊,芝芝蜜桃紅茶,芝芝系列,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +foam10 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=12
+200,麻古茶坊,香橙果粒茶,果粒茶系列,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=11
+201,麻古茶坊,柳橙果粒茶,果粒茶系列,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=11
+202,麻古茶坊,葡萄柚果粒茶,果粒茶系列,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=11
+203,麻古茶坊,葡萄柚果粒蜜茶,果粒茶系列,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=11
+204,麻古茶坊,柳橙芒果果粒茶,果粒茶系列,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=11
+205,麻古茶坊,橙香紅萱,鮮果茶飲,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+206,麻古茶坊,柚香紅萱,鮮果茶飲,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+207,麻古茶坊,百香雙Q果,鮮果茶飲,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+208,麻古茶坊,百香綠茶,鮮果茶飲,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+209,麻古茶坊,翡翠柳橙,鮮果茶飲,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+210,麻古茶坊,蜂蜜檸檬,鮮果茶飲,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+211,麻古茶坊,柚香翡翠,鮮果茶飲,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=10
+212,麻古茶坊,粉粿金萱,原味茶,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+213,麻古茶坊,紅萱烏龍,原味茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+214,麻古茶坊,高山金萱茶,原味茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+215,麻古茶坊,翡翠綠茶,原味茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+216,麻古茶坊,錫蘭紅茶,原味茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+217,麻古茶坊,金萱雙Q,原味茶,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+218,麻古茶坊,蜜桃紅茶,原味茶,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=9
+219,麻古茶坊,錫蘭奶茶,濃醇系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=8
+220,麻古茶坊,蜜桃奶茶,濃醇系列,奶類、果茶,milk,70,estimated_model,base[milk]=58 +premium_fruit15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=8
+221,麻古茶坊,波霸奶茶,濃醇系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=8
+222,麻古茶坊,仙草凍奶茶,濃醇系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=8
+223,麻古茶坊,玫瑰奶茶,濃醇系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=8
+224,麻古茶坊,阿華田,濃醇系列,其他,coffee,65,estimated_model,base[coffee]=65,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=8
+225,麻古茶坊,粉粿紅茶拿鐵,香醇系列,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=7
+226,麻古茶坊,紅茶拿鐵,香醇系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=7
+227,麻古茶坊,波霸紅茶拿鐵,香醇系列,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=7
+228,麻古茶坊,阿華田拿鐵,香醇系列,奶類,coffee,80,estimated_model,base[coffee]=65 +fresh_milk15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=7
+229,麻古茶坊,玫瑰紅茶拿鐵,香醇系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=7
+230,麻古茶坊,梅子冰茶,獨家特調,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=6
+231,麻古茶坊,梅子綠茶,獨家特調,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=6
+232,麻古茶坊,養樂多綠茶,獨家特調,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=6
+233,麻古茶坊,蕎麥綠寶石,寶石系列(無咖啡因),純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,北部,,https://www.macutea.com.tw/drink.php?area=5&cat=389
+234,一沐日,輕香烏龍綠,茶人系列 原味茶,純茶,tea,45,official_single_size,only one size printed (660ml),,,45,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+235,一沐日,糯米香茶,茶人系列 原味茶,純茶,tea,45,official_single_size,only one size printed (660ml),,,45,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+236,一沐日,島韻紅茶,茶人系列 原味茶,純茶,tea,40,official_single_size,only one size printed (660ml),,,40,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+237,一沐日,炭培烏龍,茶人系列 原味茶,純茶,tea,40,official_single_size,only one size printed (660ml),,,40,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+238,一沐日,油切蕎麥茶,茶人系列 原味茶,其他,herbal,40,official_single_size,only one size printed (660ml),,,40,660ml,,remark: 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+239,一沐日,手採高山青,茶人系列 原味茶,純茶,tea,40,official_single_size,only one size printed (660ml),,,40,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+240,一沐日,牡丹紅柚,講究系列 風味茶,果茶,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,remark: 固定糖度; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+241,一沐日,粉粿牡丹紅柚,講究系列 風味茶,果茶、調飲,fruit,85,official_single_size,only one size printed (660ml),,,85,660ml,,remark: 固定糖度; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+242,一沐日,牡丹高山青,講究系列 風味茶,純茶,tea,60,official_single_size,only one size printed (660ml),,,60,660ml,,remark: 僅供正常與半糖兩種選擇; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+243,一沐日,牡丹蕎麥茶,講究系列 風味茶,其他,herbal,60,official_single_size,only one size printed (660ml),,,60,660ml,,remark: 僅供正常與半糖兩種選擇; 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+244,一沐日,粉粿牡丹檸檬,講究系列 風味茶,果茶、調飲,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,remark: 僅供正常與半糖兩種選擇; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+245,一沐日,酸梅湯烏龍綠,講究系列 風味茶,果茶,fruit,65,official_single_size,only one size printed (660ml),,,65,660ml,,remark: 甜度冰量固定; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+246,一沐日,輕檸烏龍綠,講究系列 風味茶,果茶,fruit,65,official_single_size,only one size printed (660ml),,,65,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+247,一沐日,糯香檸檬茶,講究系列 風味茶,果茶,fruit,65,official_single_size,only one size printed (660ml),,,65,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+248,一沐日,粉粿桂花檸檬,講究系列 風味茶,果茶、調飲,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,remark: 僅供正常或半糖兩種選擇; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+249,一沐日,粉粿黑糖檸檬,講究系列 風味茶,果茶、調飲,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,remark: 僅供正常或半糖兩種選擇; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+250,一沐日,荔枝烏龍,講究系列 風味茶,果茶,fruit,60,official_single_size,only one size printed (660ml),,,60,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+251,一沐日,荔枝蘆薈,講究系列 風味茶,果茶、調飲,fruit,65,official_single_size,only one size printed (660ml),,,65,660ml,,remark: 甜度冰量固定; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+252,一沐日,檸檬紅茶,講究系列 風味茶,果茶,fruit,60,official_single_size,only one size printed (660ml),,,60,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+253,一沐日,檸檬高山青,講究系列 風味茶,果茶,fruit,60,official_single_size,only one size printed (660ml),,,60,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+254,一沐日,桂花蕎麥茶,講究系列 風味茶,其他,herbal,60,official_single_size,only one size printed (660ml),,,60,660ml,,"remark: 僅供正常與半糖兩種選擇,推薦半糖; 無咖啡因; reference store: 一沐日 台北大安店",https://www.aniceholiday.com.tw/beverages/store/83
+255,一沐日,虎米Q桃,講究系列 風味茶,果茶、調飲,fruit,90,official_single_size,only one size printed (660ml),,,90,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+256,一沐日,虎蜜荔枝,講究系列 風味茶,果茶、調飲,fruit,90,official_single_size,only one size printed (660ml),,,90,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+257,一沐日,烏龍綠奶茶,香醇系列 奶茶,奶類,milk,60,official_single_size,only one size printed (660ml),,,60,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+258,一沐日,糯香奶茶,香醇系列 奶茶,奶類,milk,60,official_single_size,only one size printed (660ml),,,60,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+259,一沐日,粉粿黑糖奶茶,香醇系列 奶茶,奶類、調飲,milk,70,official_single_size,only one size printed (660ml),,,70,660ml,,remark: 僅供正常或半糖兩種選擇; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+260,一沐日,黃金蕎麥奶茶,香醇系列 奶茶,奶類,milk,55,official_single_size,only one size printed (660ml),,,55,660ml,,remark: 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+261,一沐日,逮丸奶茶,香醇系列 奶茶,奶類,milk,75,official_single_size,only one size printed (660ml),,,75,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+262,一沐日,極黑芝麻奶茶,香醇系列 奶茶,奶類,milk,70,official_single_size,only one size printed (660ml),,,70,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+263,一沐日,島韻紅奶茶,香醇系列 奶茶,奶類,milk,55,official_single_size,only one size printed (660ml),,,55,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+264,一沐日,烏龍奶茶,香醇系列 奶茶,奶類,milk,55,official_single_size,only one size printed (660ml),,,55,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+265,一沐日,高山青奶茶,香醇系列 奶茶,奶類,milk,55,official_single_size,only one size printed (660ml),,,55,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+266,一沐日,嫩仙草奶茶,香醇系列 奶茶,奶類,milk,65,official_single_size,only one size printed (660ml),,,65,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+267,一沐日,奶蓋烏龍綠,濃韻系列 芝士奶蓋,純茶、調飲,fruit,75,official_single_size,only one size printed (660ml),,,75,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+268,一沐日,奶蓋糯香茶,濃韻系列 芝士奶蓋,純茶、調飲,fruit,75,official_single_size,only one size printed (660ml),,,75,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+269,一沐日,奶蓋島韻紅,濃韻系列 芝士奶蓋,純茶、調飲,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+270,一沐日,奶蓋烏龍茶,濃韻系列 芝士奶蓋,純茶、調飲,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+271,一沐日,奶蓋蕎麥茶,濃韻系列 芝士奶蓋,調飲,herbal,70,official_single_size,only one size printed (660ml),,,70,660ml,,remark: 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+272,一沐日,奶蓋高山青,濃韻系列 芝士奶蓋,純茶、調飲,fruit,70,official_single_size,only one size printed (660ml),,,70,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+273,一沐日,烏龍綠鮮奶茶,自然系列 鮮奶茶,奶類,milk,80,official_single_size,only one size printed (660ml),,,80,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+274,一沐日,糯香鮮奶茶,自然系列 鮮奶茶,奶類,milk,80,official_single_size,only one size printed (660ml),,,80,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+275,一沐日,蕎麥鮮奶茶,自然系列 鮮奶茶,奶類,milk,75,official_single_size,only one size printed (660ml),,,75,660ml,,remark: 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+276,一沐日,烏龍鮮奶茶,自然系列 鮮奶茶,奶類,milk,75,official_single_size,only one size printed (660ml),,,75,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+277,一沐日,島韻紅鮮奶茶,自然系列 鮮奶茶,奶類,milk,75,official_single_size,only one size printed (660ml),,,75,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+278,一沐日,極黑芝麻鮮奶茶,自然系列 鮮奶茶,奶類,milk,85,official_single_size,only one size printed (660ml),,,85,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+279,一沐日,粉粿黑糖鮮奶茶,自然系列 鮮奶茶,奶類、調飲,milk,85,official_single_size,only one size printed (660ml),,,85,660ml,,remark: 僅供正常或半糖兩種選擇; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+280,一沐日,高山青鮮奶茶,自然系列 鮮奶茶,奶類,milk,75,official_single_size,only one size printed (660ml),,,75,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+281,一沐日,冬瓜紅茶,堅持系列 冬瓜茶,純茶、調飲,fruit,50,official_single_size,only one size printed (660ml),,,50,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+282,一沐日,冬瓜青茶,堅持系列 冬瓜茶,純茶、調飲,fruit,50,official_single_size,only one size printed (660ml),,,50,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+283,一沐日,冬瓜檸檬,堅持系列 冬瓜茶,果茶、調飲,fruit,55,official_single_size,only one size printed (660ml),,,55,660ml,,remark: 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+284,一沐日,冬瓜仙草蜜,堅持系列 冬瓜茶,調飲,herbal,55,official_single_size,only one size printed (660ml),,,55,660ml,,remark: 冰量固定; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+285,一沐日,冬瓜蕎麥茶,堅持系列 冬瓜茶,調飲,herbal,50,official_single_size,only one size printed (660ml),,,50,660ml,,remark: 無咖啡因; reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+286,一沐日,冬瓜烏龍茶,堅持系列 冬瓜茶,純茶、調飲,fruit,50,official_single_size,only one size printed (660ml),,,50,660ml,,reference store: 一沐日 台北大安店,https://www.aniceholiday.com.tw/beverages/store/83
+287,鶴茶樓,黑鶴烏龍,功夫烏龍系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,tea-base post: 黑鶴烏龍系列,https://hechaloutea.com.tw/new_hcl_blackoolongtea_series/
+288,鶴茶樓,黑鶴烏龍奶茶,黑鶴烏龍系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://hechaloutea.com.tw/new_hcl_blackoolongtea_series/
+289,鶴茶樓,功夫烏龍茶丸黑鶴那堤,黑鶴烏龍系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://hechaloutea.com.tw/new_hcl_blackoolongtea_series/
+290,鶴茶樓,黑鶴烏龍美式,黑鶴烏龍系列,純茶,coffee,65,estimated_model,base[coffee]=65,,,,,,,https://hechaloutea.com.tw/new_hcl_blackoolongtea_series/
+291,鶴茶樓,紅鶴烏龍,功夫烏龍系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,tea-base post: 紅鶴烏龍系列,https://hechaloutea.com.tw/new_hcl_redoolongtea_series/
+292,鶴茶樓,紅鶴那堤,紅鶴烏龍系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://hechaloutea.com.tw/new_hcl_redoolongtea_series/
+293,鶴茶樓,貴妃烏龍凍紅鶴烏龍,紅鶴烏龍系列,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://hechaloutea.com.tw/new_hcl_redoolongtea_series/
+294,鶴茶樓,白鶴烏龍,功夫烏龍系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,tea-base post: 白鶴烏龍系列,https://hechaloutea.com.tw/new_hcl_whiteoolongtea_series/
+295,鶴茶樓,白鶴那堤,白鶴烏龍系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://hechaloutea.com.tw/new_hcl_whiteoolongtea_series/
+296,鶴茶樓,蜜桃白鶴烏龍,水果茶系列,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,tea-base post: 白鶴烏龍系列,https://hechaloutea.com.tw/new_hcl_whiteoolongtea_series/
+297,鶴茶樓,荔枝白鶴烏龍,水果茶系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,remark: 含茶凍; tea-base post: 白鶴烏龍系列,https://hechaloutea.com.tw/new_hcl_whiteoolongtea_series/
+298,鶴茶樓,貴妃烏龍奶蓋白鶴烏龍,白鶴烏龍系列,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://hechaloutea.com.tw/new_hcl_whiteoolongtea_series/
+299,龜記茗品,極品紅茶,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (紅),https://www.guiji-group.com/drinks/detail/醇萃
+300,龜記茗品,翡翠綠茶,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (綠),https://www.guiji-group.com/drinks/detail/醇萃
+301,龜記茗品,三十三茶王,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (青),https://www.guiji-group.com/drinks/detail/醇萃
+302,龜記茗品,青四季春,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (青),https://www.guiji-group.com/drinks/detail/醇萃
+303,龜記茗品,三韻紅萱,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (紅),https://www.guiji-group.com/drinks/detail/醇萃
+304,龜記茗品,碎銀普洱茶,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (普洱),https://www.guiji-group.com/drinks/detail/醇萃
+305,龜記茗品,花沫烏龍,醇萃,純茶,tea,40,estimated_model,base[tea]=40,,,,,,cup tag (烏),https://www.guiji-group.com/drinks/detail/醇萃
+306,龜記茗品,紫葡三韻紅,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (葡),https://www.guiji-group.com/drinks/detail/果茶
+307,龜記茗品,紅柚紫葡凍飲,果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (葡),https://www.guiji-group.com/drinks/detail/果茶
+308,龜記茗品,紫葡蘆薈春,果茶,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,cup tag (葡),https://www.guiji-group.com/drinks/detail/果茶
+309,龜記茗品,蜜桃烏龍,果茶,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,cup tag (蜜),https://www.guiji-group.com/drinks/detail/果茶
+310,龜記茗品,蘋果紅萱,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (蘋),https://www.guiji-group.com/drinks/detail/果茶
+311,龜記茗品,柳丁翡翠,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (柳),https://www.guiji-group.com/drinks/detail/果茶
+312,龜記茗品,翡翠雷夢,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (夢),https://www.guiji-group.com/drinks/detail/果茶
+313,龜記茗品,百香綠茶,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (綠),https://www.guiji-group.com/drinks/detail/果茶
+314,龜記茗品,百香紅茶,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (紅),https://www.guiji-group.com/drinks/detail/果茶
+315,龜記茗品,紅柚翡翠,果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (柚),https://www.guiji-group.com/drinks/detail/果茶
+316,龜記茗品,梅好百香綠,鄉韻,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (梅),https://www.guiji-group.com/drinks/detail/鄉韻
+317,龜記茗品,梅好三韻紅凍飲,鄉韻,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (梅),https://www.guiji-group.com/drinks/detail/鄉韻
+318,龜記茗品,梅好翡翠綠,鄉韻,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (梅),https://www.guiji-group.com/drinks/detail/鄉韻
+319,龜記茗品,甘蔗四季春,鄉韻,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (甘),https://www.guiji-group.com/drinks/detail/鄉韻
+320,龜記茗品,楊桃雷夢,鄉韻,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (楊),https://www.guiji-group.com/drinks/detail/鄉韻
+321,龜記茗品,冬瓜雷夢,鄉韻,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (夢),https://www.guiji-group.com/drinks/detail/鄉韻
+322,龜記茗品,阿源楊桃綠茶,鄉韻,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (源),https://www.guiji-group.com/drinks/detail/鄉韻
+323,龜記茗品,阿源楊桃紅茶,鄉韻,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (源),https://www.guiji-group.com/drinks/detail/鄉韻
+324,龜記茗品,豆漿紅茶,鄉韻,奶類,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (豆),https://www.guiji-group.com/drinks/detail/鄉韻
+325,龜記茗品,冬瓜茶王,鄉韻,調飲,herbal,50,estimated_model,base[herbal]=50,,,,,,cup tag (冬),https://www.guiji-group.com/drinks/detail/鄉韻
+326,龜記茗品,珍珠奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,cup tag (珍),https://www.guiji-group.com/drinks/detail/奶茶
+327,龜記茗品,碎銀普洱奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (碎),https://www.guiji-group.com/drinks/detail/奶茶
+328,龜記茗品,茶王奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (王),https://www.guiji-group.com/drinks/detail/奶茶
+329,龜記茗品,翡翠奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (翠),https://www.guiji-group.com/drinks/detail/奶茶
+330,龜記茗品,極品奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (品),https://www.guiji-group.com/drinks/detail/奶茶
+331,龜記茗品,碎銀普洱鮮乳,小農鮮乳坊,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,cup tag (普),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+332,龜記茗品,巧克鮮乳茶,小農鮮乳坊,奶類,coffee,80,estimated_model,base[coffee]=65 +fresh_milk15,,,,,,cup tag (巧),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+333,龜記茗品,茶王鮮乳茶,小農鮮乳坊,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,cup tag (茶),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+334,龜記茗品,冬瓜鮮乳,小農鮮乳坊,奶類、調飲,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,cup tag (瓜),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+335,龜記茗品,龜記濃乳茶,小農鮮乳坊,奶類,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (龜),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+336,龜記茗品,翡翠鮮乳茶,小農鮮乳坊,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,cup tag (翡),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+337,龜記茗品,極品鮮乳茶,小農鮮乳坊,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,cup tag (極),https://www.guiji-group.com/drinks/detail/小農鮮乳坊
+338,龜記茗品,蜂蜜奶茶,蜜蜂工坊,奶類、調飲,milk,60,estimated_model,base[milk]=58,,,,,,cup tag (奶),https://www.guiji-group.com/drinks/detail/蜜蜂工坊
+339,龜記茗品,雷夢蘆薈蜜,蜜蜂工坊,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,cup tag (蜜),https://www.guiji-group.com/drinks/detail/蜜蜂工坊
+340,龜記茗品,蜂蜜雷夢,蜜蜂工坊,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (蜜),https://www.guiji-group.com/drinks/detail/蜜蜂工坊
+341,龜記茗品,蜂蜜花沫烏龍,蜜蜂工坊,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (烏),https://www.guiji-group.com/drinks/detail/蜜蜂工坊
+342,龜記茗品,蜂蜜四季春,蜜蜂工坊,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (春),https://www.guiji-group.com/drinks/detail/蜜蜂工坊
+343,龜記茗品,蜂蜜綠茶,蜜蜂工坊,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,cup tag (綠),https://www.guiji-group.com/drinks/detail/蜜蜂工坊
+344,大苑子,羽衣甘藍5蔬果汁,鮮搾果汁(無咖啡因),果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/fruitjuice/
+345,大苑子,天天5蔬果汁,鮮搾果汁(無咖啡因),果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/fruitjuice/
+346,大苑子,芭樂甘草,鮮搾果汁(無咖啡因),果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/fruitjuice/
+347,大苑子,芭樂檸檬,鮮搾果汁(無咖啡因),果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/fruitjuice/
+348,大苑子,芭樂梅,鮮搾果汁(無咖啡因),果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/fruitjuice/
+349,大苑子,番茄梅,鮮搾果汁(無咖啡因),果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/fruitjuice/
+350,大苑子,冰釀蜜朵朵,冰釀銀耳,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,also listed in 健康新選擇,https://www.dayungs.com/home/product/sweet/
+351,大苑子,鮮搾蘋果蜜朵朵,冰釀銀耳,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/sweet/
+352,大苑子,錫蘭紅茶蜜朵朵,冰釀銀耳,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/sweet/
+353,大苑子,繽紛雙Q茶,果茶系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.dayungs.com/home/product/
+354,大苑子,大苑子水果茶,果茶系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,also listed in 招牌飲品,https://www.dayungs.com/home/product/
+355,大苑子,台灣檸檬春烏龍,果茶系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/
+356,大苑子,鮮搾葡萄柚綠,果茶系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/
+357,大苑子,埔里百香果綠,果茶系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/
+358,大苑子,翡翠檸檬,果茶系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/
+359,大苑子,許慶良布丁鮮奶茶,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+360,大苑子,許慶良鮮奶茶,許慶良鮮乳,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.dayungs.com/home/product/milk/
+361,大苑子,許慶良鮮奶綠,許慶良鮮乳,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.dayungs.com/home/product/milk/
+362,大苑子,許慶良鮮奶冬瓜,許慶良鮮乳,奶類、調飲,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.dayungs.com/home/product/milk/
+363,大苑子,許慶良珍珠鮮奶茶,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+364,大苑子,許慶良觀音拿鐵,許慶良鮮乳,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.dayungs.com/home/product/milk/
+365,大苑子,許慶良珍珠鮮奶綠,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+366,大苑子,許慶良珍珠鮮奶冬瓜,許慶良鮮乳,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+367,大苑子,許慶良珍珠觀音拿鐵,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+368,大苑子,許慶良仙草凍鮮奶綠,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+369,大苑子,許慶良仙草凍鮮奶茶,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+370,大苑子,許慶良仙草凍鮮奶冬瓜,許慶良鮮乳,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+371,大苑子,許慶良仙草凍觀音拿鐵,許慶良鮮乳,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.dayungs.com/home/product/milk/
+372,大苑子,布丁奶茶,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.dayungs.com/home/product/teamilk/
+373,大苑子,台灣春烏龍,茶奶系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.dayungs.com/home/product/teamilk/
+374,大苑子,古城錫蘭紅茶,茶奶系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.dayungs.com/home/product/teamilk/
+375,大苑子,文山青茶,茶奶系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.dayungs.com/home/product/teamilk/
+376,大苑子,纖活綠茶,茶奶系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.dayungs.com/home/product/teamilk/
+377,大苑子,百年仙草干茶,茶奶系列,其他,herbal,55,estimated_model,base[herbal]=50 +chewy5,,,,,,,https://www.dayungs.com/home/product/teamilk/
+378,大苑子,奶茶,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.dayungs.com/home/product/teamilk/
+379,大苑子,纖活奶綠,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.dayungs.com/home/product/teamilk/
+380,大苑子,珍珠奶茶,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.dayungs.com/home/product/teamilk/
+381,大苑子,百年仙草凍奶茶,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.dayungs.com/home/product/teamilk/
+382,大苑子,珍珠纖活奶綠,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.dayungs.com/home/product/teamilk/
+383,大苑子,百年仙草凍纖活奶綠,茶奶系列,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.dayungs.com/home/product/teamilk/
+384,大苑子,真蜜桂花凍飲,特調系列,調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+385,大苑子,養樂多綠茶,特調系列,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+386,大苑子,蘋果醋冰茶,特調系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+387,大苑子,百年蜜仙草,特調系列,調飲,herbal,55,estimated_model,base[herbal]=50 +chewy5,,,,,,,https://www.dayungs.com/home/product/special/
+388,大苑子,古早味冬瓜茶,特調系列,調飲,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://www.dayungs.com/home/product/special/
+389,大苑子,冬瓜檸檬,特調系列,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+390,大苑子,冬瓜檸檬奇亞籽,特調系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.dayungs.com/home/product/special/
+391,大苑子,蜂蜜檸檬,特調系列,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+392,大苑子,蜂蜜檸檬奇亞籽,特調系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.dayungs.com/home/product/special/
+393,大苑子,柚美粒,特調系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+394,大苑子,蘋果多輕飲,特調系列,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/special/
+395,大苑子,檸檬愛玉,特調系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.dayungs.com/home/product/special/
+396,大苑子,百香愛玉,特調系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.dayungs.com/home/product/special/
+397,大苑子,Red Bull能量大吉利,品牌聯名,調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/red-bull/
+398,大苑子,Red Bull能量大巨峰,品牌聯名,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.dayungs.com/home/product/red-bull/
+399,大苑子,Red Bull能量小葡丁,品牌聯名,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/red-bull/
+400,大苑子,Red Bull能量小巨峰,品牌聯名,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.dayungs.com/home/product/red-bull/
+401,大苑子,窯燒桂圓茶,冬季限定,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,also listed in 熱飲推薦,https://www.dayungs.com/home/product/winter-limited/
+402,大苑子,許慶良窯燒桂圓鮮奶茶,冬季限定,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,,,also listed in 熱飲推薦,https://www.dayungs.com/home/product/winter-limited/
+403,大苑子,窯燒桂圓蜜朵朵,冬季限定,其他,herbal,60,estimated_model,base[herbal]=50 +seasonal10,,,,,,also listed in 熱飲推薦,https://www.dayungs.com/home/product/winter-limited/
+404,大苑子,許慶良紫米紅豆鮮奶,冬季限定,奶類,milk,90,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 +seasonal10,,,,,,,https://www.dayungs.com/home/product/winter-limited/
+405,大苑子,紫米紅豆奶茶,冬季限定,奶類,milk,70,estimated_model,base[milk]=58 +chewy5 +seasonal10,,,,,,,https://www.dayungs.com/home/product/winter-limited/
+406,大苑子,暖薑紅茶,冬季限定,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,北部限定,https://www.dayungs.com/home/product/winter-limited/
+407,大苑子,暖薑鮮奶茶,冬季限定,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +seasonal10,,,,,,北部限定,https://www.dayungs.com/home/product/winter-limited/
+408,大苑子,暖薑奶茶,冬季限定,奶類,milk,70,estimated_model,base[milk]=58 +seasonal10,,,,,,北部限定,https://www.dayungs.com/home/product/winter-limited/
+409,大苑子,柳丁茉莉凍飲,著時必喝,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/seasonal/
+410,大苑子,台灣鮮搾柳丁綠,著時必喝,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,also listed in 秋季限定(約9月-2月期間),https://www.dayungs.com/home/product/seasonal/
+411,大苑子,刺波鮮奶茶,著時必喝,奶類、果茶,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.dayungs.com/home/product/seasonal/
+412,大苑子,刺波輕檸,著時必喝,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/seasonal/
+413,大苑子,刺波芭樂,著時必喝,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.dayungs.com/home/product/seasonal/
+414,大苑子,巨峰葡萄冰茶,著時必喝,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.dayungs.com/home/product/seasonal/
+415,大苑子,巨峰葡萄雪沙,著時必喝,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.dayungs.com/home/product/seasonal/
+416,大苑子,巨峰葡萄芭樂,著時必喝,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.dayungs.com/home/product/seasonal/
+417,大苑子,鳳梨冰茶,春季限定(約2月-5月期間),果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+418,大苑子,芭梨戀人,春季限定(約2月-5月期間),其他,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+419,大苑子,鳳梨艾波,春季限定(約2月-5月期間),果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+420,大苑子,愛文芒果冰沙,夏季限定(約4月-8月期間),果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +seasonal10 +premium_fruit15,,,,,,,https://www.dayungs.com/distinctive_product/
+421,大苑子,愛文翡翠,夏季限定(約4月-8月期間),純茶,tea,50,estimated_model,base[tea]=40 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+422,大苑子,莓好時光,冬季限定(約11月-4月期間),果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+423,大苑子,莓好花漾,冬季限定(約11月-4月期間),果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+424,大苑子,黑葉荔枝葡萄雪沙,期間限定,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +seasonal10 +premium_fruit15,,,,,,,https://www.dayungs.com/distinctive_product/
+425,大苑子,黑葉荔枝冰茶,期間限定,果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.dayungs.com/distinctive_product/
+426,五桐號,老鹽梅子,古早味,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/traditional/
+427,五桐號,粉粿青檸冬瓜,古早味,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.wootea.com/products/traditional/
+428,五桐號,農榨青檸冬瓜,古早味,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/traditional/
+429,五桐號,青梅烏龍凍飲,古早味,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/traditional/
+430,五桐號,經典五桐茶,醇茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+431,五桐號,杏仁凍五桐茶,醇茶,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+432,五桐號,老實人紅茶,醇茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+433,五桐號,一把青茶,醇茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+434,五桐號,清香烏龍,醇茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+435,五桐號,茉莉香片,醇茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+436,五桐號,玄米蕎麥,醇茶,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Pure-Tea__1/
+437,五桐號,綠茶凍濃煮奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.wootea.com/products/Milk-Tea/
+438,五桐號,玄米蕎麥奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.wootea.com/products/Milk-Tea/
+439,五桐號,濃煮奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.wootea.com/products/Milk-Tea/
+440,五桐號,鐵觀音奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.wootea.com/products/Milk-Tea/
+441,五桐號,最完美手沖泰奶,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.wootea.com/products/Milk-Tea/
+442,五桐號,珍珠手沖泰奶,奶茶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.wootea.com/products/Milk-Tea/
+443,五桐號,茉莉奶綠,奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.wootea.com/products/Milk-Tea/
+444,五桐號,珍珠奶茶,奶茶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.wootea.com/products/Milk-Tea/
+445,五桐號,綠茶凍濃煮拿鐵,鮮奶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.wootea.com/products/Pure-Milk/
+446,五桐號,玄米蕎麥拿鐵,鮮奶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.wootea.com/products/Pure-Milk/
+447,五桐號,鐵觀音拿鐵,鮮奶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.wootea.com/products/Pure-Milk/
+448,五桐號,茉莉綠茶拿鐵,鮮奶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.wootea.com/products/Pure-Milk/
+449,五桐號,蕎麥奶霜,奶霜,調飲,herbal,60,estimated_model,base[herbal]=50 +foam10,,,,,,,https://www.wootea.com/products/Cheese-Tea/
+450,五桐號,五桐奶霜,奶霜,調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://www.wootea.com/products/Cheese-Tea/
+451,五桐號,老實人奶霜紅茶,奶霜,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://www.wootea.com/products/Cheese-Tea/
+452,五桐號,烏龍奶霜,奶霜,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://www.wootea.com/products/Cheese-Tea/
+453,五桐號,鹹梨青茶,農摘,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+454,五桐號,桂花梨青,農摘,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+455,五桐號,紅柚青茶凍飲,農摘,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+456,五桐號,山形蜜桃凍飲,農摘,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+457,五桐號,柚香荔枝凍飲,農摘,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+458,五桐號,青檸青茶,農摘,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+459,五桐號,桂花烏龍凍飲,農摘,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+460,五桐號,紅心芭樂烏龍,農摘,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+461,五桐號,紅心芭樂綠茶,農摘,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/Fruit-Tea/
+462,五桐號,哈密瓜蕎麥拿鐵,新品上市,奶類、果茶,milk,90,estimated_model,base[milk]=58 +fresh_milk15 +premium_fruit15,,,,,,,https://www.wootea.com/products/newarrival/
+463,五桐號,哈密瓜烏龍凍飲,新品上市,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.wootea.com/products/newarrival/
+464,五桐號,金箔可可泰奶雪沙,新品上市,奶類、調飲,coffee,65,estimated_model,base[coffee]=65,,,,,,,https://www.wootea.com/products/newarrival/
+465,五桐號,焦糖脆餅泰奶雪沙,新品上市,奶類、調飲,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.wootea.com/products/newarrival/
+466,五桐號,杏仁凍泰奶雪沙,新品上市,奶類、調飲,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.wootea.com/products/newarrival/
+467,五桐號,柚見烏龍,新品上市,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/newarrival/
+468,五桐號,島嶼鳳梨桂花青,新品上市,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/newarrival/
+469,五桐號,島嶼鳳梨水梨青,新品上市,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.wootea.com/products/newarrival/
+470,五桐號,藍莓優格蜜桃雪泥,新品上市,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.wootea.com/products/newarrival/
+471,五桐號,藍莓茉莉厚奶,新品上市,奶類、果茶,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.wootea.com/products/newarrival/
+472,五桐號,麝香葡萄柚子冰沙,新品上市,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.wootea.com/products/newarrival/
+473,五桐號,麝香葡萄粉粿烏龍,新品上市,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,,,https://www.wootea.com/products/newarrival/
+474,珍煮丹,黑糖珍珠鮮奶,匠心職人黑糖,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,招牌推薦,https://www.truedan.com.tw/product.php
+475,珍煮丹,黑糖粉粿鮮奶,匠心職人黑糖,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,招牌推薦,https://www.truedan.com.tw/product.php
+476,珍煮丹,黑糖珍珠厚鮮奶,匠心職人黑糖,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,,https://www.truedan.com.tw/product.php
+477,珍煮丹,手熬黑糖冬瓜茶,匠心職人黑糖,調飲,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.truedan.com.tw/product.php
+478,珍煮丹,波波粿粿鮮奶茶,煮丹私房奶茶,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,M/L,,招牌推薦,https://www.truedan.com.tw/product.php
+479,珍煮丹,珍珠奶茶,煮丹私房奶茶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,M/L,,招牌推薦,https://www.truedan.com.tw/product.php
+480,珍煮丹,姍姍紅茶拿鐵,煮丹私房奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,招牌推薦,https://www.truedan.com.tw/product.php
+481,珍煮丹,泰泰鮮奶茶,煮丹私房奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,M/L,,招牌推薦,https://www.truedan.com.tw/product.php
+482,珍煮丹,煮母奶茶,煮丹私房奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,M/L,,,https://www.truedan.com.tw/product.php
+483,珍煮丹,青檸桂花釀粿粿,島嶼果茶,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,L,,招牌推薦; 只做冷飲,https://www.truedan.com.tw/product.php
+484,珍煮丹,西瓜烏龍,島嶼果茶,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,L,,招牌推薦; 只做冷飲,https://www.truedan.com.tw/product.php
+485,珍煮丹,多多春,島嶼果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,只做冷飲,https://www.truedan.com.tw/product.php
+486,珍煮丹,蜂蜜檸檬菊花茶,島嶼果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,招牌推薦,https://www.truedan.com.tw/product.php
+487,珍煮丹,雲霧烏龍,世界茶光譜,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,招牌推薦,https://www.truedan.com.tw/product.php
+488,珍煮丹,不知春,世界茶光譜,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,招牌推薦,https://www.truedan.com.tw/product.php
+489,珍煮丹,復刻紅茶,世界茶光譜,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,招牌推薦,https://www.truedan.com.tw/product.php
+490,珍煮丹,一包蕎麥,世界茶光譜,其他,herbal,50,estimated_model,base[herbal]=50,,,,L,,招牌推薦,https://www.truedan.com.tw/product.php
+491,COMEBUY,嗨神,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+492,COMEBUY,玩火,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+493,COMEBUY,鮮萃大麥紅茶,原葉鮮萃茶,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+494,COMEBUY,玫瑰普洱,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+495,COMEBUY,白桃蜜烏龍,原葉鮮萃茶,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+496,COMEBUY,熟滄觀音,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+497,COMEBUY,東方美人,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+498,COMEBUY,斯里蘭卡烏瓦紅茶,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+499,COMEBUY,茉莉烏龍,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+500,COMEBUY,桂花四季春,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+501,COMEBUY,金萱茶,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+502,COMEBUY,碧螺春,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+503,COMEBUY,烏龍綠茶,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+504,COMEBUY,四季春,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+505,COMEBUY,文山包種,原葉鮮萃茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+506,COMEBUY,鮮萃大麥奶茶,原葉鮮萃茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/TEAPRESSO-1/
+507,COMEBUY,嗨神奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+508,COMEBUY,烏龍奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+509,COMEBUY,茉莉烏龍奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+510,COMEBUY,四季春奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+511,COMEBUY,觀音奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+512,COMEBUY,玩火奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+513,COMEBUY,玫瑰普洱奶茶,鮮萃奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/82/
+514,COMEBUY,烏瓦紅茶拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+515,COMEBUY,四季春拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+516,COMEBUY,茉莉烏龍拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+517,COMEBUY,玫瑰普洱拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+518,COMEBUY,烏龍拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+519,COMEBUY,金萱拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+520,COMEBUY,觀音拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+521,COMEBUY,文山包種拿鐵,鮮萃茶拿鐵,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/latte-1/
+522,COMEBUY,蘋果冰茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+523,COMEBUY,百香搖果樂,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+524,COMEBUY,話梅冰綠,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+525,COMEBUY,話梅檸檬綠,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+526,COMEBUY,玉荷冰綠,鮮調果茶,果茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+527,COMEBUY,鳳梨冰茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+528,COMEBUY,芭樂檸檬綠,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+529,COMEBUY,檸檬冰茶,鮮調果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+530,COMEBUY,蜂蜜紅/綠茶,鮮調果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+531,COMEBUY,養樂多綠茶,鮮調果茶,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+532,COMEBUY,茉莉綠茶,鮮調果茶,果茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+533,COMEBUY,錫蘭紅茶,鮮調果茶,果茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/SPECIALTY-1/
+534,COMEBUY,沖繩黑糖奶綠,奶茶/特調,奶類、調飲,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+535,COMEBUY,沖繩黑糖奶茶,奶茶/特調,奶類、調飲,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+536,COMEBUY,雙Q奶茶,奶茶/特調,奶類、調飲,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+537,COMEBUY,港式厚奶,奶茶/特調,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+538,COMEBUY,宇治抹茶,奶茶/特調,純茶、調飲,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+539,COMEBUY,抹茶拿鐵,奶茶/特調,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+540,COMEBUY,粉條奶茶,奶茶/特調,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+541,COMEBUY,桂花奶綠,奶茶/特調,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+542,COMEBUY,仙草凍奶茶,奶茶/特調,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+543,COMEBUY,經典可可,奶茶/特調,其他,coffee,65,estimated_model,base[coffee]=65,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+544,COMEBUY,黃金奶綠,奶茶/特調,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+545,COMEBUY,招牌奶茶,奶茶/特調,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+546,COMEBUY,珍珠奶茶,奶茶/特調,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+547,COMEBUY,可可拿鐵,奶茶/特調,奶類,coffee,80,estimated_model,base[coffee]=65 +fresh_milk15,,,,,,,https://www.comebuy2002.com.tw/products/drink/MILKTEAxCOCOAxMATCHA-1/
+548,COMEBUY,金桔檸檬,無咖啡因,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/
+549,COMEBUY,芭樂多多,無咖啡因,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/
+550,COMEBUY,纖美小紫蘇,無咖啡因,調飲,herbal,55,estimated_model,base[herbal]=50 +chewy5,,,,,,,https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/
+551,COMEBUY,荔枝玉露,無咖啡因,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/
+552,COMEBUY,超桔霸氣飲,無咖啡因,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/
+553,COMEBUY,蜂蜜蘆薈,無咖啡因,調飲,herbal,55,estimated_model,base[herbal]=50 +chewy5,,,,,,,https://www.comebuy2002.com.tw/products/drink/DECAFFEINE-1/
+554,COMEBUY,葡萄柚綠茶,夏季限定,果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/SUMMER-SEASONAL-1/
+555,COMEBUY,青檸香柚QQ,夏季限定,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +chewy5 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/SUMMER-SEASONAL-1/
+556,COMEBUY,檸檬愛玉風味飲,夏季限定,果茶、調飲,fruit,75,estimated_model,base[fruit]=60 +chewy5 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/SUMMER-SEASONAL-1/
+557,COMEBUY,金芒果優酪,夏季限定,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +seasonal10 +premium_fruit15,,,,,,,https://www.comebuy2002.com.tw/products/drink/SUMMER-SEASONAL-1/
+558,COMEBUY,黑糖薑汁可可,冬季限定,調飲,coffee,75,estimated_model,base[coffee]=65 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+559,COMEBUY,暖薑茶,冬季限定,其他,herbal,60,estimated_model,base[herbal]=50 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+560,COMEBUY,紫米奶茶,冬季限定,奶類,milk,70,estimated_model,base[milk]=58 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+561,COMEBUY,暖薑奶茶,冬季限定,奶類,milk,70,estimated_model,base[milk]=58 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+562,COMEBUY,紫米可可,冬季限定,其他,coffee,75,estimated_model,base[coffee]=65 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+563,COMEBUY,熱檸茶,冬季限定,果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+564,COMEBUY,熱桔茶,冬季限定,果茶,fruit,70,estimated_model,base[fruit]=60 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+565,COMEBUY,桂圓紅棗,冬季限定,其他,herbal,60,estimated_model,base[herbal]=50 +seasonal10,,,,,,,https://www.comebuy2002.com.tw/products/drink/WINTER-SEASONAL-1/
+566,烏弄,手採阿里山金萱,台灣原茶,純茶,tea,50,official_L,printed L (北區),,50,,L,北區,,https://unocha.com.tw/drinks.php
+567,烏弄,名間鄉冬片仔,台灣原茶,純茶,tea,35,official_L,printed L (北區),,35,,L,北區,,https://unocha.com.tw/drinks.php
+568,烏弄,金萱烏龍,台灣原茶,純茶,tea,35,official_L,printed L (北區),,35,,L,北區,,https://unocha.com.tw/drinks.php
+569,烏弄,碧螺春·綠,台灣原茶,純茶,tea,35,official_L,printed L (北區),,35,,L,北區,,https://unocha.com.tw/drinks.php
+570,烏弄,台茶十八號・紅玉,台灣原茶,純茶,tea,35,official_L,printed L (北區),,35,,L,北區,,https://unocha.com.tw/drinks.php
+571,烏弄,檸檬冬片仔,水果調飲,果茶,fruit,60,official_L,printed L (北區),,60,,L,北區,,https://unocha.com.tw/drinks.php
+572,烏弄,檸檬梅綠,水果調飲,果茶,fruit,60,official_L,printed L (北區),,60,,L,北區,,https://unocha.com.tw/drinks.php
+573,烏弄,蔗是冬片,水果調飲,果茶,tea,75,official_L,printed L (北區),,75,,L,北區,南區&北區限定,https://unocha.com.tw/drinks.php
+574,烏弄,蔗是檸檬綠,水果調飲,果茶,fruit,85,official_L,printed L (北區),,85,,L,北區,南區&北區限定,https://unocha.com.tw/drinks.php
+575,烏弄,蜜魯,水果調飲,調飲,fruit,65,official_L,printed L (北區),,65,,L,北區,南區&北區限定,https://unocha.com.tw/drinks.php
+576,烏弄,蜜桃果粒紅玉,水果調飲,果茶、調飲,fruit,75,official_L,printed L (北區),,75,,L,北區,南區&北區限定,https://unocha.com.tw/drinks.php
+577,烏弄,柚香金萱,水果調飲,果茶,fruit,65,official_L,printed L (北區),,65,,L,北區,,https://unocha.com.tw/drinks.php
+578,烏弄,柚粒金萱,水果調飲,果茶,fruit,75,official_L,printed L (北區),,75,,L,北區,,https://unocha.com.tw/drinks.php
+579,烏弄,鮮橙冬片,水果調飲,果茶,fruit,70,official_L,printed L (北區),,70,,L,北區,,https://unocha.com.tw/drinks.php
+580,烏弄,鮮橙多多,水果調飲,果茶、調飲,fruit,85,official_L,printed L (北區),,85,,L,北區,,https://unocha.com.tw/drinks.php
+581,烏弄,桑莓紅玉,水果調飲,果茶,fruit,70,official_L,printed L (北區),,70,,L,北區,中區&北區限定,https://unocha.com.tw/drinks.php
+582,烏弄,玉霞紅茶拿鐵,香醇鮮乳,奶類,milk,70,official_L,printed L (北區),55,70,,M/L,北區,,https://unocha.com.tw/drinks.php
+583,烏弄,金糖粿紅茶拿鐵,香醇鮮乳,奶類,milk,75,official_L,printed L (北區),60,75,,M/L,北區,,https://unocha.com.tw/drinks.php
+584,烏弄,金萱烏龍拿鐵,香醇鮮乳,奶類,milk,70,official_L,printed L (北區),55,70,,M/L,北區,,https://unocha.com.tw/drinks.php
+585,烏弄,珍珠紅茶拿鐵,香醇鮮乳,奶類,milk,70,official_L,printed L (北區),55,70,,M/L,北區,,https://unocha.com.tw/drinks.php
+586,烏弄,杏仁凍紅茶拿鐵,香醇鮮乳,奶類,milk,75,official_L,printed L (北區),60,75,,M/L,北區,,https://unocha.com.tw/drinks.php
+587,烏弄,冬露冬片仔,原茶調飲,純茶、調飲,tea,45,official_L,printed L (北區),,45,,L,北區,,https://unocha.com.tw/drinks.php
+588,烏弄,杏仁凍冬片仔,原茶調飲,純茶、調飲,fruit,50,official_L,printed L (北區),,50,,L,北區,,https://unocha.com.tw/drinks.php
+589,烏弄,春枝梅綠,原茶調飲,果茶,fruit,55,official_L,printed L (北區),,55,,L,北區,,https://unocha.com.tw/drinks.php
+590,烏弄,養樂多綠茶,原茶調飲,純茶、調飲,fruit,55,official_L,printed L (北區),,55,,L,北區,,https://unocha.com.tw/drinks.php
+591,烏弄,金萱烏龍朵朵,朵朵與可可,純茶,tea,60,official_L,printed L (北區),,60,,L,北區,,https://unocha.com.tw/drinks.php
+592,烏弄,紅玉朵朵,朵朵與可可,純茶,tea,60,official_L,printed L (北區),,60,,L,北區,,https://unocha.com.tw/drinks.php
+593,烏弄,可可脆片莎莎,朵朵與可可,其他,coffee,110,official_L,printed L (北區),,110,,L,北區,,https://unocha.com.tw/drinks.php
+594,烏弄,可可脆片朵朵,朵朵與可可,其他,coffee,120,official_L,printed L (北區),,120,,L,北區,,https://unocha.com.tw/drinks.php
+595,烏弄,大人的可可拿鐵,朵朵與可可,奶類,coffee,95,official_L,printed L (北區),80,95,,M/L,北區,,https://unocha.com.tw/drinks.php
+596,烏弄,玉霞醇奶茶,醇奶特調,奶類,milk,55,official_L,printed L (北區),40,55,,M/L,北區,,https://unocha.com.tw/drinks.php
+597,烏弄,珍珠醇奶茶,醇奶特調,奶類,milk,55,official_L,printed L (北區),40,55,,M/L,北區,,https://unocha.com.tw/drinks.php
+598,烏弄,杏仁凍醇奶茶,醇奶特調,奶類,milk,60,official_L,printed L (北區),45,60,,M/L,北區,,https://unocha.com.tw/drinks.php
+599,烏弄,金糖粿醇奶茶,醇奶特調,奶類,milk,60,official_L,printed L (北區),45,60,,M/L,北區,,https://unocha.com.tw/drinks.php
+600,烏弄,不苦蕎麥茶,不失眠無咖啡因,其他,herbal,50,official_L,printed L (北區),,50,,L,北區,,https://unocha.com.tw/drinks.php
+601,烏弄,蕎麥冬露,不失眠無咖啡因,其他,herbal,60,official_L,printed L (北區),,60,,L,北區,,https://unocha.com.tw/drinks.php
+602,烏弄,不苦蕎麥鮮奶,不失眠無咖啡因,奶類,milk,70,official_L,printed L (北區),,70,,L,北區,,https://unocha.com.tw/drinks.php
+603,烏弄,黃金菊花茶,不失眠無咖啡因,其他,herbal,50,official_L,printed L (北區),,50,,L,北區,限定3-11月供應,https://unocha.com.tw/drinks.php
+604,烏弄,菊花冬露,不失眠無咖啡因,其他,herbal,60,official_L,printed L (北區),,60,,L,北區,限定3-11月供應,https://unocha.com.tw/drinks.php
+605,烏弄,抱抱冬瓜露,不失眠無咖啡因,調飲,herbal,35,official_L,printed L (北區),,35,,L,北區,,https://unocha.com.tw/drinks.php
+606,烏弄,檸檬冬露,不失眠無咖啡因,果茶,fruit,55,official_L,printed L (北區),,55,,L,北區,,https://unocha.com.tw/drinks.php
+607,烏弄,甘蔗冬露,不失眠無咖啡因,調飲,herbal,80,official_L,printed L (北區),,80,,L,北區,,https://unocha.com.tw/drinks.php
+608,烏弄,黑糖鮮奶珍珠,不失眠無咖啡因,奶類、調飲,milk,90,official_L,printed L (北區),70,90,,M/L,北區,,https://unocha.com.tw/drinks.php
+609,烏弄,桑莓鮮奶,不失眠無咖啡因,奶類、果茶,milk,90,official_L,printed L (北區),70,90,,M/L,北區,中區&北區限定,https://unocha.com.tw/drinks.php
+610,先喝道,草莓雪乳,莓DAY｜今天，就是草莓日,奶類、果茶,milk,70,estimated_model,base[milk]=58 +premium_fruit15,,,,,,,https://www.taotaotea.com.tw/pages/strawberry-milk-1
+611,先喝道,草莓雪優,莓DAY｜今天，就是草莓日,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://www.taotaotea.com.tw/pages/strawberry-yogurt-1
+612,先喝道,桃桃多多,好事多多,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.taotaotea.com.tw/pages/peach-yakult
+613,先喝道,桃桃雪凍多多,好事多多,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.taotaotea.com.tw/pages/peach-tea-jelly-yakult
+614,先喝道,茉綠多多,好事多多,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.taotaotea.com.tw/pages/jasmine-yakult
+615,先喝道,茉綠雪凍多多,好事多多,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.taotaotea.com.tw/pages/jasmine-tea-jelly-yakult
+616,先喝道,夏日芒果冰茶,盛夏芒果派對,果茶,fruit,75,official_L,printed L,65,75,,M/L,,price printed on https://www.taotaotea.com.tw/pages/summer-mango-mission,https://www.taotaotea.com.tw/pages/summer-mango-tea
+617,先喝道,夏日芒果爆沙,盛夏芒果派對,果茶、調飲,fruit,95,official_L,printed L,85,95,,M/L,,price printed on https://www.taotaotea.com.tw/pages/summer-mango-mission,https://www.taotaotea.com.tw/pages/summer-mango-smoothie
+618,先喝道,青梅四季春,梅好時光,果茶,fruit,50,official_L,printed L,,50,,L,,price printed on https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong,https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong-1
+619,先喝道,鹹酸甜麻粿(青梅口味),梅好時光,果茶,fruit,65,official_L,printed L,,65,,L,,price printed on https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong,https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong-with-magui
+620,先喝道,錫蘭高地莊園紅茶,莊園好茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.taotaotea.com.tw/pages/ceylon-black-tea
+621,先喝道,花開茉綠茶,莊園好茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.taotaotea.com.tw/pages/blossoming-jasmine-tea
+622,先喝道,四季春茶王,莊園好茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.taotaotea.com.tw/pages/taiwan-spring-oolong
+623,先喝道,糯烏龍,莊園好茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.taotaotea.com.tw/pages/glutinous-oolong
+624,先喝道,輕焙穀麥茶,莊園好茶,其他,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.taotaotea.com.tw/pages/light-roast-barley-tea
+625,先喝道,慢熬冬瓜茶,莊園好茶,調飲,herbal,50,estimated_model,base[herbal]=50,,,,L,,,https://www.taotaotea.com.tw/pages/winter-melon-tea
+626,先喝道,英式蜜桃風味茶,莊園好茶,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,L,,,https://www.taotaotea.com.tw/pages/british-peach-tea
+627,先喝道,皇家伯爵茶,莊園好茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.taotaotea.com.tw/pages/earl-grey-tea
+628,先喝道,英式玫瑰特調茶,莊園好茶,純茶,tea,40,estimated_model,base[tea]=40,,,,L,,,https://www.taotaotea.com.tw/pages/rose-petal-tea
+629,先喝道,錫蘭莊園紅茶拿鐵,英式鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/ceylon-black-tea-latte
+630,先喝道,花開茉綠茶拿鐵,英式鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/blossoming-jasmine-tea-latte
+631,先喝道,糯烏龍拿鐵,英式鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/glutinous-oolong-latte
+632,先喝道,英式玫瑰拿鐵,英式鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/rose-petal-tea-latte
+633,先喝道,蜜桃風味拿鐵,英式鮮奶茶,奶類、果茶,milk,90,estimated_model,base[milk]=58 +fresh_milk15 +premium_fruit15,,,,L,,,https://www.taotaotea.com.tw/pages/peach-tea-latte
+634,先喝道,皇家伯爵拿鐵,英式鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/earl-grey-tea-latte
+635,先喝道,冬瓜糯烏龍拿鐵,英式鮮奶茶,奶類、調飲,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/winter-melon-oolong-latte
+636,先喝道,輕焙穀麥拿鐵,英式鮮奶茶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/barley-tea-latte
+637,先喝道,巧克力伯爵拿鐵,英式鮮奶茶,奶類,coffee,80,estimated_model,base[coffee]=65 +fresh_milk15,,,,L,,,https://www.taotaotea.com.tw/pages/chocolate-earl-grey-tea-latte
+638,先喝道,硬頸乳茶,英式鮮奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/ngang-giang-tea-latte
+639,先喝道,錫蘭高地莊園奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/ceylon-milk-tea
+640,先喝道,花開茉綠奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/blossoming-jasmine-milk-tea
+641,先喝道,蜜桃風味奶茶,精選奶茶,奶類、果茶,milk,70,estimated_model,base[milk]=58 +premium_fruit15,,,,L,,,https://www.taotaotea.com.tw/pages/peach-milk-tea
+642,先喝道,皇家伯爵奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/earl-grey-milk-tea
+643,先喝道,英式玫瑰奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/rose-petal-milk-tea
+644,先喝道,輕焙穀麥奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/barley-milk-tea
+645,先喝道,巧克力伯爵奶茶,精選奶茶,奶類,coffee,65,estimated_model,base[coffee]=65,,,,L,,,https://www.taotaotea.com.tw/pages/chocolate-earl-grey-milk-tea
+646,先喝道,錫蘭高地珍珠奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,L,,,https://www.taotaotea.com.tw/pages/ceylon-bubble-milk-tea
+647,先喝道,硬頸奶茶,精選奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,L,,,https://www.taotaotea.com.tw/pages/ngang-giang-milk-tea
+648,先喝道,英式水果茶,招牌水果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/english-fruit-tea
+649,先喝道,蜜桃風味水果茶,招牌水果茶,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,L,,,https://www.taotaotea.com.tw/pages/peach-fruit-tea
+650,先喝道,皇家伯爵水果茶,招牌水果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/earl-grey-fruit-tea
+651,先喝道,英式玫瑰水果茶,招牌水果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/rose-petal-fruit-tea
+652,先喝道,鮮橙翡翠,招牌水果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/orange-jasmine-tea
+653,先喝道,朵朵奶蓋伯爵茶,朵朵海鹽奶蓋,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,L,,,https://www.taotaotea.com.tw/pages/rose-cream-earl-grey
+654,先喝道,朵朵奶蓋蜜桃風味茶,朵朵海鹽奶蓋,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +foam10 +premium_fruit15,,,,L,,,https://www.taotaotea.com.tw/pages/rose-cream-peach-tea
+655,先喝道,朵朵奶蓋四季春,朵朵海鹽奶蓋,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,L,,,https://www.taotaotea.com.tw/pages/rose-cream-spring-oolong
+656,先喝道,太妃蜜桃風味厚奶霜,太妃厚奶系列,果茶、調飲,fruit,100,estimated_model,base[fruit]=60 +fresh_milk15 +foam10 +premium_fruit15,,,,L,,,https://www.taotaotea.com.tw/pages/toffee-cream-peach-tea
+657,先喝道,太妃風味伯爵厚奶霜,太妃厚奶系列,純茶、調飲,fruit,85,estimated_model,base[fruit]=60 +fresh_milk15 +foam10,,,,L,,,https://www.taotaotea.com.tw/pages/toffee-cream-earl-grey-tea
+658,先喝道,太妃風味錫蘭厚奶霜,太妃厚奶系列,純茶、調飲,fruit,85,estimated_model,base[fruit]=60 +fresh_milk15 +foam10,,,,L,,,https://www.taotaotea.com.tw/pages/toffee-cream-ceylon-tea
+659,先喝道,玫瑰水,特調,調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/rose-water
+660,先喝道,冬瓜糯烏龍,特調,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/winter-melon-oolong
+661,先喝道,檸檬糯烏龍,特調,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/lemon-glutinous-oolong
+662,先喝道,冬瓜檸檬,特調,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/lemon-winter-melon
+663,先喝道,檸夏玫瑰冰茶,特調,果茶,fruit,60,estimated_model,base[fruit]=60,,,,L,,,https://www.taotaotea.com.tw/pages/lemon-rose-ice-tea
+664,TEA TOP第一味,炭焙鐵觀音,找好茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+665,TEA TOP第一味,日月潭紅茶,找好茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+666,TEA TOP第一味,108茶王,找好茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+667,TEA TOP第一味,冷泡冬片,找好茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+668,TEA TOP第一味,茉香綠茶,找好茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+669,TEA TOP第一味,招牌高山青,找好茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+670,TEA TOP第一味,青茶3Q,找好茶,純茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/68/
+671,TEA TOP第一味,珍珠紅豆奶,找奶茶,奶類、調飲,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+672,TEA TOP第一味,珍珠奶茶,找奶茶,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+673,TEA TOP第一味,鐵觀音奶茶,找奶茶,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+674,TEA TOP第一味,靚奶茶,找奶茶,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+675,TEA TOP第一味,奶茶/奶綠,找奶茶,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+676,TEA TOP第一味,靚奶凍,找奶茶,調飲,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+677,TEA TOP第一味,仙草凍奶茶,找奶茶,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+678,TEA TOP第一味,紫芋西米露,找奶茶,調飲,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+679,TEA TOP第一味,當代雙Q,找奶茶,調飲,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/67/
+680,TEA TOP第一味,日月蘋安,找鮮果,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+681,TEA TOP第一味,芒果綠茶,找鮮果,果茶,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,regional: 新鮮芒果汁與清香綠茶的完美融合 (中部、南部限定),https://www.teatop.com.tw/tea/72/
+682,TEA TOP第一味,黑糖美莓,找鮮果,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+683,TEA TOP第一味,日月莓好,找鮮果,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+684,TEA TOP第一味,翡翠檸檬,找鮮果,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,regional: 酸爽檸檬汁與清香綠茶打入冰沙 (中部、南部限定),https://www.teatop.com.tw/tea/72/
+685,TEA TOP第一味,鮮萃百香綠,找鮮果,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,regional: 酸甜百香與清爽綠茶相結合 (中部限定),https://www.teatop.com.tw/tea/72/
+686,TEA TOP第一味,葡萄柚果粒茶,找鮮果,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+687,TEA TOP第一味,芒果鳳梨果粒茶,找鮮果,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+688,TEA TOP第一味,百香鮮QQ,找鮮果,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+689,TEA TOP第一味,甘檸冷泡,找鮮果,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/72/
+690,TEA TOP第一味,泰泰鮮奶茶,找鮮奶,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/69/
+691,TEA TOP第一味,雙Q鮮奶茶,找鮮奶,奶類、調飲,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/69/
+692,TEA TOP第一味,珍珠鮮奶茶,找鮮奶,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/69/
+693,TEA TOP第一味,紅茶鮮奶茶,找鮮奶,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/69/
+694,TEA TOP第一味,黑糖珍珠鮮奶,找鮮奶,奶類、調飲,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/69/
+695,TEA TOP第一味,紅豆粉粿鮮奶,找鮮奶,奶類、調飲,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/69/
+696,TEA TOP第一味,桂花凍108,找特調,純茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/71/
+697,TEA TOP第一味,轟蜜茶,找特調,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/71/
+698,TEA TOP第一味,8冰綠,找特調,純茶、調飲,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,regional: 8冰綠 (中部、南部限定),https://www.teatop.com.tw/tea/71/
+699,TEA TOP第一味,多多綠茶,找特調,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/71/
+700,TEA TOP第一味,冬瓜青茶,找特調,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/71/
+701,TEA TOP第一味,甘蔗青了,找特調,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/71/
+702,TEA TOP第一味,薑汁奶茶,季節限定,奶類,milk,55,estimated_model,base[milk]=58 +seasonal10 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/70/
+703,TEA TOP第一味,黑糖薑茶,季節限定,調飲,herbal,50,estimated_model,base[herbal]=50 +seasonal10 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/70/
+704,TEA TOP第一味,綠豆星沙牛奶,季節限定,奶類,milk,60,estimated_model,base[milk]=58 +chewy5 +seasonal10 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/70/
+705,TEA TOP第一味,綠豆星沙,季節限定,調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5 +seasonal10 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/70/
+706,TEA TOP第一味,芒果冰沙,季節限定,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +seasonal10 +premium_fruit15 x tier 0.85,,,,,,regional: 芒果冰沙 (中部、南部限定),https://www.teatop.com.tw/tea/70/
+707,TEA TOP第一味,桂花凍蜜檸,無咖啡因,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+708,TEA TOP第一味,轟蜜蕎麥粉粿,無咖啡因,調飲,herbal,45,estimated_model,base[herbal]=50 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+709,TEA TOP第一味,蕎麥茶,無咖啡因,其他,herbal,40,estimated_model,base[herbal]=50 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+710,TEA TOP第一味,蘋果冰醋,無咖啡因,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+711,TEA TOP第一味,冬瓜仙草,無咖啡因,調飲,herbal,45,estimated_model,base[herbal]=50 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+712,TEA TOP第一味,冬瓜檸檬,無咖啡因,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+713,TEA TOP第一味,古早味冬瓜茶,無咖啡因,調飲,herbal,40,estimated_model,base[herbal]=50 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+714,TEA TOP第一味,冬梅粉粿,無咖啡因,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.teatop.com.tw/tea/decaf/
+715,TEA TOP第一味,奶蓋鐵觀音,海鹽奶蓋,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,regional: 全新升級海鹽奶蓋 + 鐵觀音 (北部限定),https://www.teatop.com.tw/tea/milk_foam/
+716,TEA TOP第一味,奶蓋青茶,海鹽奶蓋,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,regional: 全新升級海鹽奶蓋 + 招牌高山青 (北部限定),https://www.teatop.com.tw/tea/milk_foam/
+717,TEA TOP第一味,奶蓋日月紅,海鹽奶蓋,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,regional: 全新升級海鹽奶蓋 + 日月潭紅茶 (北部限定),https://www.teatop.com.tw/tea/milk_foam/
+718,TEA TOP第一味,奶蓋茉綠,海鹽奶蓋,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,regional: 全新升級海鹽奶蓋 + 茉香綠茶 (北部限定),https://www.teatop.com.tw/tea/milk_foam/
+719,八曜和茶,草莓 SoCool 酷爽啵啵子,莓幻馬戲團 草莓系列,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,清爽系飲品,https://8yotea.com/menu/
+720,八曜和茶,草莓 SoGood 香濃雪泡,莓幻馬戲團 草莓系列,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,香濃系飲品,https://8yotea.com/menu/
+721,八曜和茶,茉妃505,茉妃505系列,其他,fruit,60,estimated_model,base[fruit]=60,,,,,,printed variants: 清香/厚; listed in image alt text,https://8yotea.com/jasmine505/
+722,八曜和茶,茉心極韻白奶茶,茉妃505系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,,listed in image alt text,https://8yotea.com/jasmine505/
+723,八曜和茶,茉妃雪奶,茉妃505系列,奶類,milk,60,estimated_model,base[milk]=58,,,,,,listed in image alt text,https://8yotea.com/jasmine505/
+724,八曜和茶,茉妃牧場,茉妃505系列,其他,fruit,60,estimated_model,base[fruit]=60,,,,,,printed variants: 茶乳/乳茶; listed in image alt text,https://8yotea.com/jasmine505/
+725,八曜和茶,茉語樂多,茉妃505系列,其他,fruit,60,estimated_model,base[fruit]=60,,,,,,listed in image alt text,https://8yotea.com/jasmine505/
+726,八曜和茶,激酵ㄦㄦ-蜂檸菌乳茶,ㄦㄦ菌,奶類、果茶,milk,60,estimated_model,base[milk]=58,,,,,,,https://8yotea.com/probiotics/
+727,八曜和茶,順解ㄦㄦ-柚香菌乳茶,ㄦㄦ菌,奶類、果茶,milk,60,estimated_model,base[milk]=58,,,,,,,https://8yotea.com/probiotics/
+728,茶之魔手,台灣靛紅,台灣茗茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=28
+729,茶之魔手,台灣純綠,台灣茗茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=28
+730,茶之魔手,台灣青茶,台灣茗茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=28
+731,茶之魔手,台灣烏龍,台灣茗茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=28
+732,茶之魔手,台灣烏龍綠,台灣茗茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=28
+733,茶之魔手,台灣烏龍青,台灣茗茶,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=28
+734,茶之魔手,鮮奶茶,特調系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=30
+735,茶之魔手,鮮奶綠茶,特調系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=30
+736,茶之魔手,鮮奶青茶,特調系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=30
+737,茶之魔手,鮮奶烏龍,特調系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=30
+738,茶之魔手,鮮奶普洱,特調系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=30
+739,茶之魔手,梅子紅茶,特調系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=30
+740,茶之魔手,珍珠奶茶,加料系列,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=27
+741,茶之魔手,珍珠奶綠,加料系列,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=27
+742,茶之魔手,珍珠奶青,加料系列,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=27
+743,茶之魔手,珍珠奶烏,加料系列,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=27
+744,茶之魔手,珍珠奶普,加料系列,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=27
+745,茶之魔手,珍珠紅茶,加料系列,純茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=27
+746,茶之魔手,伯爵紅茶,經典風味,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=26
+747,茶之魔手,陳年普洱,經典風味,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=26
+748,茶之魔手,山楂烏龍,經典風味,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=26
+749,茶之魔手,蜜茶,經典風味,純茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=26
+750,茶之魔手,冬瓜茶,經典風味,調飲,herbal,40,estimated_model,base[herbal]=50 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=26
+751,茶之魔手,冬瓜鮮奶,經典風味,奶類、調飲,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=26
+752,茶之魔手,青梅青茶,青梅系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=24
+753,茶之魔手,青梅綠茶,青梅系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=24
+754,茶之魔手,青梅茶,青梅系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=24
+755,茶之魔手,檸檬梅子,新鮮現榨,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=22
+756,茶之魔手,冬瓜檸檬,新鮮現榨,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=22
+757,茶之魔手,蜂蜜檸檬,新鮮現榨,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=22
+758,茶之魔手,檸檬超級益多,新鮮現榨,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=22
+759,茶之魔手,鮮榨檸檬汁,新鮮現榨,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=22
+760,茶之魔手,情人茶,新鮮現榨,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=22
+761,茶之魔手,荔枝香妃,冰菓系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=29
+762,茶之魔手,莓麗貴人,冰菓系列,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=29
+763,茶之魔手,香芒格格,冰菓系列,其他,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=29
+764,茶之魔手,拿鐵咖啡,咖啡系列,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=25
+765,茶之魔手,魔手頂級咖啡,咖啡系列,其他,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=25
+766,茶之魔手,冰咖啡,咖啡系列,其他,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=25
+767,茶之魔手,麥麥濃奶,魔力麥麥系列,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=38
+768,茶之魔手,麥麥拿鐵,魔力麥麥系列,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=38
+769,茶之魔手,香檳葡萄,調和風味,果茶,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=21
+770,茶之魔手,百香果,調和風味,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=21
+771,茶之魔手,柳橙,調和風味,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=21
+772,茶之魔手,青蘋果,調和風味,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=21
+773,茶之魔手,草莓,調和風味,果茶,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=21
+774,茶之魔手,咖啡生乳拿鐵,頂級生乳拿鐵,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=35
+775,茶之魔手,阿華田生乳拿鐵,頂級生乳拿鐵,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=35
+776,茶之魔手,巧克力生乳拿鐵,頂級生乳拿鐵,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=35
+777,茶之魔手,桂圓紅棗,冬季限定,其他,herbal,50,estimated_model,base[herbal]=50 +seasonal10 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=32
+778,茶之魔手,濃可可,冬季限定,其他,coffee,65,estimated_model,base[coffee]=65 +seasonal10 x tier 0.85,,,,,,,https://www.teamagichand.com.tw/product/list.php?index_m1_id=32
+779,日出茶太,咖拿鐵,咖．黑金,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+780,日出茶太,咖美式,咖．黑金,其他,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+781,日出茶太,咖雪頂,咖．黑金,調飲,coffee,65,estimated_model,base[coffee]=65 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+782,日出茶太,太極111,獨．太極,其他,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+783,日出茶太,太極1號,獨．太極,其他,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+784,日出茶太,太極2號,獨．太極,其他,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+785,日出茶太,太極3號,獨．太極,其他,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+786,日出茶太,太極4號,獨．太極,其他,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+787,日出茶太,手作芋泥奶茶,奶．特調,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+788,日出茶太,手工仙草凍鮮奶,奶．醇厚,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+789,日出茶太,日不落珍珠奶茶,奶．特調,奶類,milk,55,estimated_model,base[milk]=58 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+790,日出茶太,日不落經典奶茶,奶．特調,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+791,日出茶太,日曜珍珠拿鐵,奶．醇厚,奶類,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+792,日出茶太,日曜紅茶,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+793,日出茶太,日曜紅茶拿鐵,奶．醇厚,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+794,日出茶太,日曜紅茶雪頂,茶．清香,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+795,日出茶太,春摘翡翠,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+796,日出茶太,春摘翡翠雪頂,茶．清香,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+797,日出茶太,東方美人,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+798,日出茶太,棒打鮮橙,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+799,日出茶太,棒打鮮檸,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+800,日出茶太,極上烤茶,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+801,日出茶太,極上烤茶雪頂,茶．清香,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+802,日出茶太,極上特濃烤奶,奶．特調,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+803,日出茶太,檸檬春芽,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+804,日出茶太,檸檬翡翠綠,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+805,日出茶太,水果派對,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+806,日出茶太,泰式奶茶,奶．特調,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+807,日出茶太,烏龍王奶茶,奶．特調,奶類,milk,50,estimated_model,base[milk]=58 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+808,日出茶太,烏龍王奶蓋,奶．特調,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+809,日出茶太,烏龍茶王,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+810,日出茶太,烏龍茶王雪頂,茶．清香,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+811,日出茶太,熟成紅茶拿鐵,奶．醇厚,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+812,日出茶太,玉露春芽,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+813,日出茶太,玉露春芽雪頂,茶．清香,純茶、調飲,fruit,60,estimated_model,base[fruit]=60 +foam10 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+814,日出茶太,百香撞QQ,果．鮮爽,果茶、調飲,fruit,55,estimated_model,base[fruit]=60 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+815,日出茶太,百香春芽,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+816,日出茶太,百香翡翠綠,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+817,日出茶太,紫玫瑰荔枝凍飲,果．鮮爽,果茶、調飲,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+818,日出茶太,芋泥珍珠拿鐵,奶．醇厚,奶類、調飲,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+819,日出茶太,芒果凍檸茶,果．鮮爽,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+820,日出茶太,芒果撞QQ,果．鮮爽,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+821,日出茶太,芒果春芽,果．鮮爽,果茶,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+822,日出茶太,芒果翡翠綠,果．鮮爽,果茶,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+823,日出茶太,莊園可可奶茶,奶．特調,奶類,coffee,55,estimated_model,base[coffee]=65 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+824,日出茶太,莊園可可拿鐵,奶．醇厚,奶類,coffee,70,estimated_model,base[coffee]=65 +fresh_milk15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+825,日出茶太,蜜桃春芽,果．鮮爽,果茶,fruit,65,estimated_model,base[fruit]=60 +premium_fruit15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+826,日出茶太,金萱茶后,茶．清香,純茶,tea,35,estimated_model,base[tea]=40 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+827,日出茶太,靜岡抹茶拿鐵,奶．醇厚,奶類,milk,60,estimated_model,base[milk]=58 +fresh_milk15 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+828,日出茶太,鮮柚春芽,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+829,日出茶太,鮮柚翡翠綠,果．鮮爽,果茶,fruit,50,estimated_model,base[fruit]=60 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+830,日出茶太,黑糖珍珠鮮奶,奶．醇厚,奶類、調飲,milk,65,estimated_model,base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85,,,,,,,https://www.chatime.com.tw/zh/menu/
+831,再睡5分鐘,棉被日安紅,棉被厚奶蓋,純茶、調飲,tea,50,estimated_model,base[tea]=40 +foam10,,,,,,en: Signature Black Tea with Milk Cap,https://www.napteazzz.com/recommendations
+832,再睡5分鐘,棉被午茉綠,棉被厚奶蓋,純茶、調飲,tea,50,estimated_model,base[tea]=40 +foam10,,,,,,en: Jasmine Green Tea with Milk Cap,https://www.napteazzz.com/recommendations
+833,再睡5分鐘,棉被熟八蕎麥,棉被厚奶蓋,其他,herbal,60,estimated_model,base[herbal]=50 +foam10,,,,,,en: Buckwheat Tea with Milk Cap,https://www.napteazzz.com/recommendations
+834,再睡5分鐘,日安紅歐蕾,躺著喝歐蕾,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,en: Signature Black Tea with Fresh Milk,https://www.napteazzz.com/recommendations
+835,再睡5分鐘,午茉綠歐蕾,躺著喝歐蕾,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,en: Jasmine Green Tea with Fresh Milk,https://www.napteazzz.com/recommendations
+836,再睡5分鐘,熟八蕎麥歐蕾,躺著喝歐蕾,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,en: Buckwheat Tea with Fresh Milk,https://www.napteazzz.com/recommendations
+837,再睡5分鐘,檸檬日安,清爽喝果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,en: Signature Black Tea Lemonade,https://www.napteazzz.com/recommendations
+838,再睡5分鐘,檸檬午茉,清爽喝果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,en: Jasmine Green Tea Lemonade,https://www.napteazzz.com/recommendations
+839,再睡5分鐘,柚紅柚綠,清爽喝果茶,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,en: Grapefruit Jasmine Green Tea,https://www.napteazzz.com/recommendations
+840,再睡5分鐘,日安紅,簡單喝原茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,en: Signature Black Tea,https://www.napteazzz.com/recommendations
+841,再睡5分鐘,午茉綠,簡單喝原茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,en: Jasmine Green Tea,https://www.napteazzz.com/recommendations
+842,再睡5分鐘,熟八蕎麥,簡單喝原茶,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,en: Buckwheat Tea,https://www.napteazzz.com/recommendations
+843,再睡5分鐘,日安紅奶茶,日日喝奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,en: Signature Black Tea with Fresh Milk,https://www.napteazzz.com/recommendations
+844,再睡5分鐘,午茉綠奶茶,日日喝奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,en: Jasmine Green Tea with Fresh Milk,https://www.napteazzz.com/recommendations
+845,再睡5分鐘,熟八蕎麥奶茶,日日喝奶茶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,en: Buckwheat Tea with Fresh Milk,https://www.napteazzz.com/recommendations
+846,再睡5分鐘,檸檬梅梅,5分鐘特調,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,en: Lemonade with Preserved Plums,https://www.napteazzz.com/recommendations
+847,再睡5分鐘,午茉多多,5分鐘特調,調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,en: Yakult with Jasmine Green Tea,https://www.napteazzz.com/recommendations
+848,再睡5分鐘,葡萄沙沙,5分鐘特調,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,en: Grape and Jasmine Green Tea Slush with Fruit Jelly,https://www.napteazzz.com/recommendations
+849,再睡5分鐘,黑糖珍珠厚奶,療癒喝厚奶,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,en: Brown Sugar Syrup and Boba with Milk,https://www.napteazzz.com/recommendations
+850,再睡5分鐘,嫩仙草厚奶,療癒喝厚奶,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,en: Grass Jelly with Milk,https://www.napteazzz.com/recommendations
+851,再睡5分鐘,黑糖珍珠啵啵厚奶,療癒喝厚奶,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,"en: Brown Sugar Syrup, Boba and Taro Balls with Milk",https://www.napteazzz.com/recommendations
+852,青山,山峰奶茶,奶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://peak-tea.com/classic-tea/
+853,青山,夏青那堤,奶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://peak-tea.com/classic-tea/
+854,青山,蕎麥珍珠奶茶,料,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+855,青山,紅柚綠水,果,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+856,青山,柳丁綠水,果,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+857,青山,春青,青,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+858,青山,多多綠水,調,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+859,青山,水蜜桃夏青,果,果茶,fruit,75,estimated_model,base[fruit]=60 +premium_fruit15,,,,,,,https://peak-tea.com/classic-tea/
+860,青山,蕎麥那堤,奶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://peak-tea.com/classic-tea/
+861,青山,香檸綠水,果,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+862,青山,天蟬紅茶,茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+863,青山,琥珀珍珠奶茶,料,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+864,青山,春青冬露,調,純茶、調飲,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+865,青山,西穀蕎麥茶,無,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://peak-tea.com/classic-tea/
+866,青山,蕎麥珍珠夏青那堤,料,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+867,青山,海鹽奶蓋紅茶,蓋,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://peak-tea.com/classic-tea/
+868,青山,菜燕春青,料,純茶、調飲,tea,45,estimated_model,base[tea]=40 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+869,青山,蕎麥冬露,調,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://peak-tea.com/classic-tea/
+870,青山,橘子春青,果,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+871,青山,海鹽奶蓋輕蘋香茶,蓋,果茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://peak-tea.com/classic-tea/
+872,青山,香鳶尾青茶,期間限定,純茶,tea,50,estimated_model,base[tea]=40 +seasonal10,,,,,,,https://peak-tea.com/classic-tea/
+873,青山,秋青,青,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+874,青山,綠水,茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+875,青山,蕎麥奶蓋綠水,蓋,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://peak-tea.com/classic-tea/
+876,青山,天蟬那堤,奶,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://peak-tea.com/classic-tea/
+877,青山,夏青,青,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+878,青山,春青菊花,調,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+879,青山,蕎麥奶蓋玄米茶,蓋,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://peak-tea.com/classic-tea/
+880,青山,菊花冬露,調,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://peak-tea.com/classic-tea/
+881,青山,青山綠水,調,純茶、調飲,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+882,青山,海鹽奶蓋春青,蓋,純茶、調飲,fruit,70,estimated_model,base[fruit]=60 +foam10,,,,,,,https://peak-tea.com/classic-tea/
+883,青山,水梨春青,果,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+884,青山,輕蘋香茶,果,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+885,青山,冬青,青,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+886,青山,青茶婚貴奶茶,料,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+887,青山,北風桂花玄米茶,無,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://peak-tea.com/classic-tea/
+888,青山,東方菊花茶,無,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://peak-tea.com/classic-tea/
+889,青山,杏仁凍春青,料,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+890,青山,白甘蔗春青,果,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://peak-tea.com/classic-tea/
+891,青山,琥珀珍珠天蟬那堤,料,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+892,青山,青茶凍天蟬那堤,料,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://peak-tea.com/classic-tea/
+893,青山,天蟬燕麥奶,奶,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://peak-tea.com/classic-tea/
+894,拾汣茶屋,抹茶蕎麥拿鐵,靜岡抹茶,奶類,milk,75,official_L,printed L,65,75,,M/L,,,https://www.19teahouse.com/products
+895,拾汣茶屋,靜岡抹茶香檸,靜岡抹茶,果茶,fruit,70,official_L,printed L,60,70,,M/L,,＊固定甜度,https://www.19teahouse.com/products
+896,拾汣茶屋,靜岡一番抹茶,靜岡抹茶,純茶,tea,55,official_L,printed L,45,55,,M/L,,,https://www.19teahouse.com/products
+897,拾汣茶屋,靜岡抹茶厚奶,靜岡抹茶,奶類,milk,65,official_L,printed L,55,65,,M/L,,,https://www.19teahouse.com/products
+898,拾汣茶屋,靜岡抹茶生乳,靜岡抹茶,奶類,milk,70,official_L,printed L,60,70,,M/L,,,https://www.19teahouse.com/products
+899,拾汣茶屋,迎二十·橙光,果茶馥謐,果茶,fruit,65,official_L,printed L,,65,,L,,,https://www.19teahouse.com/products
+900,拾汣茶屋,蜜桃桂花烏,果茶馥謐,果茶,fruit,65,official_L,printed L,,65,,L,,,https://www.19teahouse.com/products
+901,拾汣茶屋,檸檬黑糖粉粿,果茶馥謐,果茶、調飲,fruit,60,official_L,printed L,,60,,L,,,https://www.19teahouse.com/products
+902,拾汣茶屋,檸檬養樂多,果茶馥謐,果茶、調飲,fruit,65,official_L,printed L,,65,,L,,,https://www.19teahouse.com/products
+903,拾汣茶屋,甘蔗青茶,果茶馥謐,果茶、調飲,fruit,60,official_L,printed L,49,60,,M/L,,,https://www.19teahouse.com/products
+904,拾汣茶屋,覓蜜檸檬蘆薈,果茶馥謐,果茶、調飲,fruit,50,official_L,printed L,39,50,,M/L,,,https://www.19teahouse.com/products
+905,拾汣茶屋,檸檬紅茶,果茶馥謐,果茶,fruit,55,official_L,printed L,45,55,,M/L,,,https://www.19teahouse.com/products
+906,拾汣茶屋,百香翠綠,果茶馥謐,果茶,fruit,55,official_L,printed L,45,55,,M/L,,,https://www.19teahouse.com/products
+907,拾汣茶屋,本家厚奶茶,本家厚奶,奶類,milk,50,official_L,printed L,39,50,,M/L,,紅茶/綠茶/青茶/烏龍/蕎麥,https://www.19teahouse.com/products
+908,拾汣茶屋,金蜜珍珠厚奶茶,本家厚奶,奶類、調飲,milk,55,official_L,printed L,45,55,,M/L,,紅茶/綠茶/青茶/烏龍/蕎麥,https://www.19teahouse.com/products
+909,拾汣茶屋,粉粿厚奶茶,本家厚奶,奶類,milk,55,official_L,printed L,45,55,,M/L,,紅茶/綠茶/青茶/烏龍/蕎麥,https://www.19teahouse.com/products
+910,拾汣茶屋,港式奶茶,本家厚奶,奶類,milk,70,official_L,printed L,60,70,,M/L,,甜度固定,https://www.19teahouse.com/products
+911,拾汣茶屋,醇味鮮奶茶,鮮奶醇味,奶類,milk,50,official_L,printed L,39,50,,M/L,,紅茶/綠茶/青茶/烏龍/蕎麥,https://www.19teahouse.com/products
+912,拾汣茶屋,金蜜珍珠鮮奶茶,鮮奶醇味,奶類、調飲,milk,55,official_L,printed L,45,55,,M/L,,紅茶/綠茶/青茶/烏龍/蕎麥,https://www.19teahouse.com/products
+913,拾汣茶屋,中焙生乳紅茶,鮮奶醇味,奶類,milk,65,official_L,printed L,49,65,,M/L,,茶底冰量固定/可選正常糖/減糖,https://www.19teahouse.com/products
+914,拾汣茶屋,榛果起司奶蓋茶,鮮奶醇味,純茶、調飲,fruit,55,official_L,printed L,,55,,L,,紅茶/綠茶/青茶/烏龍/蕎麥,https://www.19teahouse.com/products
+915,拾汣茶屋,冬片青茶,經典茗品,純茶,tea,25,official_L,printed L,,25,,M/L,,,https://www.19teahouse.com/products
+916,拾汣茶屋,拾汣紅茶,經典茗品,純茶,tea,25,official_L,printed L,,25,,M/L,,,https://www.19teahouse.com/products
+917,拾汣茶屋,純翠綠茶,經典茗品,純茶,tea,25,official_L,printed L,,25,,M/L,,,https://www.19teahouse.com/products
+918,拾汣茶屋,焙煎蕎麥,經典茗品,其他,herbal,25,official_L,printed L,,25,,M/L,,微咖啡因,https://www.19teahouse.com/products
+919,拾汣茶屋,焰香烏龍,經典茗品,純茶,tea,25,official_L,printed L,,25,,M/L,,,https://www.19teahouse.com/products
+920,拾汣茶屋,烏龍翠綠,經典茗品,純茶,tea,25,official_L,printed L,,25,,M/L,,,https://www.19teahouse.com/products
+921,拾汣茶屋,覓蜜紅茶,匠心特調,純茶、調飲,fruit,45,official_L,printed L,,45,,L,,,https://www.19teahouse.com/products
+922,拾汣茶屋,覓蜜綠茶,匠心特調,純茶、調飲,fruit,45,official_L,printed L,,45,,L,,,https://www.19teahouse.com/products
+923,拾汣茶屋,綠茶凍梅露,匠心特調,果茶、調飲,fruit,50,official_L,printed L,,50,,L,,,https://www.19teahouse.com/products
+924,拾汣茶屋,梅露青,匠心特調,果茶,fruit,45,official_L,printed L,,45,,L,,,https://www.19teahouse.com/products
+925,拾汣茶屋,養樂多綠茶,匠心特調,純茶、調飲,fruit,50,official_L,printed L,,50,,L,,,https://www.19teahouse.com/products
+926,拾汣茶屋,青梅翠綠,匠心特調,果茶,fruit,45,official_L,printed L,,45,,L,,,https://www.19teahouse.com/products
+927,拾汣茶屋,清茶珍淑薈,私房甄選,純茶,tea,50,official_L,printed L,,50,,L,,特調清茶＋珍珠＋蘆薈,https://www.19teahouse.com/products
+928,拾汣茶屋,梔茉青葡凍飲,私房甄選,果茶、調飲,fruit,65,official_L,printed L,,65,,L,,,https://www.19teahouse.com/products
+929,拾汣茶屋,梔茉青葡厚奶茶,私房甄選,奶類、果茶,milk,69,official_L,printed L,,69,,L,,,https://www.19teahouse.com/products
+930,拾汣茶屋,梔茉青葡鮮奶茶,私房甄選,奶類、果茶,milk,69,official_L,printed L,,69,,L,,,https://www.19teahouse.com/products
+931,拾汣茶屋,張家檸檬綠茶,私房甄選,果茶,fruit,55,official_L,printed L,45,55,,M/L,,,https://www.19teahouse.com/products
+932,拾汣茶屋,小王秘蜜粿果綠,私房甄選,純茶、調飲,fruit,65,official_L,printed L,,65,,L,,,https://www.19teahouse.com/products
+933,拾汣茶屋,烤地瓜芋圓厚奶茶,私房甄選,奶類,milk,69,official_L,printed L,59,69,,M/L,,,https://www.19teahouse.com/products
+934,拾汣茶屋,烤地瓜芋圓鮮奶茶,私房甄選,奶類,milk,69,official_L,printed L,59,69,,M/L,,,https://www.19teahouse.com/products
+935,金茶伍,Q粿紅茶,,純茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,homepage TOP5 人氣推薦 (no series label printed),https://www.woocha.com.tw/
+936,金茶伍,山韻茶王,,純茶,tea,40,estimated_model,base[tea]=40,,,,,,homepage TOP5 人氣推薦 (no series label printed),https://www.woocha.com.tw/
+937,金茶伍,荔枝Q粿果粒茶,,果茶、調飲,fruit,80,estimated_model,base[fruit]=60 +chewy5 +premium_fruit15,,,,,,homepage TOP5 人氣推薦 (no series label printed),https://www.woocha.com.tw/
+938,金茶伍,蔗香青茶,,純茶,tea,40,estimated_model,base[tea]=40,,,,,,homepage TOP5 人氣推薦 (no series label printed),https://www.woocha.com.tw/
+939,金茶伍,珍珠厚奶,,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,homepage TOP5 人氣推薦 (no series label printed),https://www.woocha.com.tw/
+940,大茗本位製茶堂,絲絨可可歐蕾,期間限定,奶類,coffee,90,estimated_model,base[coffee]=65 +fresh_milk15 +seasonal10,,,,,,,https://www.damingtea.com.tw/products/66__1222/
+941,大茗本位製茶堂,緋紅絲絨可可奶蓋,期間限定,純茶、調飲,coffee,85,estimated_model,base[coffee]=65 +foam10 +seasonal10,,,,,,,https://www.damingtea.com.tw/products/66__1222/
+942,大茗本位製茶堂,芒果青,期間限定,果茶,fruit,85,estimated_model,base[fruit]=60 +seasonal10 +premium_fruit15,,,,,,,https://www.damingtea.com.tw/products/66__1222/
+943,大茗本位製茶堂,桂花青茶,嚴選茗品,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/60/
+944,大茗本位製茶堂,炭燒青茶,嚴選茗品,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/60/
+945,大茗本位製茶堂,玉露青茶,嚴選茗品,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/60/
+946,大茗本位製茶堂,翡翠綠茶,經典純粹,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/61/
+947,大茗本位製茶堂,冷萃半熟金萱,經典純粹,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/61/
+948,大茗本位製茶堂,冷萃東方美人,經典純粹,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/61/
+949,大茗本位製茶堂,御品冬瓜露,經典純粹,調飲,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://www.damingtea.com.tw/products/61/
+950,大茗本位製茶堂,熟成油切蕎麥,經典純粹,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/61/
+951,大茗本位製茶堂,紅玉紅茶,經典純粹,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.damingtea.com.tw/products/61/
+952,大茗本位製茶堂,蘋果玉露青,職人手作,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+953,大茗本位製茶堂,老奶奶的鳳梨田,職人手作,奶類、果茶,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/64/
+954,大茗本位製茶堂,柳橙翡翠青,職人手作,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+955,大茗本位製茶堂,百香翡翠青,職人手作,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+956,大茗本位製茶堂,檸檬桂花青,職人手作,果茶,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+957,大茗本位製茶堂,翡翠多多青,職人手作,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+958,大茗本位製茶堂,纖檸冬瓜露,職人手作,果茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+959,大茗本位製茶堂,冬瓜玉露青,職人手作,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+960,大茗本位製茶堂,甘蔗玉露青,職人手作,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.damingtea.com.tw/products/64/
+961,大茗本位製茶堂,酪梨奶蓋紅玉,雲朵奶蓋,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +foam10 +premium_fruit15,,,,,,,https://www.damingtea.com.tw/products/63/
+962,大茗本位製茶堂,酪梨奶蓋冬瓜露,雲朵奶蓋,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +foam10 +premium_fruit15,,,,,,,https://www.damingtea.com.tw/products/63/
+963,大茗本位製茶堂,酪梨奶蓋烏龍,雲朵奶蓋,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +foam10 +premium_fruit15,,,,,,,https://www.damingtea.com.tw/products/63/
+964,大茗本位製茶堂,酪梨奶蓋綠茶,雲朵奶蓋,果茶、調飲,fruit,85,estimated_model,base[fruit]=60 +foam10 +premium_fruit15,,,,,,,https://www.damingtea.com.tw/products/63/
+965,大茗本位製茶堂,珈琲粉粿蕎麥奶,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.damingtea.com.tw/products/62/
+966,大茗本位製茶堂,珍珠奶茶,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.damingtea.com.tw/products/62/
+967,大茗本位製茶堂,熟成蕎麥奶茶,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/62/
+968,大茗本位製茶堂,鐵觀音奶茶,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/62/
+969,大茗本位製茶堂,翡翠奶綠,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/62/
+970,大茗本位製茶堂,懷舊經典奶茶,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/62/
+971,大茗本位製茶堂,桂花奶青,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/62/
+972,大茗本位製茶堂,玉露奶青,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58,,,,,,,https://www.damingtea.com.tw/products/62/
+973,大茗本位製茶堂,烤糖蕎麥凍奶青,香醇濃郁,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.damingtea.com.tw/products/62/
+974,大茗本位製茶堂,珍珠粉粿牛奶(珈琲粉粿),牧場直送,奶類、調飲,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.damingtea.com.tw/products/65/
+975,大茗本位製茶堂,鐵觀音拿鐵,牧場直送,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.damingtea.com.tw/products/65/
+976,大茗本位製茶堂,仙草嫩奶,牧場直送,奶類,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.damingtea.com.tw/products/65/
+977,大茗本位製茶堂,翡翠拿鐵,牧場直送,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.damingtea.com.tw/products/65/
+978,大茗本位製茶堂,紅茶拿鐵,牧場直送,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.damingtea.com.tw/products/65/
+979,上宇林,鐵觀音鮮奶茶,頂級茶道系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,also listed in 純天然鮮乳系列,https://www.shangyulin.com.tw/product.php?main=2
+980,上宇林,蟲蝕烏龍茶,頂級茶道系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.shangyulin.com.tw/product.php?main=2
+981,上宇林,上宇林紅茶,頂級茶道系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.shangyulin.com.tw/product.php?main=2
+982,上宇林,東方美人,頂級茶道系列,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.shangyulin.com.tw/product.php?main=2
+983,上宇林,手工粉角鮮奶茶,純天然鮮乳系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.shangyulin.com.tw/product.php?main=3
+984,上宇林,鼎級鮮奶茶,純天然鮮乳系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.shangyulin.com.tw/product.php?main=3
+985,上宇林,珍珠鮮奶茶,純天然鮮乳系列,奶類,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.shangyulin.com.tw/product.php?main=3
+986,上宇林,太極鮮奶茶,純天然鮮乳系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.shangyulin.com.tw/product.php?main=3
+987,上宇林,紅龍鮮奶茶,純天然鮮乳系列,奶類,milk,70,estimated_model,base[milk]=58 +fresh_milk15,,,,,,,https://www.shangyulin.com.tw/product.php?main=3
+988,上宇林,雪浮奶美人茶,濃郁雪浮系列,奶類、調飲,milk,70,estimated_model,base[milk]=58 +foam10,,,,,,,https://www.shangyulin.com.tw/product.php?main=4
+989,上宇林,雪浮奶綠茶,濃郁雪浮系列,奶類、調飲,milk,70,estimated_model,base[milk]=58 +foam10,,,,,,,https://www.shangyulin.com.tw/product.php?main=4
+990,上宇林,雪浮奶紅茶,濃郁雪浮系列,奶類、調飲,milk,70,estimated_model,base[milk]=58 +foam10,,,,,,,https://www.shangyulin.com.tw/product.php?main=4
+991,上宇林,精鐉雨林,高山冷泡茶,純茶,tea,40,estimated_model,base[tea]=40,,,,,,,https://www.shangyulin.com.tw/product.php?main=5
+992,上宇林,脆梅綠茶,口感鮮茶系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.shangyulin.com.tw/product.php?main=6
+993,上宇林,梅香綠茶,口感鮮茶系列,果茶、調飲,fruit,65,estimated_model,base[fruit]=60 +chewy5,,,,,,,https://www.shangyulin.com.tw/product.php?main=6
+994,上宇林,薑軍茶,養生熱飲系列,純茶、調飲,fruit,60,estimated_model,base[fruit]=60,,,,,,,https://www.shangyulin.com.tw/product.php?main=7
+995,上宇林,桂圓紅棗茶,養生熱飲系列,其他,herbal,50,estimated_model,base[herbal]=50,,,,,,,https://www.shangyulin.com.tw/product.php?main=7
+996,上宇林,黑糖Q粿鮮奶茶,新品介紹,奶類、調飲,milk,80,estimated_model,base[milk]=58 +fresh_milk15 +chewy5,,,,,,,https://www.shangyulin.com.tw/product.php?main=11
+997,上宇林,紅豆麻糬牛奶,新品介紹,奶類、調飲,milk,60,estimated_model,base[milk]=58 +chewy5,,,,,,,https://www.shangyulin.com.tw/product.php?main=11

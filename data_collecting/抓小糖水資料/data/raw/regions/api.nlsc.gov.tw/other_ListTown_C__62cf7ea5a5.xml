@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<townItems>
+  <townItem>
+    <towncode>C01</towncode>
+    <townname>中正區</townname>
+  </townItem>
+  <townItem>
+    <towncode>C02</towncode>
+    <townname>七堵區</townname>
+  </townItem>
+  <townItem>
+    <towncode>C03</towncode>
+    <townname>暖暖區</townname>
+  </townItem>
+  <townItem>
+    <towncode>C04</towncode>
+    <townname>仁愛區</townname>
+  </townItem>
+  <townItem>
+    <towncode>C05</towncode>
+    <townname>中山區</townname>
+  </townItem>
+  <townItem>
+    <towncode>C06</towncode>
+    <townname>安樂區</townname>
+  </townItem>
+  <townItem>
+    <towncode>C07</towncode>
+    <townname>信義區</townname>
+  </townItem>
+</townItems>

@@ -1,0 +1,4534 @@
+{
+ "50嵐": {
+  "brand": "50嵐",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "http://www.50lan.com.tw/",
+    "status": 0,
+    "final_url": "http://www.50lan.com.tw/",
+    "error": "ConnectTimeout: HTTPConnectionPool(host='www.50lan.com.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPCo"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "清心福全": {
+  "brand": "清心福全",
+  "homepage": {
+   "url": "https://www.chingshin.tw/",
+   "status": 200,
+   "final_url": "https://www.chingshin.tw/",
+   "error": "",
+   "title": "手搖飲料店推薦領導品牌 - 清心福全",
+   "text_len": 2919,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 1,
+   "address_hits": 4,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.chingshin.tw/",
+    "status": 200,
+    "final_url": "https://www.chingshin.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.chingshin.tw/product.php",
+    "text": "產品介紹",
+    "score": 3
+   },
+   {
+    "url": "https://www.chingshin.tw/news/product00453",
+    "text": "叮叮噹～聖誕紙杯限定登場！",
+    "score": 1
+   },
+   {
+    "url": "https://www.chingshin.tw/news/product00451",
+    "text": "view info 閃亮耀眼的星期五 閃亮耀眼的星期五，要不要來一杯『 暗黑飲 ",
+    "score": 1
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.chingshin.tw/store.php",
+    "text": "門市據點",
+    "score": 3
+   },
+   {
+    "url": "https://www.chingshin.tw/news/store002787",
+    "text": "view info 清心福全「新北·三重龍門店」週年慶 1月13日 至11月15",
+    "score": 2
+   },
+   {
+    "url": "https://www.chingshin.tw/news/store002786",
+    "text": "view info 清心福全「新北·三重中正北店」週年慶 11月6日 至11月8",
+    "score": 1
+   },
+   {
+    "url": "https://www.chingshin.tw/news/store002785",
+    "text": "view info 清心福全「新北·三峽中華店」週年慶 10月12日 至10月1",
+    "score": 1
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.chingshin.tw/product.php",
+    "link_text": "產品介紹",
+    "status": 200,
+    "error": "",
+    "title": "手搖飲料推薦 - 清心福全菜單 - 清心福全",
+    "text_len": 1914,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 126,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.chingshin.tw/news/product00453",
+    "link_text": "叮叮噹～聖誕紙杯限定登場！",
+    "status": 200,
+    "error": "",
+    "title": "叮叮噹～聖誕紙杯限定登場！",
+    "text_len": 554,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 2,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.chingshin.tw/news/product00451",
+    "link_text": "view info 閃亮耀眼的星期五 閃亮耀眼的星期五，要不要來一杯『 暗黑飲 ",
+    "status": 200,
+    "error": "",
+    "title": "閃亮耀眼的星期五",
+    "text_len": 507,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.chingshin.tw/store.php",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "飲料外送推薦，附近門市據點、電話查詢 | 清心福全",
+    "text_len": 1411,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.chingshin.tw/news/store002787",
+    "link_text": "view info 清心福全「新北·三重龍門店」週年慶 1月13日 至11月15",
+    "status": 200,
+    "error": "",
+    "title": "清心福全「新北·三重龍門店」週年慶",
+    "text_len": 381,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 2,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.chingshin.tw/news/store002786",
+    "link_text": "view info 清心福全「新北·三重中正北店」週年慶 11月6日 至11月8",
+    "status": 200,
+    "error": "",
+    "title": "清心福全「新北·三重中正北店」週年慶",
+    "text_len": 386,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 2,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "CoCo都可": {
+  "brand": "CoCo都可",
+  "homepage": {
+   "url": "https://www.coco-tea.com/",
+   "status": 200,
+   "final_url": "https://www.coco-tea.com/",
+   "error": "",
+   "title": "CoCo Bubble Tea - World Leading Bubble Tea",
+   "text_len": 2085,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.coco-tea.com/",
+    "status": 200,
+    "final_url": "https://www.coco-tea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.coco-tea.com/Products",
+    "text": "Products",
+    "score": 3
+   },
+   {
+    "url": "https://www.coco-tea.com/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx?c=0&CatID=58409539-5144-4a1d-9d13-963af6e10caf",
+    "text": "Fresh Tea LEARN MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx?c=1&CatID=50bba7b7-ea23-4d8d-99c2-633f4fca795e",
+    "text": "Milk Tea LEARN MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx?c=5&CatID=5c9e1aaa-eed0-48f4-bf05-8ae04638c398",
+    "text": "Fruit Tea LEARN MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/News_detail.aspx?ID=c3ed6e4c-003e-4d0e-a0af-c5bcc9864366",
+    "text": "COCO NEWS CoCo Fresh Tea & Juice Wins Wo",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/News_detail.aspx?ID=820b8519-95b9-4ba5-865d-f6068c54a383",
+    "text": "COCO CARE CoCo Fresh Tea & Juice 's Comm",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx",
+    "text": "EXPLORE MORE ➝",
+    "score": 1
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx?c=2&CatID=4db1debe-b90c-4502-b995-0fd7e74504f3",
+    "text": "Macchiato LEARN MORE",
+    "score": 1
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx?c=3&CatID=0cf79610-8d39-489b-a6ed-f522ab0241d9",
+    "text": "Fresh Milk LEARN MORE",
+    "score": 1
+   },
+   {
+    "url": "https://www.coco-tea.com/Products.aspx?c=4&CatID=01f3e31d-afe4-402a-a954-a9af5e45cf0f",
+    "text": "Chocolate LEARN MORE",
+    "score": 1
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.coco-tea.com/Stores",
+    "text": "Store",
+    "score": 3
+   },
+   {
+    "url": "https://www.coco-tea.com/Stores.aspx",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.coco-tea.com/Store.aspx",
+    "text": "EXPLORE MORE ➝",
+    "score": 1
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.coco-tea.com/Products",
+    "link_text": "Products",
+    "status": 200,
+    "error": "",
+    "title": "Menu - CoCo Bubble Tea",
+    "text_len": 4428,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.coco-tea.com/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "CoCo Bubble Tea - World Leading Bubble Tea",
+    "text_len": 2085,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.coco-tea.com/Products.aspx?c=0&CatID=58409539-5144-4a1d-9d13-963af6e10caf",
+    "link_text": "Fresh Tea LEARN MORE",
+    "status": 200,
+    "error": "",
+    "title": "Menu - CoCo Bubble Tea",
+    "text_len": 3882,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.coco-tea.com/Stores",
+    "link_text": "Store",
+    "status": 200,
+    "error": "",
+    "title": "Stores - CoCo Bubble Tea",
+    "text_len": 1148,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.coco-tea.com/Stores.aspx",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "Stores - CoCo Bubble Tea",
+    "text_len": 1148,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.coco-tea.com/Store.aspx",
+    "link_text": "EXPLORE MORE ➝",
+    "status": 410,
+    "error": ""
+   }
+  ]
+ },
+ "迷客夏": {
+  "brand": "迷客夏",
+  "homepage": {
+   "url": "https://www.milksha.com/",
+   "status": 200,
+   "final_url": "https://www.milksha.com/",
+   "error": "",
+   "title": "迷客夏milksha",
+   "text_len": 3405,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 34,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.milksha.com/",
+    "status": 200,
+    "final_url": "https://www.milksha.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.milksha.com/products.php",
+    "text": "飲品介紹",
+    "score": 3
+   },
+   {
+    "url": "https://www.milksha.com/about.php",
+    "text": "MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.milksha.com/products_detail.php?cID=13",
+    "text": "MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.milksha.com/products_detail.php?cID=1",
+    "text": "MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.milksha.com/products_detail.php?cID=6",
+    "text": "MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.milksha.com/products_detail.php?cID=5",
+    "text": "MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.milksha.com/products_detail.php?cID=10",
+    "text": "MORE",
+    "score": 2
+   },
+   {
+    "url": "https://www.milksha.com/products_detail.php?cID=3",
+    "text": "MORE",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.milksha.com/store.php",
+    "text": "全球據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.milksha.com/products.php",
+    "link_text": "飲品介紹",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹 | 迷客夏milksha",
+    "text_len": 757,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 59,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.milksha.com/about.php",
+    "link_text": "MORE",
+    "status": 200,
+    "error": "",
+    "title": "關於我們｜迷客夏milksha",
+    "text_len": 2603,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 5,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.milksha.com/products_detail.php?cID=13",
+    "link_text": "MORE",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹 | 迷客夏milksha",
+    "text_len": 967,
+    "price_hits": 0,
+    "size_hits": 16,
+    "drink_hits": 25,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.milksha.com/store.php",
+    "link_text": "全球據點",
+    "status": 200,
+    "error": "",
+    "title": "全球據點 | 迷客夏milksha",
+    "text_len": 269,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "可不可熟成紅茶": {
+  "brand": "可不可熟成紅茶",
+  "homepage": {
+   "url": "https://www.kebuke.com/",
+   "status": 200,
+   "final_url": "https://kebuke.com/",
+   "error": "",
+   "title": "可不可熟成茶行 KEBUKE Tea Co.",
+   "text_len": 537,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 1,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.kebuke.com/",
+    "status": 200,
+    "final_url": "https://kebuke.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://kebuke.com/product/",
+    "text": "飲品總覽",
+    "score": 3
+   },
+   {
+    "url": "https://kebuke.com/menu/",
+    "text": "飲品菜單",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://kebuke.com/store/",
+    "text": "門市據點",
+    "score": 3
+   },
+   {
+    "url": "https://kebuke.com/concept/store/",
+    "text": "門市概念",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://kebuke.com/product/",
+    "link_text": "飲品總覽",
+    "status": 200,
+    "error": "",
+    "title": "茶飲介紹 | 可不可熟成茶行 KEBUKE Tea Co.",
+    "text_len": 1491,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 55,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://kebuke.com/menu/",
+    "link_text": "飲品菜單",
+    "status": 200,
+    "error": "",
+    "title": "菜單 | 可不可熟成茶行 KEBUKE Tea Co.",
+    "text_len": 8695,
+    "price_hits": 2,
+    "size_hits": 79,
+    "drink_hits": 99,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://kebuke.com/store/",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點 | 可不可熟成茶行 KEBUKE Tea Co.",
+    "text_len": 523,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://kebuke.com/concept/store/",
+    "link_text": "門市概念",
+    "status": 200,
+    "error": "",
+    "title": "門市介紹 | 可不可熟成茶行 KEBUKE Tea Co.",
+    "text_len": 863,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 1,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "得正": {
+  "brand": "得正",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.oolongteaproject.com/",
+    "status": 0,
+    "final_url": "https://www.oolongteaproject.com/",
+    "error": "SSLError: HTTPSConnectionPool(host='www.oolongteaproject.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_IN"
+   },
+   {
+    "url": "https://oolongteaproject.com.tw/",
+    "status": 0,
+    "final_url": "https://oolongteaproject.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='oolongteaproject.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connec"
+   },
+   {
+    "url": "https://www.dejeng.com.tw/",
+    "status": 0,
+    "final_url": "https://www.dejeng.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.dejeng.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.H"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "麻古茶坊": {
+  "brand": "麻古茶坊",
+  "homepage": {
+   "url": "https://www.macutea.com.tw/",
+   "status": 200,
+   "final_url": "https://www.macutea.com.tw/",
+   "error": "",
+   "title": "麻古茶坊",
+   "text_len": 1337,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 1,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.macutea.com.tw/",
+    "status": 200,
+    "final_url": "https://www.macutea.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.macutea.com.tw/drink.php",
+    "text": "# DRINKS",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_N.jpg?t=1514",
+    "text": "北部菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_M.jpg?t=1487",
+    "text": "中部菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_S.jpg?t=53",
+    "text": "南部菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_E.jpg?t=9752",
+    "text": "東部菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_I.jpg?t=8130",
+    "text": "離島菜單",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.macutea.com.tw/news.php?c=27",
+    "text": "門市開業",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/shop.php",
+    "text": "# STORE",
+    "score": 3
+   },
+   {
+    "url": "https://www.macutea.com.tw/shop.php?area=5",
+    "text": "北部",
+    "score": 2
+   },
+   {
+    "url": "https://www.macutea.com.tw/shop.php?area=4",
+    "text": "中部",
+    "score": 2
+   },
+   {
+    "url": "https://www.macutea.com.tw/shop.php?area=3",
+    "text": "南部",
+    "score": 2
+   },
+   {
+    "url": "https://www.macutea.com.tw/shop.php?area=2",
+    "text": "東部",
+    "score": 2
+   },
+   {
+    "url": "https://www.macutea.com.tw/shop.php?area=1",
+    "text": "離島",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.macutea.com.tw/drink.php",
+    "link_text": "# DRINKS",
+    "status": 200,
+    "error": "",
+    "title": "飲料喝喝 - 麻古茶坊",
+    "text_len": 1701,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 3,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_N.jpg?t=1514",
+    "link_text": "北部菜單",
+    "status": -1,
+    "error": "media file refused by policy"
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.macutea.com.tw/upload_image/carte/menu_M.jpg?t=1487",
+    "link_text": "中部菜單",
+    "status": -1,
+    "error": "media file refused by policy"
+   },
+   {
+    "kind": "store",
+    "url": "https://www.macutea.com.tw/news.php?c=27",
+    "link_text": "門市開業",
+    "status": 200,
+    "error": "",
+    "title": "最新消息 - 麻古茶坊",
+    "text_len": 1149,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.macutea.com.tw/shop.php",
+    "link_text": "# STORE",
+    "status": 200,
+    "error": "",
+    "title": "分店 - 麻古茶坊",
+    "text_len": 30797,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 355,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.macutea.com.tw/shop.php?area=5",
+    "link_text": "北部",
+    "status": 200,
+    "error": "",
+    "title": "分店 - 麻古茶坊",
+    "text_len": 8715,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 71,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "一沐日": {
+  "brand": "一沐日",
+  "homepage": {
+   "url": "https://www.aniceholiday.com.tw/",
+   "status": 200,
+   "final_url": "https://www.aniceholiday.com.tw/",
+   "error": "",
+   "title": "一沐日",
+   "text_len": 588,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 6,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.aniceholiday.com.tw/",
+    "status": 200,
+    "final_url": "https://www.aniceholiday.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.aniceholiday.com.tw/beverages-menu",
+    "text": "飲品資訊",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.aniceholiday.com.tw/store",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.aniceholiday.com.tw/beverages-menu",
+    "link_text": "飲品資訊",
+    "status": 200,
+    "error": "",
+    "title": "飲品資訊-一沐日",
+    "text_len": 231,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.aniceholiday.com.tw/store",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點-一沐日",
+    "text_len": 1180,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 12,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "鶴茶樓": {
+  "brand": "鶴茶樓",
+  "homepage": {
+   "url": "https://www.hechaloutea.com.tw/",
+   "status": 200,
+   "final_url": "https://hechaloutea.com.tw/",
+   "error": "",
+   "title": "鶴茶樓 – Hechaloutea",
+   "text_len": 2019,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 24,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.hechaloutea.com.tw/",
+    "status": 200,
+    "final_url": "https://hechaloutea.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://hechaloutea.com.tw/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/drinks/",
+    "text": "Drinks 飲品",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/about-us/",
+    "text": "About 關於",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/shops/",
+    "text": "Shop 門市",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/franchisee/",
+    "text": "加盟洽詢",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/%e9%b6%b42027%e5%8d%b3%e5%b0%87%e5%88%b0%e4%be%86-%e5%b9%b4%e6%9c%ab%e9%99%90%e5%ae%9a%ef%bc%98%ef%bc%98%e6%8a%98%e5%84%aa%e6%83%a0%e4%be%86%e5%95%a6-%e1%90%9f/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/jojo_s4_05/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/jojo_s4_04/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/jojo_s4_03/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/jojo_s4_02/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/jojo_s4_01/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://hechaloutea.com.tw/%e6%ad%a1%e6%85%b6%e4%ba%8c%e4%bb%a3%e5%ba%97%e4%b8%8a%e7%b7%9a-%f0%9d%9f%8f%f0%9d%9f%8f-%f0%9d%9f%97%e8%b5%b7%e9%80%81%e9%99%90%e9%87%8f%e6%98%a5%e6%ab%bb%e7%b2%89%e6%9f%94%e7%be%8e%e6%89%98/",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://hechaloutea.com.tw/shops/",
+    "text": "Shop 門市",
+    "score": 3
+   },
+   {
+    "url": "https://hechaloutea.com.tw/new_hcl_2_05/",
+    "text": "鶴茶樓 𝟐.𝟎▸▸𝟏𝟎.𝟏𝟕全台門市 ◖功夫烏龍系列｜買一送一◗",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://hechaloutea.com.tw/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "鶴茶樓 – Hechaloutea",
+    "text_len": 2019,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 24,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://hechaloutea.com.tw/drinks/",
+    "link_text": "Drinks 飲品",
+    "status": 200,
+    "error": "",
+    "title": "Drinks 飲品 – 鶴茶樓",
+    "text_len": 359,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://hechaloutea.com.tw/about-us/",
+    "link_text": "About 關於",
+    "status": 200,
+    "error": "",
+    "title": "About 關於 – 鶴茶樓",
+    "text_len": 659,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 5,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://hechaloutea.com.tw/shops/",
+    "link_text": "Shop 門市",
+    "status": 200,
+    "error": "",
+    "title": "茶樓據點 – 鶴茶樓",
+    "text_len": 873,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 8,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://hechaloutea.com.tw/new_hcl_2_05/",
+    "link_text": "鶴茶樓 𝟐.𝟎▸▸𝟏𝟎.𝟏𝟕全台門市 ◖功夫烏龍系列｜買一送一◗",
+    "status": 200,
+    "error": "",
+    "title": "鶴茶樓 𝟐.𝟎▸▸𝟏𝟎.𝟏𝟕全台門市 ◖功夫烏龍系列｜買一送一◗ – 鶴茶樓",
+    "text_len": 1956,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 6,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "龜記茗品": {
+  "brand": "龜記茗品",
+  "homepage": {
+   "url": "https://www.guiji-group.com/",
+   "status": 200,
+   "final_url": "https://www.guiji-group.com/",
+   "error": "",
+   "title": "龜記茗品 Guiji",
+   "text_len": 1894,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 15,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.guiji-group.com/",
+    "status": 200,
+    "final_url": "https://www.guiji-group.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.guiji-group.com/drinks",
+    "text": "龜記茶品",
+    "score": 2
+   },
+   {
+    "url": "https://www.guiji-group.com/drinks/detail/果茶",
+    "text": "View More",
+    "score": 1
+   },
+   {
+    "url": "https://www.guiji-group.com/drinks/detail/醇萃",
+    "text": "View More",
+    "score": 1
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.guiji-group.com/location",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.guiji-group.com/drinks",
+    "link_text": "龜記茶品",
+    "status": 200,
+    "error": "",
+    "title": "茶品系列｜龜記茗品 Guiji",
+    "text_len": 541,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.guiji-group.com/drinks/detail/果茶",
+    "link_text": "View More",
+    "status": 200,
+    "error": "",
+    "title": "果茶｜龜記茗品 Guiji",
+    "text_len": 1515,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 12,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.guiji-group.com/drinks/detail/醇萃",
+    "link_text": "View More",
+    "status": 200,
+    "error": "",
+    "title": "醇萃｜龜記茗品 Guiji",
+    "text_len": 1285,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 10,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.guiji-group.com/location",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點｜龜記茗品 Guiji",
+    "text_len": 2253,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 31,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "大苑子": {
+  "brand": "大苑子",
+  "homepage": {
+   "url": "https://www.dayungs.com/",
+   "status": 200,
+   "final_url": "https://www.dayungs.com/",
+   "error": "",
+   "title": "大苑子｜台灣鮮果第一品牌",
+   "text_len": 2119,
+   "price_hits": 2,
+   "size_hits": 2,
+   "drink_hits": 0,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.dayungs.com/",
+    "status": 200,
+    "final_url": "https://www.dayungs.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.dayungs.com/distinctive_product/",
+    "text": "美味飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.dayungs.com/home/product/seasonal/",
+    "text": "所有飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.dayungs.com/hot_product/hot1/",
+    "text": "週邊產品",
+    "score": 3
+   },
+   {
+    "url": "https://www.dayungs.com/item_list-html/",
+    "text": "飲品價目表",
+    "score": 3
+   },
+   {
+    "url": "https://www.dayungs.com/home/product/",
+    "text": "飲品專區",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.dayungs.com/retail-html/",
+    "text": "門市專區",
+    "score": 3
+   },
+   {
+    "url": "https://store.dayungs.com/?utm_source=website&utm_medium=header&utm_campaign=longterm&utm_content=button",
+    "text": "鮮果商城",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.dayungs.com/distinctive_product/",
+    "link_text": "美味飲品",
+    "status": 200,
+    "error": "",
+    "title": "美味飲品 - 大苑子｜台灣鮮果第一品牌",
+    "text_len": 980,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 1,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.dayungs.com/home/product/seasonal/",
+    "link_text": "所有飲品",
+    "status": 200,
+    "error": "",
+    "title": "著時必喝 - 大苑子｜台灣鮮果第一品牌",
+    "text_len": 953,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 1,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.dayungs.com/hot_product/hot1/",
+    "link_text": "週邊產品",
+    "status": 200,
+    "error": "",
+    "title": "HPP果汁 - 大苑子｜台灣鮮果第一品牌",
+    "text_len": 974,
+    "price_hits": 0,
+    "size_hits": 2,
+    "drink_hits": 8,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.dayungs.com/retail-html/",
+    "link_text": "門市專區",
+    "status": 200,
+    "error": "",
+    "title": "門市專區 - 大苑子｜台灣鮮果第一品牌",
+    "text_len": 726,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://store.dayungs.com/?utm_source=website&utm_medium=header&utm_campaign=longterm&utm_content=button",
+    "link_text": "鮮果商城",
+    "status": 200,
+    "error": "",
+    "title": "大苑子鮮果商城｜讓世界看見水果之美",
+    "text_len": 2893,
+    "price_hits": 43,
+    "size_hits": 1,
+    "drink_hits": 28,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "五桐號": {
+  "brand": "五桐號",
+  "homepage": {
+   "url": "https://www.wootea.com/",
+   "status": 200,
+   "final_url": "https://www.wootea.com/",
+   "error": "",
+   "title": "WooTea五桐號 | 茶飲專賣",
+   "text_len": 7380,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 24,
+   "address_hits": 85,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.wootea.com/",
+    "status": 200,
+    "final_url": "https://www.wootea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.wootea.com/products/",
+    "text": "推薦飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.wootea.com/menu/",
+    "text": "菜單Menu",
+    "score": 3
+   },
+   {
+    "url": "https://www.wootea.com/news-detail/58/",
+    "text": "飲品售價調漲公告",
+    "score": 3
+   },
+   {
+    "url": "https://www.wootea.com/",
+    "text": "五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/store/",
+    "text": "尋找門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/affiliate/",
+    "text": "加盟專區",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/about/",
+    "text": "品牌故事",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/quality/",
+    "text": "品質嚴選",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/affiliate-taiwan/",
+    "text": "加盟資訊",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/news/",
+    "text": "最新消息",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/contact/",
+    "text": "聯絡我們",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/products-detail/melon_buckwheat_milk_tea/",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.wootea.com/store/",
+    "text": "尋找門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.wootea.com/news-detail/phquozen__1/",
+    "text": "Hello Philippines .ᐟ 菲律賓首間五桐號門市宣告 5 月 27",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/news-detail/57__89/",
+    "text": "初夏必喝清單＋1！五桐號麝香葡萄系列清甜登場，桂花粉粿同步開賣，兩波門市限定優惠",
+    "score": 2
+   },
+   {
+    "url": "https://www.wootea.com/news-detail/Australia/",
+    "text": "首間海外門市！五桐號WOOTEA ⎯ 澳洲雪梨店 6/12(三) 盛大開幕！",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.wootea.com/products/",
+    "link_text": "推薦飲品",
+    "status": 200,
+    "error": "",
+    "title": "推薦飲品-五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "text_len": 4100,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 108,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.wootea.com/menu/",
+    "link_text": "菜單Menu",
+    "status": 200,
+    "error": "",
+    "title": "全台門市-五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "text_len": 234,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.wootea.com/news-detail/58/",
+    "link_text": "飲品售價調漲公告",
+    "status": 200,
+    "error": "",
+    "title": "飲品售價調漲公告-五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "text_len": 238,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.wootea.com/store/",
+    "link_text": "尋找門市",
+    "status": 200,
+    "error": "",
+    "title": "全球據點-五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "text_len": 3709,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 85,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.wootea.com/news-detail/phquozen__1/",
+    "link_text": "Hello Philippines .ᐟ 菲律賓首間五桐號門市宣告 5 月 27",
+    "status": 200,
+    "error": "",
+    "title": "Hello Philippines .ᐟ 菲律賓首間五桐號門市宣告 5 月 27 日（三）正式試營運-五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "text_len": 639,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.wootea.com/news-detail/57__89/",
+    "link_text": "初夏必喝清單＋1！五桐號麝香葡萄系列清甜登場，桂花粉粿同步開賣，兩波門市限定優惠",
+    "status": 200,
+    "error": "",
+    "title": "初夏必喝清單＋1！五桐號麝香葡萄系列清甜登場，桂花粉粿同步開賣，兩波門市限定優惠開喝-五桐號茶飲專賣 WOOTEA ORIGINAL",
+    "text_len": 1101,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 6,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "珍煮丹": {
+  "brand": "珍煮丹",
+  "homepage": {
+   "url": "https://www.truedan.com.tw/",
+   "status": 200,
+   "final_url": "https://www.truedan.com.tw/",
+   "error": "",
+   "title": "珍煮丹TRUEDAN",
+   "text_len": 453,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 2,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.truedan.com.tw/",
+    "status": 200,
+    "final_url": "https://www.truedan.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.truedan.com.tw/product.php",
+    "text": "飲品菜單",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.truedan.com.tw/store.php",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.truedan.com.tw/product.php",
+    "link_text": "飲品菜單",
+    "status": 200,
+    "error": "",
+    "title": "珍煮丹TRUEDAN",
+    "text_len": 1375,
+    "price_hits": 0,
+    "size_hits": 25,
+    "drink_hits": 51,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.truedan.com.tw/store.php",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "珍煮丹TRUEDAN",
+    "text_len": 392,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "茶湯會": {
+  "brand": "茶湯會",
+  "homepage": {
+   "url": "https://tw.tp-tea.com/",
+   "status": 200,
+   "final_url": "https://tw.tp-tea.com/",
+   "error": "",
+   "title": "茶湯會TP-TEA │ 外帶茶飲第一品牌",
+   "text_len": 1883,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 1,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://tw.tp-tea.com/",
+    "status": 200,
+    "final_url": "https://tw.tp-tea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://tw.tp-tea.com/menu",
+    "text": "飲品一覽",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/sugar/index.php?index_id=59",
+    "text": "飲品標示",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/",
+    "text": "查看飲品菜單",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/",
+    "text": "繁體版",
+    "score": 2
+   },
+   {
+    "url": "http://tw.tp-tea.com/",
+    "text": "茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17",
+    "text": "台灣地區",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=298",
+    "text": "南區門市",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=297",
+    "text": "南區輕食門市",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=296",
+    "text": "北區輕食門市",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=295",
+    "text": "中區門市",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=294",
+    "text": "百貨三越門市",
+    "score": 2
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=293",
+    "text": "北區門市",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=298",
+    "text": "南區門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=297",
+    "text": "南區輕食門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=296",
+    "text": "北區輕食門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=295",
+    "text": "中區門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=294",
+    "text": "百貨三越門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=293",
+    "text": "北區門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=292",
+    "text": "百貨門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=291",
+    "text": "百貨輕食門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=290",
+    "text": "中區輕食門市",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/store",
+    "text": "門市專區",
+    "score": 3
+   },
+   {
+    "url": "https://tw.tp-tea.com/store/",
+    "text": "尋找門市",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://tw.tp-tea.com/menu",
+    "link_text": "飲品一覽",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹-茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "text_len": 621,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://tw.tp-tea.com/sugar/index.php?index_id=59",
+    "link_text": "飲品標示",
+    "status": 200,
+    "error": "",
+    "title": "飲品標示-茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "text_len": 558,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://tw.tp-tea.com/menu/",
+    "link_text": "查看飲品菜單",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹-茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "text_len": 621,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=298",
+    "link_text": "南區門市",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹-茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "text_len": 621,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=297",
+    "link_text": "南區輕食門市",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹-茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "text_len": 768,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=296",
+    "link_text": "北區輕食門市",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹-茶湯會TP-TEA │ 外帶茶飲第一品牌",
+    "text_len": 721,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "COMEBUY": {
+  "brand": "COMEBUY",
+  "homepage": {
+   "url": "https://www.comebuy2002.com.tw/",
+   "status": 200,
+   "final_url": "https://www.comebuy2002.com.tw/",
+   "error": "",
+   "title": "無可取代的單杯現萃-COMEBUY",
+   "text_len": 10154,
+   "price_hits": 1,
+   "size_hits": 0,
+   "drink_hits": 66,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.comebuy2002.com.tw/",
+    "status": 200,
+    "final_url": "https://www.comebuy2002.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.comebuy2002.com.tw/products/",
+    "text": "商品情報",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products/drink/",
+    "text": "飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products/product/",
+    "text": "周邊商品",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products/menu/",
+    "text": "菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/safety_promise/calorie/",
+    "text": "飲品資訊",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/about/COMEBUYTEA/",
+    "text": "COMEBUYTEA的理念",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/105/",
+    "text": "COMEBUY新菜單10/2改版上市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/88/",
+    "text": "澎湖花火節🎆限定飲品🎉",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products-detail/Okinawa-Brown-Sugar-Milk-Green-Tea/",
+    "text": "沖繩黑糖奶綠",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products-detail/Neptune-Tea/",
+    "text": "嗨神",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products-detail/Konjac-Jelly-Apple-Ice-Tea/",
+    "text": "蘋果冰茶",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/products-detail/COMEBUY-Original-Bubble-Milk-Tea/",
+    "text": "雙Q奶茶",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.comebuy2002.com.tw/store/",
+    "text": "門市據點",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news/new-open/",
+    "text": "門市資訊",
+    "score": 3
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/store/Taiwan/",
+    "text": "台灣",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2026/",
+    "text": "2026年近期新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2026-04__1/",
+    "text": "2026年4月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2025-12/",
+    "text": "2025年12月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2025-11__1/",
+    "text": "2025年11月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2025-09__1/",
+    "text": "2025年9月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2025-08/",
+    "text": "2025年8月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/120__4/",
+    "text": "2025年7月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2025-06/",
+    "text": "2025年6月新開幕門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.comebuy2002.com.tw/news-detail/new-open-2025-04/",
+    "text": "2025年4月新開幕門市",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.comebuy2002.com.tw/products/",
+    "link_text": "商品情報",
+    "status": 200,
+    "error": "",
+    "title": "商品情報-無可取代的單杯現萃-COMEBUY",
+    "text_len": 5679,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 137,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.comebuy2002.com.tw/products/drink/",
+    "link_text": "飲品",
+    "status": 200,
+    "error": "",
+    "title": "飲品-商品情報-無可取代的單杯現萃-COMEBUY",
+    "text_len": 4597,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 134,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.comebuy2002.com.tw/products/product/",
+    "link_text": "周邊商品",
+    "status": 200,
+    "error": "",
+    "title": "周邊商品-商品情報-無可取代的單杯現萃-COMEBUY",
+    "text_len": 2064,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 6,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.comebuy2002.com.tw/store/",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點-無可取代的單杯現萃-COMEBUY",
+    "text_len": 9508,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 180,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.comebuy2002.com.tw/news/new-open/",
+    "link_text": "門市資訊",
+    "status": 200,
+    "error": "",
+    "title": "門市資訊-最新消息-無可取代的單杯現萃-COMEBUY",
+    "text_len": 3342,
+    "price_hits": 1,
+    "size_hits": 0,
+    "drink_hits": 6,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.comebuy2002.com.tw/store/Taiwan/",
+    "link_text": "台灣",
+    "status": 200,
+    "error": "",
+    "title": "門市據點-無可取代的單杯現萃-COMEBUY",
+    "text_len": 9548,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 180,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "烏弄": {
+  "brand": "烏弄",
+  "homepage": {
+   "url": "https://www.unocha.com.tw/",
+   "status": 200,
+   "final_url": "https://unocha.com.tw/",
+   "error": "",
+   "title": "UNOCHA 烏弄原茶",
+   "text_len": 571,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 0,
+   "spa_hint": true,
+   "spa_markers": [
+    "id=\"app\""
+   ]
+  },
+  "attempts": [
+   {
+    "url": "https://www.unocha.com.tw/",
+    "status": 200,
+    "final_url": "https://unocha.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://unocha.com.tw/drinks.php",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "store_links": [],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://unocha.com.tw/drinks.php",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "UNOCHA 烏弄原茶",
+    "text_len": 742,
+    "price_hits": 0,
+    "size_hits": 4,
+    "drink_hits": 3,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "八曜和茶": {
+  "brand": "八曜和茶",
+  "homepage": {
+   "url": "https://www.8yotea.com/",
+   "status": 200,
+   "final_url": "https://8yotea.com/",
+   "error": "",
+   "title": "八曜和茶│八曜國際有限公司 | 八曜結合自然茶的與大地的風貌，提供一種更自然喝茶的選擇。茶為基底，調和各種素材，極簡，直接，自然，這就是八曜和風",
+   "text_len": 2660,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 3,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.8yotea.com/",
+    "status": 200,
+    "final_url": "https://8yotea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://8yotea.com/menu/",
+    "text": "MENU",
+    "score": 3
+   },
+   {
+    "url": "https://8yotea.com/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/jasmine505/",
+    "text": "不凡之作",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/premium_white/",
+    "text": "極韻白",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/probiotics/",
+    "text": "ㄦㄦ菌",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/about-us/",
+    "text": "關於我們",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/quality/",
+    "text": "QUALITY",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/membership/",
+    "text": "會員情報",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/qa/",
+    "text": "常見問題",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/audio-visual-media/",
+    "text": "媒體專區",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/join-us/",
+    "text": "夥伴募集",
+    "score": 2
+   },
+   {
+    "url": "https://8yotea.com/news/",
+    "text": "曜新消息",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://8yotea.com/address/",
+    "text": "門市位置",
+    "score": 3
+   },
+   {
+    "url": "https://8yotea.com/八曜和茶東海門市食品衛生安全事件｜追蹤調查與/",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://8yotea.com/menu/",
+    "link_text": "MENU",
+    "status": 200,
+    "error": "",
+    "title": "八曜MENU | 八曜和茶│八曜國際有限公司",
+    "text_len": 741,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 3,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://8yotea.com/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "八曜和茶│八曜國際有限公司 | 八曜結合自然茶的與大地的風貌，提供一種更自然喝茶的選擇。茶為基底，調和各種素材，極簡，直接，自然，這就是八曜和風",
+    "text_len": 2660,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 3,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://8yotea.com/jasmine505/",
+    "link_text": "不凡之作",
+    "status": 200,
+    "error": "",
+    "title": "茉妃505 | 八曜和茶│八曜國際有限公司",
+    "text_len": 714,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 3,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://8yotea.com/address/",
+    "link_text": "門市位置",
+    "status": 200,
+    "error": "",
+    "title": "門市位置 | 八曜和茶│八曜國際有限公司",
+    "text_len": 937,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 3,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://8yotea.com/八曜和茶東海門市食品衛生安全事件｜追蹤調查與/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "八曜和茶東海門市食品衛生安全事件｜追蹤調查與處理說明 | 八曜和茶│八曜國際有限公司",
+    "text_len": 2080,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 3,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "約翰紅茶公司": {
+  "brand": "約翰紅茶公司",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.johnteacompany.com/",
+    "status": 0,
+    "final_url": "https://www.johnteacompany.com/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.johnteacompany.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connect"
+   },
+   {
+    "url": "https://johnteacompany.com/",
+    "status": 0,
+    "final_url": "https://johnteacompany.com/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='johnteacompany.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection."
+   },
+   {
+    "url": "https://www.johntea.com/",
+    "status": 403,
+    "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=johntea.com",
+    "error": ""
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "萬波島嶼紅茶": {
+  "brand": "萬波島嶼紅茶",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.wanpotea.com/",
+    "status": -1,
+    "final_url": "https://www.wanpotea.com/",
+    "error": "disallowed by robots.txt"
+   },
+   {
+    "url": "https://wanpotea.com/",
+    "status": -1,
+    "final_url": "https://wanpotea.com/",
+    "error": "disallowed by robots.txt"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "春陽茶事": {
+  "brand": "春陽茶事",
+  "homepage": {
+   "url": "http://www.chunyangtea.com/",
+   "status": 200,
+   "final_url": "http://www.chunyangtea.com/",
+   "error": "",
+   "title": "chunyangtea.com",
+   "text_len": 162,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "http://www.chunyangtea.com/",
+    "status": 200,
+    "final_url": "http://www.chunyangtea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "鮮茶道": {
+  "brand": "鮮茶道",
+  "homepage": {
+   "url": "https://www.presotea.com/",
+   "status": 200,
+   "final_url": "https://www.presotea.com/",
+   "error": "",
+   "title": "首頁 - 鮮茶道Presotea",
+   "text_len": 2888,
+   "price_hits": 14,
+   "size_hits": 0,
+   "drink_hits": 10,
+   "address_hits": 2,
+   "spa_hint": false,
+   "spa_markers": [
+    "__NEXT_DATA__"
+   ]
+  },
+  "attempts": [
+   {
+    "url": "https://www.presotea.com.tw/",
+    "status": 0,
+    "final_url": "https://www.presotea.com.tw/",
+    "error": "SSLError: HTTPSConnectionPool(host='www.presotea.com.tw', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_W"
+   },
+   {
+    "url": "https://www.presotea.com/",
+    "status": 200,
+    "final_url": "https://www.presotea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.presotea.com/drinks",
+    "text": "飲品總覽",
+    "score": 3
+   },
+   {
+    "url": "https://www.presotea.com/online-menu",
+    "text": "線上菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.presotea.com/multilingual-menu",
+    "text": "多國語系菜單",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.presotea.com/storemap",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.presotea.com/drinks",
+    "link_text": "飲品總覽",
+    "status": 200,
+    "error": "",
+    "title": "飲品頁面 - 鮮茶道Presotea",
+    "text_len": 8370,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 177,
+    "address_hits": 2,
+    "spa_hint": false,
+    "spa_markers": [
+     "__NEXT_DATA__"
+    ]
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.presotea.com/online-menu",
+    "link_text": "線上菜單",
+    "status": 200,
+    "error": "",
+    "title": "線上菜單 - 鮮茶道Presotea",
+    "text_len": 621,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 2,
+    "spa_hint": true,
+    "spa_markers": [
+     "__NEXT_DATA__"
+    ]
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.presotea.com/multilingual-menu",
+    "link_text": "多國語系菜單",
+    "status": 200,
+    "error": "",
+    "title": "多國語言菜單 - 鮮茶道Presotea",
+    "text_len": 455,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 2,
+    "spa_hint": true,
+    "spa_markers": [
+     "__NEXT_DATA__"
+    ]
+   },
+   {
+    "kind": "store",
+    "url": "https://www.presotea.com/storemap",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點｜Presotea",
+    "text_len": 511,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 6,
+    "spa_hint": true,
+    "spa_markers": [
+     "__NEXT_DATA__"
+    ]
+   }
+  ]
+ },
+ "日出茶太": {
+  "brand": "日出茶太",
+  "homepage": {
+   "url": "https://www.chatime.com.tw/",
+   "status": 200,
+   "final_url": "https://www.chatime.com.tw/zh/",
+   "error": "",
+   "title": "全球第一手搖飲料品牌 - Chatime 日出茶太",
+   "text_len": 917,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 4,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.chatime.com.tw/",
+    "status": 200,
+    "final_url": "https://www.chatime.com.tw/zh/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.chatime.com.tw/zh/%e7%b6%93%e5%85%b8%e9%a3%b2%e5%93%81/",
+    "text": "經典飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.chatime.com.tw/zh/2021/09/23/taiwans-largest-bubble-tea-brand-eyes-us-expansion/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "http://chatime.com.tw/zh/menu/",
+    "text": "All Drinks icon-arrow-right 點我看所有飲品",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.chatime.com.tw/en/locations/",
+    "text": "Europe",
+    "score": 2
+   },
+   {
+    "url": "https://www.chatime.com.tw/zh/locations-zh/",
+    "text": "尋找茶太",
+    "score": 2
+   },
+   {
+    "url": "http://chatime.com.tw/zh/locations-zh/",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.chatime.com.tw/zh/%e7%b6%93%e5%85%b8%e9%a3%b2%e5%93%81/",
+    "link_text": "經典飲品",
+    "status": 200,
+    "error": "",
+    "title": "經典飲品 - Chatime Taiwan",
+    "text_len": 605,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.chatime.com.tw/zh/2021/09/23/taiwans-largest-bubble-tea-brand-eyes-us-expansion/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "Taiwan's largest bubble tea brand eyes US expansion - Chatime Taiwan",
+    "text_len": 5510,
+    "price_hits": 1,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "http://chatime.com.tw/zh/menu/",
+    "link_text": "All Drinks icon-arrow-right 點我看所有飲品",
+    "status": 200,
+    "error": "",
+    "title": "Drinks - Chatime Taiwan",
+    "text_len": 1198,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 30,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.chatime.com.tw/en/locations/",
+    "link_text": "Europe",
+    "status": 200,
+    "error": "",
+    "title": "Locations - Chatime Taiwan",
+    "text_len": 826,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.chatime.com.tw/zh/locations-zh/",
+    "link_text": "尋找茶太",
+    "status": 403,
+    "error": ""
+   },
+   {
+    "kind": "store",
+    "url": "http://chatime.com.tw/zh/locations-zh/",
+    "link_text": "",
+    "status": 403,
+    "error": ""
+   }
+  ]
+ },
+ "老賴茶棧": {
+  "brand": "老賴茶棧",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.liketea.com.tw/",
+    "status": 0,
+    "final_url": "https://www.liketea.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.liketea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection."
+   },
+   {
+    "url": "https://liketea.com.tw/",
+    "status": 0,
+    "final_url": "https://liketea.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='liketea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTP"
+   },
+   {
+    "url": "https://www.liketea.com/",
+    "status": 0,
+    "final_url": "https://www.liketea.com/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.liketea.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTT"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "水巷茶弄": {
+  "brand": "水巷茶弄",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.sxtea.com.tw/",
+    "status": 0,
+    "final_url": "https://www.sxtea.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.sxtea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HT"
+   },
+   {
+    "url": "https://www.shuixiang.com.tw/",
+    "status": 0,
+    "final_url": "https://www.shuixiang.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.shuixiang.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connectio"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "康青龍": {
+  "brand": "康青龍",
+  "homepage": {
+   "url": "https://www.kangqinglong.com/",
+   "status": 200,
+   "final_url": "https://www.kangqinglong.com/",
+   "error": "",
+   "title": "",
+   "text_len": 0,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.kangqinglong.com/",
+    "status": 200,
+    "final_url": "https://www.kangqinglong.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "天仁喫茶趣": {
+  "brand": "天仁喫茶趣",
+  "homepage": {
+   "url": "https://www.tenren.com.tw/",
+   "status": 200,
+   "final_url": "https://www.tenren.com.tw/",
+   "error": "",
+   "title": "天仁茗茶",
+   "text_len": 1731,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 1,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.tenren.com.tw/",
+    "status": 200,
+    "final_url": "https://www.tenren.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.tenren.com.tw/Content/Messagess/contents.aspx?SiteID=10&MmmID=654050560343323732",
+    "text": "商品導覽",
+    "score": 3
+   },
+   {
+    "url": "https://www.tenren.com.tw/Content/Goods/List.aspx?SiteID=10&MmmID=654036521237004377",
+    "text": "商品資訊",
+    "score": 3
+   },
+   {
+    "url": "https://www.tenren.com.tw/Content/DMFile/dm_list.aspx?SiteID=10&MmmID=654050560411577232",
+    "text": "商品型錄",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.tenren.com.tw/Content/Distributors/distributors.aspx?SiteID=10&MmmID=654265734224637430",
+    "text": "銷售據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.tenren.com.tw/Content/Messagess/contents.aspx?SiteID=10&MmmID=654050560343323732",
+    "link_text": "商品導覽",
+    "status": 200,
+    "error": "",
+    "title": "品質暨食安政策 - 商品導覽 - 天仁茗茶",
+    "text_len": 2253,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.tenren.com.tw/Content/Goods/List.aspx?SiteID=10&MmmID=654036521237004377",
+    "link_text": "商品資訊",
+    "status": 200,
+    "error": "",
+    "title": "茶葉商品 - 商品資訊 - 商品導覽 - 天仁茗茶",
+    "text_len": 1787,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 1,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.tenren.com.tw/Content/DMFile/dm_list.aspx?SiteID=10&MmmID=654050560411577232",
+    "link_text": "商品型錄",
+    "status": 200,
+    "error": "",
+    "title": "商品型錄 - 商品導覽 - 天仁茗茶",
+    "text_len": 1977,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.tenren.com.tw/Content/Distributors/distributors.aspx?SiteID=10&MmmID=654265734224637430",
+    "link_text": "銷售據點",
+    "status": 200,
+    "error": "",
+    "title": "銷售據點查詢 - 銷售據點 - 天仁茗茶",
+    "text_len": 1799,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "樺達奶茶": {
+  "brand": "樺達奶茶",
+  "homepage": {
+   "url": "https://www.huadamilktea.com/",
+   "status": 200,
+   "final_url": "https://huadamilktea.com/",
+   "error": "",
+   "title": "樺達奶茶 – 台灣 • 高雄 • 鹽埕埔老字號",
+   "text_len": 350,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 5,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.huadamilktea.com/",
+    "status": 200,
+    "final_url": "https://huadamilktea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://huadamilktea.com",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "store_links": [],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://huadamilktea.com",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "樺達奶茶 – 台灣 • 高雄 • 鹽埕埔老字號",
+    "text_len": 350,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 5,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "茶聚": {
+  "brand": "茶聚",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.chaju.com.tw/",
+    "status": 0,
+    "final_url": "https://www.chaju.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.chaju.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HT"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "Mr. Wish": {
+  "brand": "Mr. Wish",
+  "homepage": {
+   "url": "https://www.mr-wish.com/",
+   "status": 200,
+   "final_url": "https://www.mr-wish.com/",
+   "error": "",
+   "title": "Mr.WISH 希望好茶",
+   "text_len": 890,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 2,
+   "address_hits": 1,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.mrwish.com.tw/",
+    "status": 0,
+    "final_url": "https://www.mrwish.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.mrwish.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.H"
+   },
+   {
+    "url": "https://www.mr-wish.com/",
+    "status": 200,
+    "final_url": "https://www.mr-wish.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.mr-wish.com/load_page/get_menu_page",
+    "text": "飲品menu",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.mr-wish.com/load_page/get_address_list/all",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.mr-wish.com/load_page/get_menu_page",
+    "link_text": "飲品menu",
+    "status": 200,
+    "error": "",
+    "title": "Mr.WISH 希望好茶_飲品menu",
+    "text_len": 459,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.mr-wish.com/load_page/get_address_list/all",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "Mr.WISH 希望好茶_門市據點",
+    "text_len": 1058,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 13,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "吃茶三千": {
+  "brand": "吃茶三千",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.chicha3000.com/",
+    "status": 0,
+    "final_url": "https://www.chicha3000.com/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.chicha3000.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection."
+   },
+   {
+    "url": "https://www.chicha3000.com.tw/",
+    "status": 0,
+    "final_url": "https://www.chicha3000.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.chicha3000.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connecti"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "大茗本位製茶堂": {
+  "brand": "大茗本位製茶堂",
+  "homepage": {
+   "url": "https://www.damingtea.com.tw/",
+   "status": 200,
+   "final_url": "https://www.damingtea.com.tw/",
+   "error": "",
+   "title": "大茗本位製茶堂-全球首創新飲品酪梨奶蓋",
+   "text_len": 2964,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 29,
+   "address_hits": 9,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.damingtea.com.tw/",
+    "status": 200,
+    "final_url": "https://www.damingtea.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.damingtea.com.tw/products/",
+    "text": "推薦飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.damingtea.com.tw/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/en/",
+    "text": "EN",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/stores/",
+    "text": "尋找門市",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/franchise/",
+    "text": "加盟專區",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/story/",
+    "text": "品牌故事",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/news/",
+    "text": "最新消息",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/contact/",
+    "text": "聯絡我們",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/news-detail/157/",
+    "text": "查看全部",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/news-detail/153__3/",
+    "text": "查看全部",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/news-detail/151/",
+    "text": "查看全部",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/news-detail/1__4/",
+    "text": "查看全部",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.damingtea.com.tw/stores/",
+    "text": "尋找門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.damingtea.com.tw/stores-detail/68555__1/",
+    "text": "台南善化店",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/stores-detail/01/",
+    "text": "台北新光A8店",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/stores-detail/68555/",
+    "text": "台南新營店",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/stores-detail/01__820/",
+    "text": "南西新光店",
+    "score": 2
+   },
+   {
+    "url": "https://www.damingtea.com.tw/stores-detail/161__2/",
+    "text": "屏東麟洛店",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.damingtea.com.tw/products/",
+    "link_text": "推薦飲品",
+    "status": 200,
+    "error": "",
+    "title": "期間限定-推薦飲品-大茗本位製茶堂",
+    "text_len": 770,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.damingtea.com.tw/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "大茗本位製茶堂-全球首創新飲品酪梨奶蓋",
+    "text_len": 2964,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 29,
+    "address_hits": 9,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.damingtea.com.tw/en/",
+    "link_text": "EN",
+    "status": 200,
+    "error": "",
+    "title": "大茗本位製茶堂-全球首創新飲品酪梨奶蓋",
+    "text_len": 4632,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 7,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.damingtea.com.tw/stores/",
+    "link_text": "尋找門市",
+    "status": 200,
+    "error": "",
+    "title": "門市據點-大茗本位製茶堂",
+    "text_len": 5192,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 82,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.damingtea.com.tw/stores-detail/68555__1/",
+    "link_text": "台南善化店",
+    "status": 200,
+    "error": "",
+    "title": "台南善化店-大茗本位製茶堂",
+    "text_len": 676,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.damingtea.com.tw/stores-detail/01/",
+    "link_text": "台北新光A8店",
+    "status": 200,
+    "error": "",
+    "title": "台北新光A8店-大茗本位製茶堂",
+    "text_len": 682,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "上宇林": {
+  "brand": "上宇林",
+  "homepage": {
+   "url": "https://www.shangyulin.com.tw/",
+   "status": 200,
+   "final_url": "https://www.shangyulin.com.tw/",
+   "error": "",
+   "title": "上宇林連鎖茶飲",
+   "text_len": 2068,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 52,
+   "address_hits": 1,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.shangyulin.com.tw/",
+    "status": 200,
+    "final_url": "https://www.shangyulin.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.shangyulin.com.tw/about.php",
+    "text": "線上菜單",
+    "score": 3
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php",
+    "text": "所有商品",
+    "score": 3
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=2",
+    "text": "頂級茶道系列",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=3",
+    "text": "純天然鮮乳系列",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=4",
+    "text": "濃郁雪浮系列",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=5",
+    "text": "高山冷泡茶",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=6",
+    "text": "口感鮮茶系列",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=7",
+    "text": "養生熱飲系列",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product.php?main=11",
+    "text": "新品介紹",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product_qview.php?item=30&page=1",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product_qview.php?item=29&page=1",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.shangyulin.com.tw/product_qview.php?item=6&page=1",
+    "text": "",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.shangyulin.com.tw/location.php",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.shangyulin.com.tw/about.php",
+    "link_text": "線上菜單",
+    "status": 200,
+    "error": "",
+    "title": "上宇林連鎖茶飲",
+    "text_len": 271,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.shangyulin.com.tw/product.php",
+    "link_text": "所有商品",
+    "status": 200,
+    "error": "",
+    "title": "上宇林連鎖茶飲",
+    "text_len": 471,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 16,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.shangyulin.com.tw/product.php?main=2",
+    "link_text": "頂級茶道系列",
+    "status": 200,
+    "error": "",
+    "title": "上宇林連鎖茶飲",
+    "text_len": 337,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 4,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.shangyulin.com.tw/location.php",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "上宇林連鎖茶飲",
+    "text_len": 769,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 9,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "丸作食茶": {
+  "brand": "丸作食茶",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.wanzuo.com.tw/",
+    "status": 0,
+    "final_url": "https://www.wanzuo.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.wanzuo.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.H"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "先喝道": {
+  "brand": "先喝道",
+  "homepage": {
+   "url": "https://www.taotaotea.com.tw/",
+   "status": 200,
+   "final_url": "https://www.taotaotea.com.tw/",
+   "error": "",
+   "title": "先喝道 TAOTAOTEA｜台灣精品手搖飲｜人氣茶飲推薦",
+   "text_len": 18233,
+   "price_hits": 13,
+   "size_hits": 2,
+   "drink_hits": 137,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.taotaotea.com.tw/",
+    "status": 200,
+    "final_url": "https://www.taotaotea.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.taotaotea.com.tw/pages/news",
+    "text": "期間活動",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/blog/posts/strawberry-milk",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong",
+    "text": "先喝道TAO TAO TEA｜都市開基祖聯名新品",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/drinks",
+    "text": "先喝道｜全飲品Menu",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/calories",
+    "text": "先喝道｜全飲品熱量表",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/franchise",
+    "text": "加盟合作",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/quality",
+    "text": "QUALITY",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/blog",
+    "text": "媒體報導",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/foodsafetyreport",
+    "text": "食安報告",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/blog/categories/新品上市",
+    "text": "新品上市",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/blog/categories/events",
+    "text": "活動公告",
+    "score": 2
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/blog/categories/異業合作",
+    "text": "異業合作",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.taotaotea.com.tw/pages/%E5%8C%97%E9%83%A8%E9%96%80%E5%B8%82",
+    "text": "門市位置",
+    "score": 3
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/北部門市",
+    "text": "北部門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/中部門市",
+    "text": "中部門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/南部門市",
+    "text": "南部門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/東部門市",
+    "text": "東部門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.taotaotea.com.tw/pages/overseasstores",
+    "text": "海外門市",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.taotaotea.com.tw/pages/news",
+    "link_text": "期間活動",
+    "status": 200,
+    "error": "",
+    "title": "最新消息",
+    "text_len": 15323,
+    "price_hits": 13,
+    "size_hits": 2,
+    "drink_hits": 87,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.taotaotea.com.tw/blog/posts/strawberry-milk",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "莓DAY｜今天，就是草莓日",
+    "text_len": 3542,
+    "price_hits": 2,
+    "size_hits": 2,
+    "drink_hits": 11,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong",
+    "link_text": "先喝道TAO TAO TEA｜都市開基祖聯名新品",
+    "status": 200,
+    "error": "",
+    "title": "先喝道TAO TAO TEA｜都市開基祖聯名新品",
+    "text_len": 4460,
+    "price_hits": 2,
+    "size_hits": 2,
+    "drink_hits": 7,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.taotaotea.com.tw/pages/%E5%8C%97%E9%83%A8%E9%96%80%E5%B8%82",
+    "link_text": "門市位置",
+    "status": 200,
+    "error": "",
+    "title": "先喝道北部門市",
+    "text_len": 5357,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 26,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.taotaotea.com.tw/pages/北部門市",
+    "link_text": "北部門市",
+    "status": 200,
+    "error": "",
+    "title": "先喝道北部門市",
+    "text_len": 5357,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 26,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.taotaotea.com.tw/pages/中部門市",
+    "link_text": "中部門市",
+    "status": 200,
+    "error": "",
+    "title": "先喝道中部門市",
+    "text_len": 5246,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 25,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "TEA TOP第一味": {
+  "brand": "TEA TOP第一味",
+  "homepage": {
+   "url": "https://www.teatop.com.tw/",
+   "status": 200,
+   "final_url": "https://www.teatop.com.tw/",
+   "error": "",
+   "title": "TEA TOP第一味｜簡單一杯茶 不簡單的百年傳承",
+   "text_len": 12595,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 26,
+   "address_hits": 184,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.teatop.com.tw/",
+    "status": 200,
+    "final_url": "https://www.teatop.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.teatop.com.tw/menu/",
+    "text": "飲品 Menu",
+    "score": 3
+   },
+   {
+    "url": "https://www.teatop.com.tw/menu/north-menu/",
+    "text": "飲品價目",
+    "score": 3
+   },
+   {
+    "url": "https://www.teatop.com.tw/about/",
+    "text": "關於TEA TOP",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/about/teatop-origins/",
+    "text": "TEA TOP起源",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/about/teatop-spirituality/",
+    "text": "TEA TOP精神",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/about/44/",
+    "text": "TEA TOP沿革",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/news/news/",
+    "text": "消息快訊",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/news/store/",
+    "text": "開幕資訊",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/media/",
+    "text": "媒體專區",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/media/2/",
+    "text": "影音專區",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/taste/",
+    "text": "品味好茶",
+    "score": 2
+   },
+   {
+    "url": "https://www.teatop.com.tw/tea/",
+    "text": "好茶介紹",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.teatop.com.tw/store/",
+    "text": "門市據點",
+    "score": 3
+   },
+   {
+    "url": "https://www.teatop.com.tw/22.56855005999469, 120.35856918008393",
+    "text": "前往門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.teatop.com.tw/420台中市東勢區豐勢路291號",
+    "text": "前往門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.teatop.com.tw/menu/middle-menu/",
+    "text": "前往門市",
+    "score": 3
+   },
+   {
+    "url": "https://www.teatop.com.tw/news/store/",
+    "text": "開幕資訊",
+    "score": 2
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.teatop.com.tw/menu/",
+    "link_text": "飲品 Menu",
+    "status": 200,
+    "error": "",
+    "title": "能量補給箱(4L)-TEA TOP第一味",
+    "text_len": 538,
+    "price_hits": 0,
+    "size_hits": 3,
+    "drink_hits": 1,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.teatop.com.tw/menu/north-menu/",
+    "link_text": "飲品價目",
+    "status": 200,
+    "error": "",
+    "title": "北部菜單-TEA TOP第一味",
+    "text_len": 528,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 1,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.teatop.com.tw/about/",
+    "link_text": "關於TEA TOP",
+    "status": 200,
+    "error": "",
+    "title": "TEA TOP起源-TEA TOP第一味",
+    "text_len": 1004,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 1,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.teatop.com.tw/store/",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點-TEA TOP第一味",
+    "text_len": 568,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 1,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.teatop.com.tw/22.56855005999469, 120.35856918008393",
+    "link_text": "前往門市",
+    "status": 404,
+    "error": ""
+   },
+   {
+    "kind": "store",
+    "url": "https://www.teatop.com.tw/420台中市東勢區豐勢路291號",
+    "link_text": "前往門市",
+    "status": 404,
+    "error": ""
+   }
+  ]
+ },
+ "茶之魔手": {
+  "brand": "茶之魔手",
+  "homepage": {
+   "url": "https://www.teamagichand.com.tw/",
+   "status": 200,
+   "final_url": "https://www.teamagichand.com.tw/",
+   "error": "",
+   "title": "茶味真．最安心-茶之魔手",
+   "text_len": 2746,
+   "price_hits": 0,
+   "size_hits": 1,
+   "drink_hits": 26,
+   "address_hits": 1,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.teamagichand.com.tw/",
+    "status": 200,
+    "final_url": "https://www.teamagichand.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.teamagichand.com.tw/news/index.php?index_m_id=42",
+    "text": "飲品攻略",
+    "score": 3
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/",
+    "text": "飲品介紹",
+    "score": 3
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/",
+    "text": "茶之魔手",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/en/",
+    "text": "English",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/jp/",
+    "text": "日本語",
+    "score": 2
+   },
+   {
+    "url": "http://www.teamagichand.com.tw/news/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/list.php?index_id=229&index_m1_id=26",
+    "text": "黑糖珍珠歐蕾",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/list.php?index_id=189&index_m1_id=24",
+    "text": "青梅青茶",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/list.php?index_id=254&index_m1_id=29",
+    "text": "香芒格格",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/list.php?index_id=253&index_m1_id=29",
+    "text": "莓麗貴人",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/list.php?index_id=208&index_m1_id=22",
+    "text": "金桔檸檬",
+    "score": 2
+   },
+   {
+    "url": "https://www.teamagichand.com.tw/product/list.php?index_id=15&index_m1_id=28",
+    "text": "超級青茶",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.teamagichand.com.tw/store/",
+    "text": "門市資訊",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.teamagichand.com.tw/news/index.php?index_m_id=42",
+    "link_text": "飲品攻略",
+    "status": 200,
+    "error": "",
+    "title": "最新消息-茶之魔手",
+    "text_len": 1685,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 14,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.teamagichand.com.tw/product/",
+    "link_text": "飲品介紹",
+    "status": 200,
+    "error": "",
+    "title": "飲品介紹-茶之魔手",
+    "text_len": 1425,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 12,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.teamagichand.com.tw/",
+    "link_text": "茶之魔手",
+    "status": 200,
+    "error": "",
+    "title": "茶味真．最安心-茶之魔手",
+    "text_len": 2746,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 26,
+    "address_hits": 1,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.teamagichand.com.tw/store/",
+    "link_text": "門市資訊",
+    "status": 200,
+    "error": "",
+    "title": "門市據點-茶之魔手",
+    "text_len": 6523,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 165,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "再睡5分鐘": {
+  "brand": "再睡5分鐘",
+  "homepage": {
+   "url": "https://www.napteazzz.com/",
+   "status": 200,
+   "final_url": "https://www.napteazzz.com/",
+   "error": "",
+   "title": "再睡5分鐘 NAP TEA |療癒茶飲第一品牌",
+   "text_len": 182,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 0,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.napteazzz.com/",
+    "status": 200,
+    "final_url": "https://www.napteazzz.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.napteazzz.com/recommendations",
+    "text": "療癒飲品",
+    "score": 3
+   },
+   {
+    "url": "https://www.napteazzz.com/recommendations/菜單menu",
+    "text": "菜單 Menu",
+    "score": 3
+   },
+   {
+    "url": "https://www.napteazzz.com",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/最新消息",
+    "text": "最新消息",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/關於品牌",
+    "text": "關於品牌",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/品牌故事",
+    "text": "品牌故事",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/療癒小夥伴",
+    "text": "療癒小夥伴",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/療癒宇宙會員",
+    "text": "療癒宇宙會員",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/加盟資訊",
+    "text": "加盟資訊",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/療癒推薦",
+    "text": "療癒推薦",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/茶飲資訊與產地表",
+    "text": "茶飲資訊與產地表",
+    "score": 2
+   },
+   {
+    "url": "https://www.napteazzz.com/門市據點",
+    "text": "門市據點",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.napteazzz.com/門市據點",
+    "text": "門市據點",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.napteazzz.com/recommendations",
+    "link_text": "療癒飲品",
+    "status": 200,
+    "error": "",
+    "title": "療癒飲品 | 再睡5分鐘 NAP TEA",
+    "text_len": 1181,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 13,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.napteazzz.com/recommendations/菜單menu",
+    "link_text": "菜單 Menu",
+    "status": 200,
+    "error": "",
+    "title": "菜單 Menu | 再睡5分鐘 NAP TEA",
+    "text_len": 427,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.napteazzz.com",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "再睡5分鐘 NAP TEA |療癒茶飲第一品牌",
+    "text_len": 182,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 0,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.napteazzz.com/門市據點",
+    "link_text": "門市據點",
+    "status": 200,
+    "error": "",
+    "title": "門市據點 | 再睡5分鐘 NAP TEA",
+    "text_len": 1444,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 0,
+    "address_hits": 21,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "青山": {
+  "brand": "青山",
+  "homepage": {
+   "url": "https://www.peak-tea.com/",
+   "status": 200,
+   "final_url": "https://peak-tea.com/",
+   "error": "",
+   "title": "青山 -青茶專業製作 / PeakTea",
+   "text_len": 425,
+   "price_hits": 0,
+   "size_hits": 0,
+   "drink_hits": 2,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.peak-tea.com/",
+    "status": 200,
+    "final_url": "https://peak-tea.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://peak-tea.com/tea-menu/",
+    "text": "完整菜單",
+    "score": 3
+   },
+   {
+    "url": "https://peak-tea.com/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/brand-story/",
+    "text": "品牌故事",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/about/",
+    "text": "ABOUT",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/store-concept/",
+    "text": "門市概念",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/products/",
+    "text": "茶飲介紹",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/classic-tea/",
+    "text": "經典茶飲",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/limited/",
+    "text": "期間限定",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/calorie-and-sugar-chart/",
+    "text": "熱量糖表",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/brand-news/",
+    "text": "品牌動態",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/our-news/",
+    "text": "最新消息",
+    "score": 2
+   },
+   {
+    "url": "https://peak-tea.com/event/",
+    "text": "期間活動",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://peak-tea.com/store-concept/",
+    "text": "門市概念",
+    "score": 3
+   },
+   {
+    "url": "https://peak-tea.com/all-stores/",
+    "text": "門市資訊",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://peak-tea.com/tea-menu/",
+    "link_text": "完整菜單",
+    "status": 200,
+    "error": "",
+    "title": "完整菜單 - 青山 -青茶專業製作 / PeakTea",
+    "text_len": 313,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://peak-tea.com/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "青山 -青茶專業製作 / PeakTea",
+    "text_len": 425,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://peak-tea.com/brand-story/",
+    "link_text": "品牌故事",
+    "status": 200,
+    "error": "",
+    "title": "品牌故事 - 青山 -青茶專業製作 / PeakTea",
+    "text_len": 456,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 6,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://peak-tea.com/store-concept/",
+    "link_text": "門市概念",
+    "status": 200,
+    "error": "",
+    "title": "門市概念 - 青山 -青茶專業製作 / PeakTea",
+    "text_len": 366,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://peak-tea.com/all-stores/",
+    "link_text": "門市資訊",
+    "status": 200,
+    "error": "",
+    "title": "門市資訊 - 青山 -青茶專業製作 / PeakTea",
+    "text_len": 818,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 10,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "UG": {
+  "brand": "UG",
+  "homepage": null,
+  "attempts": [
+   {
+    "url": "https://www.ugtea.com.tw/",
+    "status": 0,
+    "final_url": "https://www.ugtea.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.ugtea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HT"
+   },
+   {
+    "url": "https://ugtea.com.tw/",
+    "status": 0,
+    "final_url": "https://ugtea.com.tw/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='ugtea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSC"
+   },
+   {
+    "url": "https://www.ug-tea.com/",
+    "status": 0,
+    "final_url": "https://www.ug-tea.com/",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.ug-tea.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTP"
+   }
+  ],
+  "menu_links": [],
+  "store_links": [],
+  "pages": []
+ },
+ "拾汣茶屋": {
+  "brand": "拾汣茶屋",
+  "homepage": {
+   "url": "https://www.19teahouse.com/",
+   "status": 200,
+   "final_url": "https://www.19teahouse.com/",
+   "error": "",
+   "title": "拾汣茶屋 19TeaHouse | 我們倒流時光，只為還你一杯小確幸。",
+   "text_len": 940,
+   "price_hits": 1,
+   "size_hits": 0,
+   "drink_hits": 6,
+   "address_hits": 0,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.19teahouse.com/",
+    "status": 200,
+    "final_url": "https://www.19teahouse.com/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://www.19teahouse.com/products",
+    "text": "飲品介紹",
+    "score": 3
+   },
+   {
+    "url": "https://www.19teahouse.com/products/menu",
+    "text": "菜單 MENU",
+    "score": 3
+   },
+   {
+    "url": "https://www.19teahouse.com/",
+    "text": "",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/home",
+    "text": "HOME",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/news",
+    "text": "最新消息",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/jing-gang-mo-cha",
+    "text": "靜岡抹茶",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/mouthfeel-tea",
+    "text": "果茶馥謐",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/creamy-milk",
+    "text": "本家厚奶",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/Fresh-milk",
+    "text": "鮮奶醇味",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/classic-tea",
+    "text": "經典茗品",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/jiang-xin-te-diao",
+    "text": "匠心特調",
+    "score": 2
+   },
+   {
+    "url": "https://www.19teahouse.com/products/Private Selection",
+    "text": "私房甄選",
+    "score": 2
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://www.19teahouse.com/locations",
+    "text": "門市資訊",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://www.19teahouse.com/products",
+    "link_text": "飲品介紹",
+    "status": 200,
+    "error": "",
+    "title": "飲品 | 拾汣茶屋 19TeaHouse",
+    "text_len": 1464,
+    "price_hits": 70,
+    "size_hits": 68,
+    "drink_hits": 68,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.19teahouse.com/products/menu",
+    "link_text": "菜單 MENU",
+    "status": 200,
+    "error": "",
+    "title": "菜單 MENU | 拾汣茶屋 19TeaHouse",
+    "text_len": 446,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 4,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://www.19teahouse.com/",
+    "link_text": "",
+    "status": 200,
+    "error": "",
+    "title": "拾汣茶屋 19TeaHouse | 我們倒流時光，只為還你一杯小確幸。",
+    "text_len": 940,
+    "price_hits": 1,
+    "size_hits": 0,
+    "drink_hits": 6,
+    "address_hits": 0,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://www.19teahouse.com/locations",
+    "link_text": "門市資訊",
+    "status": 200,
+    "error": "",
+    "title": "門市資訊 | 拾汣茶屋 19TeaHouse",
+    "text_len": 2709,
+    "price_hits": 0,
+    "size_hits": 0,
+    "drink_hits": 2,
+    "address_hits": 34,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ },
+ "金茶伍": {
+  "brand": "金茶伍",
+  "homepage": {
+   "url": "https://www.woocha.com.tw/",
+   "status": 200,
+   "final_url": "https://woocha.com.tw/",
+   "error": "",
+   "title": "金茶伍2025 - 金茶伍WOOCHA",
+   "text_len": 1355,
+   "price_hits": 0,
+   "size_hits": 1,
+   "drink_hits": 10,
+   "address_hits": 2,
+   "spa_hint": false,
+   "spa_markers": []
+  },
+  "attempts": [
+   {
+    "url": "https://www.woocha.com.tw/",
+    "status": 200,
+    "final_url": "https://woocha.com.tw/",
+    "error": ""
+   }
+  ],
+  "menu_links": [
+   {
+    "url": "https://woocha.com.tw/menu/",
+    "text": "飲品菜單",
+    "score": 3
+   },
+   {
+    "url": "https://woocha.com.tw/menu",
+    "text": "找菜單",
+    "score": 3
+   }
+  ],
+  "store_links": [
+   {
+    "url": "https://woocha.com.tw/stores/",
+    "text": "所有門市",
+    "score": 3
+   },
+   {
+    "url": "https://woocha.com.tw/store",
+    "text": "找門市",
+    "score": 3
+   }
+  ],
+  "pages": [
+   {
+    "kind": "menu",
+    "url": "https://woocha.com.tw/menu/",
+    "link_text": "飲品菜單",
+    "status": 200,
+    "error": "",
+    "title": "飲品菜單 - 金茶伍WOOCHA",
+    "text_len": 412,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 0,
+    "address_hits": 2,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "menu",
+    "url": "https://woocha.com.tw/menu",
+    "link_text": "找菜單",
+    "status": 200,
+    "error": "",
+    "title": "飲品菜單 - 金茶伍WOOCHA",
+    "text_len": 412,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 0,
+    "address_hits": 2,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://woocha.com.tw/stores/",
+    "link_text": "所有門市",
+    "status": 200,
+    "error": "",
+    "title": "所有門市 - 金茶伍WOOCHA",
+    "text_len": 1469,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 0,
+    "address_hits": 33,
+    "spa_hint": false,
+    "spa_markers": []
+   },
+   {
+    "kind": "store",
+    "url": "https://woocha.com.tw/store",
+    "link_text": "找門市",
+    "status": 200,
+    "error": "",
+    "title": "所有門市 - 金茶伍WOOCHA",
+    "text_len": 1469,
+    "price_hits": 0,
+    "size_hits": 1,
+    "drink_hits": 0,
+    "address_hits": 33,
+    "spa_hint": false,
+    "spa_markers": []
+   }
+  ]
+ }
+}

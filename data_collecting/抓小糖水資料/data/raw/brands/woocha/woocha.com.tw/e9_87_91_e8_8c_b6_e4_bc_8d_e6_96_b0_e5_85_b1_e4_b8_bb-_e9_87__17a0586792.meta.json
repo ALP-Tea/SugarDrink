@@ -1,0 +1,15 @@
+{
+ "url": "https://woocha.com.tw/%e9%87%91%e8%8c%b6%e4%bc%8d%e6%96%b0%e5%85%b1%e4%b8%bb-%e9%87%91%e5%af%b6%e4%bc%8d%e8%99%9f-%e7%8f%8dq%e6%a4%b0/",
+ "final_url": "https://woocha.com.tw/%E9%87%91%E8%8C%B6%E4%BC%8D%E6%96%B0%E5%85%B1%E4%B8%BB-%E9%87%91%E5%AF%B6%E4%BC%8D%E8%99%9F-%E7%8F%8Dq%E6%A4%B0/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 240332,
+ "body_file": "e9_87_91_e8_8c_b6_e4_bc_8d_e6_96_b0_e5_85_b1_e4_b8_bb-_e9_87__17a0586792.html",
+ "error": "",
+ "elapsed_s": 0.55,
+ "fetched_at": "2026-12-13T01:19:56+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

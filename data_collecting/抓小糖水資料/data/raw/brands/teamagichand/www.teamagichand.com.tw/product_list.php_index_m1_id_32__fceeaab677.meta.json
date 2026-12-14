@@ -1,0 +1,15 @@
+{
+ "url": "https://www.teamagichand.com.tw/product/list.php?index_m1_id=32",
+ "final_url": "https://www.teamagichand.com.tw/product/list.php?index_m1_id=32",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 27542,
+ "body_file": "product_list.php_index_m1_id_32__fceeaab677.html",
+ "error": "",
+ "elapsed_s": 0.1,
+ "fetched_at": "2026-12-13T00:58:11+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

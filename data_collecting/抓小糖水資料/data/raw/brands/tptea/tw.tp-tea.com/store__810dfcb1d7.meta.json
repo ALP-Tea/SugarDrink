@@ -1,0 +1,18 @@
+{
+ "url": "https://tw.tp-tea.com/store/",
+ "final_url": "https://tw.tp-tea.com/store/?index_m_id=1&city=%E6%A1%83%E5%9C%92%E5%B8%82",
+ "method": "GET",
+ "params": {
+  "index_m_id": "1",
+  "city": "桃園市"
+ },
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 39319,
+ "body_file": "store__810dfcb1d7.html",
+ "error": "",
+ "elapsed_s": 0.17,
+ "fetched_at": "2026-12-13T01:16:11+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,56 @@
+% 小糖水系統架構圖
+\documentclass[border=8pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily,
+  layer/.style={draw=#1, very thick, rounded corners=6pt, fill=white},
+  blk/.style={draw=#1, thick, rounded corners=3pt, fill=#1!8, align=center, font=\scriptsize\sffamily,
+              inner sep=3pt, minimum height=0.95cm},
+  ttl/.style={font=\small\bfseries\sffamily, anchor=north west, text=#1},
+  arr/.style={-{Latex[length=2.6mm]}, very thick, draw=slate},
+  dar/.style={{Latex[length=2.6mm]}-{Latex[length=2.6mm]}, very thick, draw=slate},
+  lab/.style={font=\scriptsize\sffamily, fill=white, inner sep=1.5pt, align=center, text=slate},
+]
+% ---------- 瀏覽器 ----------
+\node[layer=orangec, minimum width=16cm, minimum height=2.45cm, anchor=north west] (fe) at (0,10.2) {};
+\node[ttl=orangec] at ([xshift=2mm,yshift=-1.5mm]fe.north west) {前端｜Vue 3 單頁應用（Vite 開發伺服器）};
+\node[blk=orangec, minimum width=4.9cm] (wa) at (2.75,8.7) {視窗 A　127.0.0.1:5173\\店主 demo\_owner\_1\\改價、上下架};
+\node[blk=orangec, minimum width=4.9cm] (wb) at (8.05,8.7) {視窗 B　localhost:5173\\顧客 demo\_user\_1\\搜尋、評分、收藏};
+\node[blk=orangec, minimum width=4.4cm, align=left] (stk) at (13.6,8.7) {Vue Router（依角色導頁）\\Pinia：JWT 存 localStorage\\Element Plus、Axios 攔截器};
+\node[font=\tiny\sffamily, text=slatemid, anchor=south west] at ([xshift=2mm,yshift=1mm]fe.south west)
+  {localhost 與 127.0.0.1 是不同網站，兩者的 localStorage 互不相通，所以同一台電腦可同時登入店主與顧客兩個帳號};
+
+% ---------- 後端 ----------
+\node[layer=amber, minimum width=16cm, minimum height=3.0cm, anchor=north west] (be) at (0,6.3) {};
+\node[ttl=amber] at ([xshift=2mm,yshift=-1.5mm]be.north west) {後端｜FastAPI（本機 uvicorn；可部署為 Vercel Serverless）};
+\node[blk=amber, minimum width=3.2cm] (rt) at (1.95,4.75) {api/v1 路由\\auth、stores、products\\favorites、behaviors};
+\node[blk=amber, minimum width=3.2cm] (sv) at (5.6,4.75) {services\\商業邏輯、擁有權檢查\\（店主只能改自己的店）};
+\node[blk=amber, minimum width=3.2cm] (rp) at (9.25,4.75) {repositories\\參數化 SQL（psycopg3）\\pymongo 文件寫入};
+\node[blk=amber, minimum width=4.6cm, align=left] (dp) at (13.5,5.25) {deps.get\_db：一個請求一條連線\\成功 commit、例外 rollback};
+\node[blk=amber, minimum width=4.6cm, align=left] (sc) at (13.5,4.15) {security：bcrypt、JWT HS256（24h）\\帳號 5 次鎖 15 分、IP 限流};
+\draw[arr] (rt) -- (sv); \draw[arr] (sv) -- (rp);
+\node[font=\tiny\sffamily, text=slatemid, anchor=south west] at ([xshift=2mm,yshift=1mm]be.south west)
+  {Pydantic 驗證輸入（score 1–10、價格 ≥ 0）；資料庫再以 CHECK、外鍵與主鍵把關};
+
+% ---------- 前後端之間 ----------
+\draw[dar] (7.6,7.75) -- node[lab]{HTTPS + JSON（REST /api/v1/*）\\ Authorization: Bearer <JWT>} (7.6,6.3);
+
+% ---------- 資料庫 ----------
+\node[layer=zloc, minimum width=7.6cm, minimum height=2.1cm, anchor=north west] (pg) at (0,1.9) {};
+\node[ttl=zloc] at ([xshift=2mm,yshift=-1.5mm]pg.north west) {Supabase PostgreSQL（主要資料）};
+\node[font=\scriptsize\sffamily, align=left, anchor=north west] at ([xshift=2.5mm,yshift=-7.5mm]pg.north west)
+  {13 張表、外鍵與 CHECK、所有表啟用 RLS\\pg\_trgm GIN、partial 與 covering 索引\\函式 increment\_store\_view()：原子累加月瀏覽數};
+\node[layer=zacc, minimum width=7.6cm, minimum height=2.1cm, anchor=north west] (mg) at (8.4,1.9) {};
+\node[ttl=zacc] at ([xshift=2mm,yshift=-1.5mm]mg.north west) {MongoDB Atlas（行為紀錄）};
+\node[font=\scriptsize\sffamily, align=left, anchor=north west] at ([xshift=2.5mm,yshift=-7.5mm]mg.north west)
+  {drink\_app\_logs.user\_behaviors\\點擊、搜尋事件；欄位可隨事件類型不同\\TTL 索引（created\_at）＋（event\_type, created\_at）};
+\draw[arr] (3.8,3.3) -- node[lab]{psycopg3，Transaction Pooler :6543\\prepare\_threshold=None} (3.8,1.9);
+\draw[arr] (12.2,3.3) -- node[lab]{pymongo；寫入失敗只記警告\\API 仍回 202，不影響主流程} (12.2,1.9);
+
+% ---------- 分析師 ----------
+\node[blk=slate, minimum width=7.2cm] (an) at (8,-1.2) {資料分析師：直接連線資料庫（不經過前端）\\唯讀 SQL 分析 6 項 ／ MongoDB 聚合查詢 2 項};
+\draw[arr] (an.west) -| (3.8,-0.2);
+\draw[arr] (an.east) -| (12.2,-0.2);
+\end{tikzpicture}
+\end{document}

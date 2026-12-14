@@ -16,6 +16,11 @@ def search_stores(
 ):
     return store_service.search_stores(conn, city, district, category, product_name)
 
+@router.get("/regions")
+def get_regions(conn: psycopg.Connection = Depends(get_db)):
+    """所有城市與其行政區（篩選下拉選單用，不受搜尋結果 50 筆上限影響）"""
+    return store_service.get_regions(conn)
+
 @router.get("/top5")
 def get_monthly_top5(conn: psycopg.Connection = Depends(get_db)):
     return store_service.get_monthly_top5(conn)

@@ -1,0 +1,29 @@
+% 圖表共用設定：字型、顏色、TikZ 函式庫（XeLaTeX）
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Segoe UI}
+\setsansfont{Segoe UI}
+\setmonofont{Consolas}
+\setCJKmainfont{Microsoft JhengHei}[BoldFont={Microsoft JhengHei Bold}]
+\setCJKsansfont{Microsoft JhengHei}[BoldFont={Microsoft JhengHei Bold}]
+\setCJKmonofont{Microsoft JhengHei}
+\usepackage[normalem]{ulem}
+\usepackage{tikz}
+\usetikzlibrary{positioning,shapes.geometric,shapes.multipart,arrows.meta,calc,fit,backgrounds}
+
+% 前端主色（琥珀、橘）與輔助色
+\definecolor{amber}{HTML}{D97706}
+\definecolor{orangec}{HTML}{EA580C}
+\definecolor{amberbg}{HTML}{FEF3C7}
+\definecolor{amberlt}{HTML}{FFFBEB}
+\definecolor{orangelt}{HTML}{FFF7ED}
+\definecolor{slate}{HTML}{334155}
+\definecolor{slatemid}{HTML}{64748B}
+\definecolor{slatelt}{HTML}{F1F5F9}
+\definecolor{cascade}{HTML}{DC2626}
+\definecolor{restrict}{HTML}{475569}
+% relational schema 四個分區
+\definecolor{zacc}{HTML}{4338CA}\definecolor{zaccbg}{HTML}{EEF2FF}
+\definecolor{zint}{HTML}{BE123C}\definecolor{zintbg}{HTML}{FFF1F2}
+\definecolor{zloc}{HTML}{047857}\definecolor{zlocbg}{HTML}{ECFDF5}
+\definecolor{zprd}{HTML}{B45309}\definecolor{zprdbg}{HTML}{FFFBEB}

@@ -1,0 +1,15 @@
+{
+ "url": "https://www.aniceholiday.com.tw/store?country=1&district=2&page=3",
+ "final_url": "https://www.aniceholiday.com.tw/store?country=1&district=2&page=3",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 45856,
+ "body_file": "store_country_1_district_2_page_3__9eb46c77a7.html",
+ "error": "",
+ "elapsed_s": 0.08,
+ "fetched_at": "2026-12-13T01:01:32+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

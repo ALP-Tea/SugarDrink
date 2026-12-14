@@ -1,0 +1,21 @@
+{
+ "slug": "presotea",
+ "brand_name": "鮮茶道",
+ "homepage": "https://www.presotea.com/",
+ "menu_items": 74,
+ "stores": 255,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.presotea.com/drinks"
+ ],
+ "store_sources": [
+  "https://www.presotea.com/storemap"
+ ],
+ "issues": [
+  "prices not scraped: printed only in the regional menu images on /online-menu"
+ ],
+ "requests": {
+  "cache_hit": 2
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

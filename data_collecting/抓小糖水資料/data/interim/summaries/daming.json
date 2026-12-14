@@ -1,0 +1,26 @@
+{
+ "slug": "daming",
+ "brand_name": "大茗本位製茶堂",
+ "homepage": "https://www.damingtea.com.tw/",
+ "menu_items": 39,
+ "stores": 81,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.damingtea.com.tw/products/",
+  "https://www.damingtea.com.tw/products/66__1222/",
+  "https://www.damingtea.com.tw/products/60/",
+  "https://www.damingtea.com.tw/products/61/",
+  "https://www.damingtea.com.tw/products/64/",
+  "https://www.damingtea.com.tw/products/63/",
+  "https://www.damingtea.com.tw/products/62/",
+  "https://www.damingtea.com.tw/products/65/"
+ ],
+ "store_sources": [
+  "https://www.damingtea.com.tw/stores/"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 9
+ },
+ "ran_at": "2026-12-13T01:31:46+08:00"
+}

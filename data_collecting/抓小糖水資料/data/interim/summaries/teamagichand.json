@@ -1,0 +1,32 @@
+{
+ "slug": "teamagichand",
+ "brand_name": "茶之魔手",
+ "homepage": "https://www.teamagichand.com.tw/",
+ "menu_items": 57,
+ "stores": 188,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.teamagichand.com.tw/product/",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=28",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=30",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=27",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=26",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=24",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=22",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=29",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=25",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=38",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=21",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=35",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=32",
+  "https://www.teamagichand.com.tw/product/list.php?index_m1_id=33"
+ ],
+ "store_sources": [
+  "https://www.teamagichand.com.tw/store/"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 15
+ },
+ "ran_at": "2026-12-13T01:31:49+08:00"
+}

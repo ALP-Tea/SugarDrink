@@ -1,0 +1,47 @@
+{
+ "slug": "guiji",
+ "brand_name": "龜記茗品",
+ "homepage": "https://www.guiji-group.com/",
+ "menu_items": 45,
+ "stores": 131,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.guiji-group.com/drinks",
+  "https://www.guiji-group.com/drinks/detail/醇萃",
+  "https://www.guiji-group.com/drinks/detail/果茶",
+  "https://www.guiji-group.com/drinks/detail/鄉韻",
+  "https://www.guiji-group.com/drinks/detail/奶茶",
+  "https://www.guiji-group.com/drinks/detail/小農鮮乳坊",
+  "https://www.guiji-group.com/drinks/detail/蜜蜂工坊"
+ ],
+ "store_sources": [
+  "https://www.guiji-group.com/location",
+  "https://www.guiji-group.com/location/基隆市",
+  "https://www.guiji-group.com/location/新北市",
+  "https://www.guiji-group.com/location/桃園市",
+  "https://www.guiji-group.com/location/新竹縣",
+  "https://www.guiji-group.com/location/新竹市",
+  "https://www.guiji-group.com/location/苗栗縣",
+  "https://www.guiji-group.com/location/台中市",
+  "https://www.guiji-group.com/location/彰化縣",
+  "https://www.guiji-group.com/location/南投縣",
+  "https://www.guiji-group.com/location/雲林縣",
+  "https://www.guiji-group.com/location/嘉義市",
+  "https://www.guiji-group.com/location/台南市",
+  "https://www.guiji-group.com/location/高雄市",
+  "https://www.guiji-group.com/location/屏東縣",
+  "https://www.guiji-group.com/location/台東縣",
+  "https://www.guiji-group.com/location/花蓮縣",
+  "https://www.guiji-group.com/location/宜蘭縣",
+  "https://www.guiji-group.com/location/澎湖縣",
+  "https://www.guiji-group.com/location/金門縣"
+ ],
+ "issues": [
+  "prices not scraped: printed only in the regional menu images (upload_file/productMenu/*.jpg)",
+  "skipped non-Taiwan store regions on the official list: 亞洲, 海外"
+ ],
+ "requests": {
+  "cache_hit": 27
+ },
+ "ran_at": "2026-12-13T01:31:47+08:00"
+}

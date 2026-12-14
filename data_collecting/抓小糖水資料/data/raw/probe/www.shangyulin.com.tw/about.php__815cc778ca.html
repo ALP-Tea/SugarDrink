@@ -1,0 +1,1238 @@
+<!doctype html>
+<html lang="zh-tw">
+<head>
+<meta charset="utf-8">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="index,follow">
+<meta name="revisit-after" content="7 days" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<link href="picture/favicon/favicon.ico" rel="shortcut icon">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+<title>上宇林連鎖茶飲</title>
+<meta name="keywords" content="上宇林,茶飲,奶茶">
+<meta name="author" content="上宇林連鎖茶飲">
+<meta name="copyright" content="上宇林連鎖茶飲">
+<meta name="description" content="為您泡一杯簡單喝不簡單的茶 一茶、一家、一世界，只挑好茶的初心，用心泡製的專注 讓生活更真一點，讓一杯好茶成為您的日常。">
+
+<meta property="og:image" content="https://www.shangyulin.com.tw/picture/logo/655db96a87a71.webp" />
+<meta property="og:title" content="上宇林連鎖茶飲" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="//www.shangyulin.com.tw/about?item=3" />
+
+<script src="plugin/jquery.min.js"></script>
+<script src="plugin/jquery.events.touch.min.js"></script>
+<link rel="stylesheet" href="plugin/bootstrap/bootstrap.min.css">
+<script defer src="plugin/bootstrap/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="plugin/bootstrap/bootstrap-icons.min.css">
+<link rel="stylesheet" href="plugin/sweetalert/sweetalert2.min.css">
+<script defer src="plugin/sweetalert/sweetalert2.min.js"></script>
+<script defer src="plugin/datepicker/datepicker.js"></script>
+<script defer src="plugin/datepicker/datepicker.zh-CN.js"></script>
+<link href="plugin/datepicker/datepicker.css" rel="stylesheet">
+<link href="plugin/fa_css/all.min.css" rel="stylesheet" >
+<script defer src="plugin/swiper/swiper-bundle.min.js"></script>
+<link rel="stylesheet" href="plugin/swiper/swiper-bundle.min.css"/>
+<script defer src="plugin/parallax/universal-parallax.min.js"></script>
+<link rel="stylesheet" href="plugin/parallax/universal-parallax.min.css">
+<script src="plugin/jquery.countdown.min.js"></script>
+<script defer src="plugin/jquery.twzipcode.min.js"></script>
+<script defer src="plugin/qrcode.min.js"></script>
+<script defer src="plugin/masonry.pkgd.min.js"></script>
+<script defer src="plugin/headroom.min.js"></script>
+<script defer src="plugin/imagesloaded.pkgd.min.js"></script>
+<link rel="stylesheet" href="plugin/animate.min.css">
+
+<script src="js/public_fun.js"></script>
+<link rel="stylesheet" href="css/mainset.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/footer.css">
+<script src="https://www.google.com/recaptcha/api.js?render=6LeQ1L4UAAAAALH3l4eFWGnHBm1fvkySMdkrYubr"></script>
+
+<!-- 整合代碼 -->
+
+<!-- Facebook 讚分享 -->
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/zh_TW/sdk.js#xfbml=1&version=v2.8";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+
+<script>
+$(function(){ 
+    // datepicker
+    $('[data-toggle="datepicker"]').each(function(){
+        $(this).datepicker({
+            language: 'zh-CN',            startDate: $(this).data('startdate'),
+            endDate: $(this).data('enddate'),
+            format: 'yyyy-mm-dd'
+        });
+    });
+    // qrcode (物件存在才能做)
+    if( $(".coop_qrcode img").length>0 ) {
+        makeQrcode();
+    }
+});
+
+$(window).load(function(){
+});   
+
+// 讀取 cookies
+function listCookies() {
+    var theCookies = document.cookie.split(';');
+    var aString = '';
+    for (var i = 1 ; i <= theCookies.length; i++) {
+        aString += i + ' ' + theCookies[i-1] + "\n";
+    }
+    return aString;
+}
+function setCookie(cname, cvalue, exdays) {
+    const d = new Date();
+    d.setTime(d.getTime() + (exdays*24*60*60*1000));
+    let expires = "expires="+ d.toUTCString();
+    document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+}
+function getCookie(cname) {
+    let name = cname + "=";
+    let decodedCookie = decodeURIComponent(document.cookie);
+    let ca = decodedCookie.split(';');
+    for(let i = 0; i <ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) == ' ') {
+            c = c.substring(1);
+        }
+        if (c.indexOf(name) == 0) {
+            return c.substring(name.length, c.length);
+        }
+    }
+    return "";
+}
+
+// 產生 Qrcode
+function makeQrcode() {
+    // var qr_width = $(".coop_qrcode img").width();
+    // var qr_height= $(".coop_qrcode img").height();
+    $(".coop_qrcode").html("<div id='qrcode'></div>"); // 替換原本的 <img>
+    var qr_width = 200;
+    var qr_height= 200;
+    var qrcode = new QRCode(document.getElementById("qrcode"), {
+        width : qr_width,
+        height : qr_height
+    });
+    var elText = $("#copylink").text();
+    qrcode.makeCode(elText);
+}
+
+</script>
+
+
+
+<!-- product menu event --><!--CSS for nowpage-->
+<link rel="stylesheet" href="css/about.css">
+</head>
+<body id="aboutPage">
+    <script>
+// reCAPTCHA-v3
+function getReCaptcha($action,$exception){
+    var action_str = 'homepage';
+    if( $action ) action_str = $action;
+
+    if( $('.loading_frame').length ) $('.loading_frame').addClass('active');
+
+    grecaptcha.ready(function() {
+        grecaptcha.execute('6LeQ1L4UAAAAALH3l4eFWGnHBm1fvkySMdkrYubr', {action: action_str}).then(function(token) {
+            // pass the token to the backend script for verification
+            // $('form').append('<input type="hidden" name="recaptcha_response" value="' + token + '">');
+            // $('#loginForm, #passwordForm, #registerForm, #contactForm, #memberForm').append('<input type="hidden" name="recaptcha_response" value="' + token + '">');
+
+            // 改為僅更新相對的 form
+            if( action_str.indexOf('Form')!==-1 ) {
+                var item = "#" + action_str;
+                if( $(item + ' input[name=recaptcha_response]').length ) $(item + ' input[name=recaptcha_response]').val(token);
+                else $(item).append('<input type="hidden" name="recaptcha_response" value="' + token + '">');
+            }
+
+            // form functions
+            switch(action_str) {
+                case 'loginForm':
+                    if( $exception=='line' ) action_line_login();
+                    else                     action_login();
+                break;
+                case 'passwordForm':
+                    action_forgotPwd();
+                break;
+                case 'registerForm':
+                    action_register();
+                break;
+                case 'cartForm_s2':
+                    $('#cartForm_s2').submit();
+                break;
+                case 'memberForm':
+                    action_modify_member();
+                break;
+                case 'contactForm':
+                    action_contact();
+                break;
+                case 'inquiryForm_s2':
+                    action_inquiry();
+                break;
+                // 客戶追加
+                case 'franchiseForm':
+                    action_franchise();
+                break;
+
+                default:
+                break;
+            }
+
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        });
+    });
+}
+// form functions
+function action_login() {
+    $.ajax({
+        url: "ajaxSQL.php?type=login",
+        data: $("#loginForm").serialize(),
+        type:"POST",
+        cache:false,
+        async:false,
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                // alert("登入成功，歡迎回來");
+                // window.location.reload();
+                Swal.fire({
+                    showCloseButton: true,
+                    showConfirmButton: false,
+                    text: '登入成功，歡迎回來'
+                }).then((result) => {
+                    // window.location.reload();
+                });
+                window.location.reload(); // 不能放在 then，esc 取消後不會進入 then
+            }else{
+                // alert(json['Msg']);
+                // window.location.reload();
+                Swal.fire({
+                    text: json['Msg']
+                }).then((result) => {
+                    window.location.reload();
+                });
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    }); 
+}
+function action_line_login() {
+    var tmp_backUrl = "www.shangyulin.com.tw%2Fabout%3Fitem%3D3";
+    $.ajax({
+        url: "ajaxSQL.php?type=line_login&tmp_backUrl="+tmp_backUrl,
+        data: $("#loginForm").serialize(),
+        type:"POST",
+        cache:false,
+        async:false,
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                var lineAccessLink = json['lineAccessLink'];
+                window.location.href = lineAccessLink;
+            }else{
+                alert(json['Msg']);
+                window.location.reload();
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    }); 
+}
+function action_forgotPwd() {
+    $.ajax({
+        url: "ajaxSQL.php?type=forget",
+        data: $("#passwordForm").serialize(),
+        type:"POST",
+        cache:false,
+        async:false,
+        dataType:"json",
+        success: function(json){ 
+            if(json['Chk']=="O"){
+                Swal.fire({
+                    showCloseButton: true,
+                    showConfirmButton: false,
+                    html: '<i class="fas fa-info-circle mb-2 text-info fs-1"></i><br>已寄發您的密碼!<br>請前往您的信箱收信，謝謝。'
+                }).then((result) => {
+                    $(this).find('input["name=inspect"]').val(json['set_token']);
+                });
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                }).then((result) => {
+                    window.location.reload();
+                });
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function action_register() {
+    var account = $("#registerForm").find("input[name=email]").val();
+    if( !sendRequestmail_inreturn(account) ){
+        return false;
+    }else if( !$("input[name=agree]").is(":checked") ){
+        alert('請詳讀 [隱私權政策與會員條款] 並同意！');
+        return false;
+    }else{
+        $.ajax({
+            url: "ajaxSQL.php?type=m_add",
+            data: $('#registerForm').serialize(),
+            type:"POST",
+            cache:false,
+            async:false,
+            dataType:"json",
+            success: function(json){
+                if(json['Chk']=="O"){
+                    Swal.fire({
+                        icon: 'success',
+                        showCloseButton: true,
+                        showConfirmButton: false,
+                        html: '註冊資料成功送出!<br>請前往您的電子信箱收取會員驗證信件並開通帳號。'
+                    }).then((result) => {
+                        window.location.reload();
+                    });
+                }else{
+                    Swal.fire({
+                        text: json['Msg']
+                    }).then((result) => {
+                        window.location.reload();
+                    });
+                }
+                if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+            },
+            error: function (xhr, ajaxOptions, thrownError) {
+                ajaxErrorLog(xhr, ajaxOptions, thrownError);
+            }
+        });
+    }
+}
+function action_modify_member() {
+    $.ajax({
+        url: "ajaxSQL.php?type=m_info",
+        data: $('#memberForm').serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                Swal.fire({
+                    text: '修改完成'
+                }).then((result) => {
+                    window.location.reload();
+                });
+            }else{
+                Swal.fire({
+                    text: json['msg']
+                }).then((result) => {
+                    window.location.reload();
+                });
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function action_remittance() {
+    var remit_id = $("input[name=remit_oid]").val();
+    var remit_money = $("input[name=remit_money]").val();
+    if( isNaN(remit_money) ) {
+        Swal.fire({
+            text: '匯款金額輸入格式錯誤，請重新輸入。'
+        }).then((result) => {
+            $("input[name=remit_money]").focus();
+        });
+        return false;
+    }
+
+    $.ajax({
+        url: "ajaxSQL.php?type=remittance",
+        data: $("#remitForm").serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){ 
+            if(json['Chk']=="O"){
+                Swal.fire({
+                    text: '感謝您完成匯款，已將匯款資料送出！'
+                }).then((result) => {
+                    window.location.reload();
+                });
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                }).then((result) => {
+                    window.location.reload();
+                });
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function action_contact() {
+    $.ajax({
+        url: "ajaxSQL.php?type=contact",
+        data: $("#contactForm").serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                Swal.fire({
+                    text: '謝謝您的填寫,我們將盡快與您聯絡！'
+                })
+                $("#contactForm")[0].reset();
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                })
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    }); 
+}
+
+// 客戶追加
+function action_franchise() {
+    $.ajax({
+        url: "ajaxSQL.php?type=mail_franchise",
+        data: $("#franchiseForm").serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                Swal.fire({
+                    text: '謝謝您的參與，我們會盡快與您聯繫'
+                })
+                $("#franchiseForm")[0].reset();
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                })
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    }); 
+}
+
+function action_inquiry() {
+    $.ajax({
+        url: "inquirySQL.php?type=send_inquiry",
+        data: $("#inquiryForm_s2").serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                window.location.replace('inquiry_s2.php');
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                })
+            }
+            if( $('.loading_frame').length ) $('.loading_frame').removeClass('active');
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    }); 
+}
+
+function check_login() {
+    $.ajax({
+        url:"ajaxSQL.php",
+        data:"type=check_login",
+        type:"GET",
+        success: function(txt){
+            if( txt=="check_LOGINOK" ) {
+                window.location.href="cart_s2.php";
+            }else{
+                window.location.href="m_login.php?goto=I"; 
+            }
+        }
+    }); 
+}
+
+function sendRequestmail_inreturn(email) {
+    /*// (保留)
+    var result=$.ajax({
+        url:'checkuser.php?type=memX&email='+email,
+        data: $('#registerForm').serialize(),
+        type:"POST",
+        async: false, // 重要！
+        success: function(txt){
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    }).responseText;
+    if( result==1 ) return false;
+    else            return true;
+    */
+
+    var result = false;
+    $.ajax({
+        url:"ajaxSQL.php",
+        data:"type=chkmail&kind=memX&email="+email,
+        type:"GET",
+        cache:false,
+        async:false,
+        success: function(txt){
+            if( txt=="NONE" ) {
+                $("input[name=email]").removeClass("invalid");
+                result = true;
+            }else if( txt=="USED" ) {
+                $("input[name=email]").addClass("invalid");
+                Swal.fire({
+                    text: '此信箱已有人使用'
+                })
+            }else{
+                Swal.fire({
+                    text: txt
+                })
+            }
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+    return result;
+}
+
+
+    //--- original basic functions -------------------------------------------------
+
+    // register
+    var n="X";
+    _mobile_breakpoint = 992;
+
+	$(function(){		
+        //promenu-全域變數設定
+        _menu = $(".product_menu");
+
+        _menu.delegate('em', 'click', function(event) {
+            $(this).toggleClass("active").next("ul").stop().slideToggle();
+        });
+        
+        
+        $('.m_menu .product, #mobileFixedBtns .product').on('click',function(){
+            if($(window).innerWidth() < _mobile_breakpoint){
+                if($('.header_search ').hasClass('active')){
+                    $('.search_toggle').trigger('click');
+                }
+                $('.menu').addClass('active').siblings().removeClass('active');
+                $('.side-panel').addClass('active');
+                $('body').addClass('noscroll'); 
+            }
+        });		
+        
+		// Language
+        $('body').on('click','.language .trigger',function(){
+             event.stopPropagation(); 
+            $(this).next('.items').slideToggle();
+        })
+        $('.language .items,.search_icon').on('click touchstart',function(event){
+            event.stopPropagation(); 
+        })
+        $(document).on('click touchstart', function() { //when taps ANYWHERE in the page
+           $('.language .items').stop().slideUp();
+        });
+
+        // cart
+        $('.cart_contain, #mobileFixedBtns .cart').on('click',function(){
+        	if($('.header_search ').hasClass('active')){
+                $('.search_toggle').trigger('click');
+            }
+            $('.icart').addClass('active').siblings().removeClass('active');
+        	$('.side-panel').addClass('active');
+            $('body').addClass('noscroll');
+        });        
+
+        // Search
+        $('.search_toggle').on('click',function(){
+            // close menu
+            if( $('.hamburger').hasClass('active') ){
+                $('.m_menu_bar').trigger('click');
+            }
+            $('body').toggleClass('noscroll');
+            $('.header_overlayer').toggleClass('active');
+            $('.header_search').toggleClass('active');
+
+            if( $('.header_search').hasClass('active') ){
+                $('input[name=SrchTxt]').focus();
+            }
+        })
+        $('.header_overlayer').on('click',function(){
+            $('.search_toggle').trigger('click');
+        })
+
+        // login
+        
+        // member register
+        $('#mLoginWrap').on('show.bs.modal', function () {
+            // reset
+            $(this).find('.nav-tabs li:first, .btn-backlogin').find('button').click();
+            $(this).find('.btn-backlogin').click();
+            $(this).find('form').trigger('reset').find('*').removeClass('invalid');
+        });
+        $('body').on('click','#mLoginWrap .nav-item',function(){
+            if($(this).find('.nav-link').attr('data-bs-target')=='#register'){
+                /*twzipcode*/
+                $('#addchose').twzipcode({
+                    css: ['required', 'required', 'required']
+                }); 
+            }
+        });
+        $('body').on('click','#mLoginWrap .btn-login-forgetpw',function(){
+            $('#mLoginWrap .forget_demo').fadeIn(200);
+            $('#mLoginWrap .login_demo').hide();
+        });
+        $('body').on('click','#mLoginWrap .btn-backlogin',function(){
+            $('#mLoginWrap .forget_demo').hide();
+            $('#mLoginWrap .login_demo').fadeIn(200);
+        });
+
+        // side-panel of remove
+        $('.side-panel .close-menu, .side-panel .side-panel-bg').on('click',function(){
+        	$('.side-panel').removeClass('active');
+        	$('.icart').removeClass('active');
+        	$('.menu').removeClass('active');
+            $('body').removeClass('noscroll');
+        });
+        $(document).keyup(function(e) {
+            // if (e.keyCode === 13) {} // enter
+            if (e.keyCode === 27) { // esc
+                $('.side-panel .close-menu, .side-panel .side-panel-bg').trigger('click');   
+                $(".coop_month").removeClass("active");
+            }
+        });
+
+        // mobile menu
+        $('.m_menu_bar, header .active_bg').on('click',function(){
+            if($('.header_search ').hasClass('active')){
+                $('.search_toggle').trigger('click');
+            }
+        	$('.hamburger').toggleClass('active');
+        	$('header').toggleClass('active');
+        	if( $('header').hasClass('active') ) {
+                $('body').addClass('noscroll')
+        	}else{
+                $('body').removeClass('noscroll')
+        	}
+        });
+
+        // radio / checkbox
+        $('body').on('click','li.gender label, li.gender span, .radio_items label',function(){
+            update_radio_chk();
+        });
+        $('body').on('click','span.checkbox',function(){
+            var par_input=$(this).prev('input[type=checkbox]');
+            par_input.trigger('click');
+            // console.log(par_input.is(":checked"));
+        });
+        $('body').on('change','input[type=checkbox]',function(){
+            if( $(this).is(":checked") ) $(this).next('span').addClass('checked');
+            else                         $(this).next('span').removeClass('checked');
+            // console.log($(this).is(":checked"));
+        });
+
+        // 生日
+        $("body").on( "change keyup", "input[name=birthday]", function() {
+            if( $("input[name=birthday]").val()!="" ){
+                $(".fake-birthday-placeholder").addClass("d-none");
+            }else{
+                $(".fake-birthday-placeholder").removeClass("d-none");
+            }
+        });
+
+        
+        		$("input[type=email], input[type=password]").attr("autocomplete", "off");
+		setTimeout('$("input[type=email], input[type=password]").val("");', 1500);
+        
+        // 商品標籤
+        var filters_tag = '';
+        if( $(".header_search .tag_btns").length>0 ){
+            var filters_tag_ar = new Array();
+            $(".header_search .tag_btns a.active").each(function(){
+                filters_tag_ar.push($(this).text());
+            });
+            filters_tag = filters_tag_ar.join(',');
+            $("input[name=filters]").val(filters_tag);
+        }
+        $("body").delegate(".tag_btns a","click",function(){
+            var tmp_tag = $(this).text();
+            $(".tag_btns a").each(function(){
+                if( $(this).text()==tmp_tag ) $(this).toggleClass("active");
+            });
+            var filters_tag_ar = new Array();
+            $(".header_search .tag_btns a.active").each(function(){
+                filters_tag_ar.push($(this).text());
+            });
+            filters_tag = filters_tag_ar.join(',');
+            $("input[name=filters]").val(filters_tag);
+        });
+        
+	});
+    
+
+function update_radio_chk() {
+    $('span.radiobox').each(function(){
+       	var par_input=$(this).prev('input[type=radio]');
+        if( par_input.is(':checked') ) $(this).addClass('checked');
+        else						   $(this).removeClass('checked');
+    });
+}
+
+function calc_minus(obj) {
+    var calc_obj=$(obj).next('input');
+    var val=parseInt(calc_obj.val())-1;
+    /*
+    if(val==0){
+        if(!confirm("是否刪除商品？")) return;
+    }*/
+    if(val==0){
+        Swal.fire({
+            text: '是否刪除商品？',
+            showCancelButton: true,
+            confirmButtonText: '確認',
+            cancelButtonText: '取消',
+        }).then((result) => {
+            if (result.isConfirmed) {
+                calc_obj.val(val);
+                calc(calc_obj);
+            }
+        });
+    }else{
+        calc_obj.val(val);
+        calc(calc_obj);  
+    }
+    
+    
+    
+}
+function calc_plus(obj) {
+    var calc_obj=$(obj).prev('input');
+    var val=parseInt(calc_obj.val())+1;
+    calc_obj.val(val);
+    calc(calc_obj);
+}
+function calc(obj) {
+    let itemID = $(obj).attr("data-sid");
+    let qtyKey = $(obj).attr("data-qtyKey");
+
+    var val=parseInt($(obj).val());
+    var min=parseInt($(obj).attr("min"));
+    var max=parseInt($(obj).attr("max"));
+    if( val<=min ) val=min;
+    if( val>max ) val=max;
+    //---改由送資料到後端回傳更新
+    var prnum=val;
+    $(obj).val(prnum);
+    $('#cartaction').val('update');
+    if( prnum==0 ) {
+        delCart(itemID,qtyKey); // 統一用ID判斷
+        return;
+    }
+    // console.log(itemID+","+prnum);
+
+    let urlData= 'itemID='+itemID+'&quantity='+prnum;
+    if( qtyKey ) urlData += '&qtyKey='+qtyKey;
+
+    $.ajax({ 
+        url:'cartSQL.php?type=update&'+urlData,
+        data: $('#cartform').serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){
+            update_cart_items();
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function update_cart_items() {
+    $.ajax({ 
+        url:'cartSQL.php?type=update_cart_items&inspect=771991a118f89849119aa86deaf6d1ad',
+        data: $('#cartform').serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){
+            if( json['Chk']=="O" ) {
+                $(".cart_contain, #mobileFixedBtns .cart").find("span").html(json['itemcount']);
+                $(".cart_demo").html(json['cart_demo']);
+                // console.log(json['cart_demo']);
+
+                if(json['itemcount']<=0) {
+                    Swal.fire({
+                        text: '購物車內無商品'
+                    })
+                                    }
+
+                if( $("#productCombi").length>0 ) {
+                    if( typeof json['combi_qty_ar']!=='undefined' ) {
+                        let combi_qty_ar = [];
+                        for(let i in json['combi_qty_ar']) combi_qty_ar.push([i, json['combi_qty_ar'][i]]);
+                        combi_qty_ar.forEach(function(e){
+                            let combiObj = "#combi_"+e[0];
+                            $(combiObj).attr('max',e[1]);
+                            if( parseInt(e[1])<1 ) {
+                                $(combiObj).addClass('disabled');
+                                $(combiObj).closest('li.combi-item').find('a.combi-item-pic').addClass('disabled');
+                            }else{
+                                $(combiObj).removeClass('disabled');
+                                $(combiObj).closest('li.combi-item').find('a.combi-item-pic').removeClass('disabled');
+                            }
+                        });
+                        if( combi_qty_ar.length==0 )
+                            $("input[name='combi_qty[]']").closest('li.combi-item').find('a.combi-item-pic').removeClass('disabled');
+                        $("input[name='combi_qty[]']").val(0);
+                        $("#productCombi").removeClass('completed');
+                        $("#productCombi .combi-item").removeClass('active');
+                        $(".addcart, .buynow").addClass('disabled');
+                        $(".combi_cnts").text(0);
+                    }
+                }
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                })
+            }
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function addtocart(obj){
+    var itemID = $(obj).attr("data-sid");
+
+    $.ajax({
+        url: "cartSQL.php?type=add_cart&itemID="+itemID,
+        data: $('#productform').serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){ 
+            if(json['Chk']=="O"){
+                                // alert("已加入購物車");
+                if( window.self !== window.top ){ //if iframe...
+                    parent.update_cart_items();
+                    parent.$(".cart_contain").trigger('click');
+                    parent.$("#popIframeModal .btn-close").trigger('click');
+                }else{
+                    update_cart_items();
+                    $(".cart_contain").trigger('click');
+                }
+                
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                }).then((result) => {
+                    if( typeof json['icart']!=='undefined' ) $(".cart_contain").trigger('click');
+                });
+                return false;
+            }
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function buynow(obj){
+    var itemID = $(obj).attr("data-sid");
+
+    $.ajax({
+        url: "cartSQL.php?type=add_cart&itemID="+itemID,
+        data: $('#productform').serialize(),
+        type:"POST",
+        dataType:"json",
+        success: function(json){ 
+            if(json['Chk']=="O"){
+                                // alert("已加入購物車");
+                                if( window.self !== window.top ){ //if iframe...
+                    parent.window.location.href="cart_s2.php";
+                }else{
+                    window.location.href="cart_s2.php";
+                }
+                            }else{
+                Swal.fire({
+                    text: json['Msg']
+                })
+                return false;
+            }
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function delCart(itemID,qtyKey){
+    let urlData = 'itemID='+itemID;
+    if( qtyKey ) urlData += '&qtyKey='+qtyKey;
+
+    $.ajax({
+        url: "cartSQL.php",
+        data:"type=del_cart&"+urlData,
+        type:"GET",
+        dataType:"json",
+        success: function(json){
+            if(json['Chk']=="O"){
+                update_cart_items();
+            }else{
+                Swal.fire({
+                    text: json['Msg']
+                })
+            }
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+function clearCart() {
+    $.ajax({
+        url: "cartSQL.php",
+        data: "type=clear_cart",
+        type:"GET",
+        dataType:"json",
+        success: function(json){
+            window.location.reload();
+        },
+        error: function (xhr, ajaxOptions, thrownError) {
+            ajaxErrorLog(xhr, ajaxOptions, thrownError);
+        }
+    });
+}
+
+
+
+
+</script>
+
+<div class="header_overlayer"></div>
+<header class="animate__animated">
+    <div class="active_bg"></div>
+	<div class="header_contain">
+		<a href="./" class="logo"><img src="picture/logo/655db96a87a71.webp"></a>
+        <nav>
+            <ul class="m_menu">
+                <li class="d-lg-none text-end">
+                    <a href="javascript:;" class="m_menu_bar btn-close btn-close-white"></a>
+                </li>
+                                <li class="m_language">
+                                        <a class="active" href="javascript:;">繁體中文</a>
+                                        <a class="" href="https://www.shangyulin.com.tw/en/about.php">ENGLISH</a>
+                                    </li>
+                                
+                                <li>
+                    
+                    
+                                        <a href="about.php">線上菜單</a>
+                                    </li>
+                                <li>
+                    
+                    
+                                        <a href="message.php">媒體消息</a>
+                                    </li>
+                                <li>
+                    
+                    
+                                        <a href="service.php">愛心關懷</a>
+                                    </li>
+                                <li>
+                    
+                    
+                                        <a href="location.php">門市據點</a>
+                                    </li>
+                                <li>
+                    
+                    
+                                        <a href="album.php">花絮相簿</a>
+                                    </li>
+                                <li>
+                    
+                    
+                                        <a href="franchise.php">加盟專區</a>
+                                    </li>
+                                <li>
+                    
+                    
+                                        <a href="contact.php">聯絡客服</a>
+                                    </li>
+                
+            </ul>
+        </nav>
+		<div class="right_part">
+			<div class="top_contain">
+				<div class="search_contain">
+					<span class="search_toggle icon"></span>
+				</div>
+
+                
+                
+                                <div class="language">
+                    <a href="javascript:;" class="trigger icon">繁體中文</a>
+                    <ul class="items">
+                                                <li class="active"><a href="https://www.shangyulin.com.tw/about.php">繁體中文</a></li>
+                                                <li class=""><a href="https://www.shangyulin.com.tw/en/about.php">ENGLISH</a></li>
+                                            </ul>
+                </div>
+                
+
+				<a href="javascript:;" class="m_menu_bar">
+					<div class="hamburger"><span>&nbsp;</span></div>
+				</a>
+			</div>
+		</div>
+        
+	</div>
+    <div class="header_search">
+        <form class="input-group search_contain" action="product.php" method="get">
+            <input type="hidden" name="category" value="name">
+            <input type="hidden" name="filters" value="">
+            <input type="text" id="searchKeyword" name="SrchTxt" placeholder="搜尋商品" class="form-control" value="">
+            <button type="submit">GO</button>
+                    </form>
+            </div>
+</header>
+
+
+<div class="side-panel">
+	<div class="side-panel-bg"></div>
+
+    
+
+	<!-- product_menu -->
+	<div class="inner-panel menu">
+        <div class="close-menu">
+            <svg data-modal-img="on" version="1.1" xmlns="//www.w3.org/2000/svg" xmlns:xlink="//www.w3.org/1999/xlink" x="0px" y="0px" width="25px" height="25px" viewBox="0 0 25 25" enable-background="new 0 0 25 25" xml:space="preserve" style="transform: matrix(0, 1, -1, 0, 0, 0);">
+                <g id="Shape_1_3_" enable-background="new">
+                    <g id="Shape_1">
+                        <g>
+                            <rect x="11.423" y="-3.266" transform="matrix(0.7072 -0.707 0.707 0.7072 -5.3631 12.5102)" fill="var(--btn-icon-color)" width="2" height="31.993"></rect>
+                        </g>
+                    </g>
+                </g>
+                <g id="Shape_1_2_" enable-background="new"><g id="Shape_1_1_"><g><rect x="-3.42" y="11.73" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -5.3183 12.6213)" fill="var(--btn-icon-color)" width="31.993" height="2"></rect></g></g>
+                </g>
+            </svg>
+        </div>
+
+        <div class="inner-content">
+        	<div class="product_content">
+	        	<ul class="product_menu menu_layer">
+                    <li><em><a href="product.php">所有商品</a></em></li>
+	        	    <li ><a href="product.php?main=2">頂級茶道系列</a></li><li ><a href="product.php?main=3">純天然鮮乳系列</a></li><li ><a href="product.php?main=4">濃郁雪浮系列</a></li><li ><a href="product.php?main=5">高山冷泡茶</a></li><li ><a href="product.php?main=6">口感鮮茶系列</a></li><li ><a href="product.php?main=7">養生熱飲系列</a></li><li ><a href="product.php?main=11">新品介紹</a></li>	        	</ul>
+        	</div>
+
+        </div>
+	</div>
+    <!-- END product_menu -->
+
+</div><!-- End side-panel -->
+
+<!-- popIframeModal: 商品quick-view...etc -->
+<div class="modal fade" id="popIframeModal" tabindex="-1" >
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+        <div class="modal-body p-0">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <iframe src="" width="100%" height="auto" frameborder="0"></iframe>
+        </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 加購品 -->
+<div class="modal fade" id="addnlapendModal" tabindex="-1" >
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div id="addnlapend" class="modal-body">
+            </div>
+        </div>
+    </div>
+</div>
+<button type="button" id="open-addnlapend" class="d-none" data-bs-toggle="modal" data-bs-target="#addnlapendModal"></button>
+<!-- END 加購品 -->
+
+    <script>
+$(function(){
+    if ( $("#innerBanner .swiper-slide").length > 1 ){
+    var swiper = new Swiper("#innerBanner", {
+        watchOverflow: true,
+        slidesPerView: "auto",
+        loop: true,
+        speed: 800,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        effect: "creative",
+        creativeEffect: {
+          prev: {
+            shadow: true,
+            translate: [0, 0, -400],
+          },
+          next: {
+            translate: ["100%", 0, 0],
+          },
+        },
+        navigation: {
+          nextEl: "#innerBanner .swiper-button-next",
+          prevEl: "#innerBanner .swiper-button-prev",
+        },
+    });
+}
+});
+</script>
+        <ul id="innerBanner" class="swiper">
+        <div class="swiper-wrapper">
+                       <li class="swiper-slide">
+                <a href='javascript:;' style='cursor:default' >
+                    <picture>
+                        <source srcset="picture/banner_inner/zip_655eee2f4406a.jpg" media="(min-width: 992px)">
+                        <img class="pic" src="picture/banner_inner/zip_655eee2f5fabe.jpg" alt="">
+                    </picture>
+                </a>
+            </li>
+                        <li class="swiper-slide">
+                <a href='javascript:;' style='cursor:default' >
+                    <picture>
+                        <source srcset="picture/banner_inner/zip_655dbc3d2bac3.webp" media="(min-width: 992px)">
+                        <img class="pic" src="picture/banner_inner/zip_655dbc3d2c0c6.webp" alt="">
+                    </picture>
+                </a>
+            </li>
+              
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </ul>
+        <nav class="breadcrumb-wrapper" aria-label="breadcrumb">
+  <ol class="breadcrumb container-xxl">
+    <li class="breadcrumb-item"><a href="./">首頁</a></li>
+    <li class="breadcrumb-item"><a href="javascript:;">桃園／新竹／苗栗地區</a></li>  </ol>
+</nav>
+    <main>
+                <div class="page_menu">
+            <button class="btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            桃園／新竹／苗栗地區            </button>
+            <ul class="dropdown-menu container-xxl m-auto">
+                                <li><a class="dropdown-item active" href="?item=3">桃園／新竹／苗栗地區</a></li>
+                                <li><a class="dropdown-item " href="?item=2">北部 / 宜蘭 地區</a></li>
+                                <li><a class="dropdown-item " href="?item=1">中南部地區</a></li>
+                            </ul>
+        </div>
+                
+        <div class="editor_content container-xxl my-5">
+            <p><img alt="" src="./upload/images/S__174424112_0.jpg" style="width: 2174px; height: 1324px;" /></p>
+        </div>
+    </main>
+
+	<div class="loading_frame">
+    <svg class="loading_icon" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-inline--fa fa-spinner-third fa-w-16 fa-5x"><path fill="currentColor" d="M456.433 371.72l-27.79-16.045c-7.192-4.152-10.052-13.136-6.487-20.636 25.82-54.328 23.566-118.602-6.768-171.03-30.265-52.529-84.802-86.621-144.76-91.424C262.35 71.922 256 64.953 256 56.649V24.56c0-9.31 7.916-16.609 17.204-15.96 81.795 5.717 156.412 51.902 197.611 123.408 41.301 71.385 43.99 159.096 8.042 232.792-4.082 8.369-14.361 11.575-22.424 6.92z" class=""></path></svg>
+</div>
+
+<footer>
+	<div class="footer_contain d-lg-flex">
+		<section class="main_content">
+			<div class="d-lg-flex align-self-center flex-wrap flex-lg-nowrap justify-content-between">
+								
+				<div class="footer_logo  ">
+					<!-- company -->
+										<img src="picture/logo/655db96a87fef.webp">
+									</div>
+				<!-- End logo_community -->
+				
+				<div class="col">
+										
+					<div class="company_info row row-cols-1 row-cols-lg-auto">
+												<!-- each set -->
+						<div class="info col">
+							<h6 class="title fw-bold ">加盟專線 0800898171</h6>
+							<ul>
+																<li class="tel">06-5898171</li>
+																																<li class="add">台南市新市區仁愛街215號</li>
+																															</ul>
+						</div>
+											</div>
+					<!-- End company_info -->
+									</div>
+			
+			</div>
+			<div class="footer d-lg-flex">
+								<div class="copyright small">
+					&copy; 上宇林台南新市總店 All Rights Reserved.
+					<a class="designer d-inline-block" href="//www.dake.com.tw" target="_blank">powered by Dake</a>
+				</div>
+
+									<div class="community_links d-flex align-items-center justify-content-center justify-content-lg-start">
+													<a class="icon d-flex flex-wrap" href="https://lin.ee/iLrOEPM" target="_blank" class="line"><i class="fab fa-line"></i></a>
+													<a class="icon d-flex flex-wrap" href="https://www.facebook.com/syltea" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+													<a class="icon d-flex flex-wrap" href="https://www.instagram.com/shangyulin99?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+													<a class="icon d-flex flex-wrap" href="https://www.tiktok.com/@user1113819213426?_t=8nqXBAabcgs&amp;_r=1" target="_blank" class="tiktok"><i class="bi bi-tiktok"></i></a>
+											</div>
+							</div>
+		</section>	
+
+	</div>
+	<!-- End footer_contain -->
+
+	<div class="qBtn">
+						<div class="community_links">
+			<div class="list_toggler"><i class="fab fa-line"></i></div>
+			<div class="link_list">
+								<a class="icon" href="https://lin.ee/iLrOEPM" target="_blank" class="line"><i class="fab fa-line"></i></a>
+								<a class="icon" href="https://www.facebook.com/syltea" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+								<a class="icon" href="https://www.instagram.com/shangyulin99?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+								<a class="icon" href="https://www.tiktok.com/@user1113819213426?_t=8nqXBAabcgs&amp;_r=1" target="_blank" class="tiktok"><i class="bi bi-tiktok"></i></a>
+							</div>
+		</div>
+				<div id="gotop" onclick="goTop();"><i class="fas fa-chevron-up"></i></div>
+	</div>
+
+	
+</footer>
+
+
+<script type="text/javascript" id="cookieinfo"
+	src="plugin/cookieinfo.min.js"
+	data-bg="#645862"
+	data-fg="#FFFFFF"
+	data-link="#F1D600"
+	data-cookie="CookieInfoScript"
+	data-text-align="left"
+    data-close-text="關閉通知"
+    data-message="為提供更優質服務，本網站使用Cookies。若您繼續瀏覽我們的網站，即表示您同意使用Cookies功能。"
+    data-linkmsg="了解更多">
+</script>
+
+<link rel="stylesheet" href="./upload/css/extension.css">
+</body>
+</html>

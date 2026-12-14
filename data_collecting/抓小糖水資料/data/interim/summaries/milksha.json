@@ -1,0 +1,29 @@
+{
+ "slug": "milksha",
+ "brand_name": "迷客夏",
+ "homepage": "https://www.milksha.com/",
+ "menu_items": 49,
+ "stores": 338,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.milksha.com/products.php",
+  "https://www.milksha.com/products_detail.php?cID=13",
+  "https://www.milksha.com/products_detail.php?cID=1",
+  "https://www.milksha.com/products_detail.php?cID=5",
+  "https://www.milksha.com/products_detail.php?cID=10",
+  "https://www.milksha.com/products_detail.php?cID=3",
+  "https://www.milksha.com/products_detail.php?cID=6"
+ ],
+ "store_sources": [
+  "https://www.milksha.com/store.php",
+  "https://www.milksha.com/store_detail.php?uID=1"
+ ],
+ "issues": [
+  "skipped non-drink series: 嚼對配料",
+  "prices not scraped: only in PDF menus under /upload/price/ (robots.txt: Disallow /upload/)"
+ ],
+ "requests": {
+  "cache_hit": 9
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

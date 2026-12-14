@@ -1,0 +1,31 @@
+{
+ "slug": "dayungs",
+ "brand_name": "大苑子",
+ "homepage": "https://www.dayungs.com/",
+ "menu_items": 82,
+ "stores": 0,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.dayungs.com/home/product/seasonal/",
+  "https://www.dayungs.com/home/product/fruitjuice/",
+  "https://www.dayungs.com/home/product/sweet/",
+  "https://www.dayungs.com/home/product/",
+  "https://www.dayungs.com/home/product/milk/",
+  "https://www.dayungs.com/home/product/teamilk/",
+  "https://www.dayungs.com/home/product/special/",
+  "https://www.dayungs.com/home/product/red-bull/",
+  "https://www.dayungs.com/home/product/winter-limited/",
+  "https://www.dayungs.com/distinctive_product/"
+ ],
+ "store_sources": [
+  "https://www.dayungs.com/retail-html/north/"
+ ],
+ "issues": [
+  "menu: price lists (item_list-html/, _2, _3, _4) are JPG images -> names only, no prices",
+  "stores not scraped: retail-html/<region>/ only embeds https://dayungs-vip.eilis-ai.com/shopInfo (Vue single-page app, store data loaded by JavaScript) -- no static store list on the official site"
+ ],
+ "requests": {
+  "cache_hit": 12
+ },
+ "ran_at": "2026-12-13T01:31:46+08:00"
+}

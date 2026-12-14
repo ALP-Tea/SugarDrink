@@ -1,0 +1,15 @@
+{
+ "url": "https://wanpotea.com/robots.txt",
+ "final_url": "https://wanpotea.com/robots.txt",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 500,
+ "content_type": "text/html;charset=UTF-8",
+ "bytes": 1907,
+ "body_file": "robots.txt__194237fa06.html",
+ "error": "",
+ "elapsed_s": 0.38,
+ "fetched_at": "2026-12-13T00:45:21+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

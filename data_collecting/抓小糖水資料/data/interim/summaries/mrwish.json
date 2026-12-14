@@ -1,0 +1,32 @@
+{
+ "slug": "mrwish",
+ "brand_name": "Mr. Wish",
+ "homepage": "https://www.mr-wish.com/",
+ "menu_items": 5,
+ "stores": 87,
+ "menu_items_with_price": 2,
+ "menu_sources": [
+  "https://www.mr-wish.com/load_page/get_menu_page",
+  "https://www.mr-wish.com/load_page/get_news_content/1/466",
+  "https://www.mr-wish.com/load_page/get_news_content/1/459"
+ ],
+ "store_sources": [
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/2",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/3",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/4",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/5",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/6",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/7",
+  "https://www.mr-wish.com/load_page/get_address_list/36/all/all/8"
+ ],
+ "issues": [
+  "robots.txt disallows Anthropic AI agents",
+  "menu: 北部/中南部菜單 and 咖啡因含量表 are JPG images -> regular menu & prices not in text; only drinks named in the menu page's 推薦飲品 news posts are recorded",
+  "stores: 大里東榮店 skipped -- its address field shows '10:00-21:00 (週六到20:30；週日公休)' (not an address)"
+ ],
+ "requests": {
+  "cache_hit": 12
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

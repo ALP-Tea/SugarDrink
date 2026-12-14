@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<townItems>
+  <townItem>
+    <towncode>Z01</towncode>
+    <townname>南竿鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>Z02</towncode>
+    <townname>北竿鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>Z03</towncode>
+    <townname>莒光鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>Z04</towncode>
+    <townname>東引鄉</townname>
+  </townItem>
+</townItems>

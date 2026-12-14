@@ -1,0 +1,22 @@
+{
+ "slug": "coco",
+ "brand_name": "CoCo都可",
+ "homepage": "https://www.coco-tea.com/",
+ "menu_items": 0,
+ "stores": 0,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.coco-tea.com/Products"
+ ],
+ "store_sources": [
+  "https://www.coco-tea.com/Stores"
+ ],
+ "issues": [
+  "menu left empty: no Traditional-Chinese Taiwan menu on the official site -- coco-tea.com is the English global site (html lang=en, no language switch / hreflang, English-only sitemap, /tw/ and /zh-tw/ return HTTP 410); 70 English product names on /Products were not recorded",
+  "stores not scraped: the official store finder (/Stores) offers 24 countries and Taiwan is not one of them (no Taiwan store list on the official site)"
+ ],
+ "requests": {
+  "cache_hit": 2
+ },
+ "ran_at": "2026-12-13T01:31:45+08:00"
+}

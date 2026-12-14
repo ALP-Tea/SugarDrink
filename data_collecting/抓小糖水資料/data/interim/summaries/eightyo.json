@@ -1,0 +1,27 @@
+{
+ "slug": "eightyo",
+ "brand_name": "八曜和茶",
+ "homepage": "https://8yotea.com/",
+ "menu_items": 9,
+ "stores": 0,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://8yotea.com/menu/",
+  "https://8yotea.com/jasmine505/",
+  "https://8yotea.com/premium_white/",
+  "https://8yotea.com/probiotics/",
+  "https://8yotea.com/premiumpeanut/",
+  "https://8yotea.com/strawberrysogood/"
+ ],
+ "store_sources": [
+  "https://8yotea.com/address/"
+ ],
+ "issues": [
+  "menu: full menu only as JPG (menu/ 1204_menu.jpg), no prices in text; series pages 8f01, 8e01 redirect to the homepage; 9 drink names from the pop-up and product pages",
+  "stores not scraped: address/ shows store cards as images (112 image layers, 47 Google-Maps buttons); no store name/address exists as text"
+ ],
+ "requests": {
+  "cache_hit": 10
+ },
+ "ran_at": "2026-12-13T01:31:47+08:00"
+}

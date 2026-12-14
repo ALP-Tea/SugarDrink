@@ -1,0 +1,15 @@
+{
+ "url": "https://www.presotea.com.tw/",
+ "final_url": "https://www.presotea.com.tw/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 0,
+ "content_type": "",
+ "bytes": 0,
+ "body_file": "",
+ "error": "SSLError: HTTPSConnectionPool(host='www.presotea.com.tw', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
+ "elapsed_s": 0.18,
+ "fetched_at": "2026-12-13T00:45:41+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

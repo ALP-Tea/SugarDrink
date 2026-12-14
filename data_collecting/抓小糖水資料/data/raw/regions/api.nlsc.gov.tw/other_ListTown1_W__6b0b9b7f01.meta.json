@@ -1,0 +1,15 @@
+{
+ "url": "https://api.nlsc.gov.tw/other/ListTown1/W",
+ "final_url": "https://api.nlsc.gov.tw/other/ListTown1/W",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "application/xml",
+ "bytes": 834,
+ "body_file": "other_ListTown1_W__6b0b9b7f01.xml",
+ "error": "",
+ "elapsed_s": 0.01,
+ "fetched_at": "2026-12-13T00:42:01+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<!--手機解析度-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--TDK-->
+<title>北部菜單-TEA TOP第一味</title>
+<meta name="description" content="">
+
+<!--Other Code-->
+
+<!--open graph protocol-->
+<meta property="og:title" content="北部菜單-TEA TOP第一味">
+<meta property="og:description" content="">
+<meta property="og:site_name" content="TEA TOP第一味">
+<meta property="og:type" content="website">
+
+<!--bread script-->
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+	  {
+		"@type": "ListItem",
+		"position": 1,
+		"item": {
+		  "@id": "https://www.teatop.com.tw/",
+		  "name": "首頁"
+			}
+	  },
+	  {
+		"@type": "ListItem",
+		"position": 2,
+		"item": {
+		  "@id": "https://www.teatop.com.tw/menu/",
+		  "name": "飲品MENU"
+			}
+	  },
+	  {
+		"@type": "ListItem",
+		"position": 3,
+		"item": {
+		  "@id": "https://www.teatop.com.tw/menu/north-menu/",
+		  "name": "北部菜單"
+			}
+	  }
+  ]
+}
+</script>
+<!--css-->
+<link rel="stylesheet" type="text/css" href="https://www.teatop.com.tw/css/master.css?v=210507">
+<link rel="stylesheet" type="text/css" href="https://www.teatop.com.tw/css/menu.css?v=210507">
+<!--favor icon-->
+<link rel="shortcut icon" href="https://www.teatop.com.tw/images/touch-icon/apple-icon-60x60.png" />
+<!--touch_icon-->
+<link rel="apple-touch-icon" href="https://www.teatop.com.tw/images/touch-icon/apple-icon-60x60.png" />
+<link rel="apple-touch-icon" sizes="76x76" href="https://www.teatop.com.tw/images/touch-icon/apple-icon-76x76.png" />
+<link rel="apple-touch-icon" sizes="120x120" href="https://www.teatop.com.tw/images/touch-icon/apple-icon-120x120.png" />
+<link rel="apple-touch-icon" sizes="152x152" href="https://www.teatop.com.tw/images/touch-icon/apple-icon-152x152.png" />
+
+<script src="https://www.teatop.com.tw/public/js/jquery-3.6.0.min.js"></script>
+<script src="https://www.teatop.com.tw/public/js/jquery.blockUI.js"></script>
+<script src="https://www.teatop.com.tw/public/js/ajax_function.js"></script> 
+<script src="https://www.teatop.com.tw/public/js/script.js?v=210507"></script>
+<script>
+    function open_layer_detail(div_name,width,height){
+    	if(width==''){
+    		width=0;
+    	}
+    	if(height==''){
+    		height=0;
+    	}
+        if($('#'+div_name).length > 0)
+        {
+            $.blockUI({
+                message:$('#'+div_name),
+                css:{ 
+                cursor:'default',
+                width: width + 'px',
+                height:height+ 'px',
+                padding:'0px',
+                top:($(window).height()-height)/2 + 'px',
+                left:($(window).width()-width)/2 + 'px'
+                }
+            });
+        }
+    }
+    function open_loading_status(loading_name){
+        if($('#'+loading_name).length > 0)
+        {
+            width=$('#'+loading_name).css('width').replace("px","");
+            height=$('#'+loading_name).css('height').replace("px","");
+            $.blockUI({
+                message:$('#'+loading_name),
+                css:{ 
+                cursor:'default',
+                border:'',
+                backgroundColor:'',
+                width: width + 'px',
+                height:height+ 'px',
+                padding:'0px',
+                top:($(window).height()-height)/2 + 'px',
+                left:($(window).width()-width)/2 + 'px'
+                }
+            });
+        }
+    }
+    function close_layer_detail(){
+    	$.unblockUI();
+    }
+    function close_top_layer_detail(){
+    	top.$.unblockUI();
+    }
+    //建立執行的div
+    $(function(){
+    	jQuery.browser = {};
+    	(function () {
+    	    jQuery.browser.msie = false;
+    	    jQuery.browser.version = 0;
+    	    if (navigator.userAgent.match(/MSIE ([0-9]+)\./)) {
+    	        jQuery.browser.msie = true;
+    	        jQuery.browser.version = RegExp.$1;
+    	    }
+    	})();
+    	$('body').prepend("<span id='iframe_string'></span>");
+    	$('body').prepend('<div id="waiting_action" style="display:none;text-align:center;position: absolute;z-index: 99998;color:#FFF;font-size:12px;border:0px;"><img src="https://www.teatop.com.tw/public/loading_type/loading_big.gif" hspace="2" align="absmiddle"/><br><img src="https://www.teatop.com.tw/public/loading_type/loading_text.png" hspace="2" align="absmiddle"/></div>');
+    });
+    //end
+</script>
+<script>
+	var isMobile = false;
+	var isTablet = false;
+</script>
+
+
+<script type="application/javascript">(function(w,d,t,r,u){w[u]=w[u]||[];w[u].push({'projectId':'10000','properties':{'pixelId':'10194637','he': '<email_address>','auid': '<sha256_hashed_user_id>'}});var s=d.createElement(t);s.src=r;s.async=true;s.onload=s.onreadystatechange=function(){var y,rs=this.readyState,c=w[u];if(rs&&rs!="complete"&&rs!="loaded"){return}try{y=YAHOO.ywa.I13N.fireBeacon;w[u]=[];w[u].push=function(p){y([p])};y(c)}catch(e){}};var scr=d.getElementsByTagName(t)[0],par=scr.parentNode;par.insertBefore(s,scr)})(window,document,"script","https://s.yimg.com/wi/ytc.js","dotq");</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5RQK5SK');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LJEJVJMEF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LJEJVJMEF6');
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '811894206919227');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=811894206919227&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1869139153353990');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1869139153353990&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+</head>
+<body class="menuPage">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5RQK5SK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!--loading-->
+<div class="loadingArea"><!-- loadingArea -->
+    <div class="loadLogo"><img src="https://www.teatop.com.tw/images/logo.svg" alt="TEA TOP第一味"></div>
+</div><!-- loadingArea end -->
+
+<script>
+    var loadingData = sessionStorage.getItem('loading');
+    var popwinData = sessionStorage.getItem('popWin');
+
+    if(!isMobile) {
+        (function() {
+            $('body').addClass('loadingOverflow');
+            $('.loadingArea').addClass('show');
+
+            if(loadingData !== 'ok' ) {
+                sessionStorage.setItem('loading','ok');
+                setTimeout(function() {
+                    $(".loadingArea").remove();
+                    $('body').removeClass('loadingOverflow');
+                    //initial banner progressbar animtaion
+                    if($('.progressBar').find('.path').length) { $('.progressBar').find('.path').addClass('active'); }
+                },4000);
+            } else {
+                $(".loadingArea").remove();
+                $('body').removeClass('loadingOverflow');
+                setTimeout(function() {
+                    //initial banner progressbar animtaion
+                    if($('.progressBar').find('.path').length) { $('.progressBar').find('.path').addClass('active'); }
+                },500);
+            }
+        })();
+    } else {
+        (function() {
+            $(".loadingArea").remove();
+            $('body').removeClass('loadingOverflow');
+            setTimeout(function() {
+                //initial banner progressbar animtaion
+                if($('.progressBar').find('.path').length) { $('.progressBar').find('.path').addClass('active'); }
+            },500);
+        })();
+    }
+</script>
+
+
+<div class="outerWrap"><!--outerWrap-->
+	<header><!--header-->
+        <div class="wrap"><!--wrap-->
+            <div class="leftBox">
+                <nav class="menuBox"><!--menuBox-->
+                    <ul class="menu" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><!--menu-->
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" href="https://www.teatop.com.tw/about/">關於TEA TOP</a>
+        <div class="submenu">
+                        <a href="https://www.teatop.com.tw/about/teatop-origins/" >TEA TOP起源</a>
+            <a href="https://www.teatop.com.tw/about/teatop-spirituality/" >TEA TOP精神</a>
+            <a href="https://www.teatop.com.tw/about/44/" >TEA TOP沿革</a>
+            <a href="https://www.teatop.com.tw/about/49/" >隱私權保護政策聲明</a>
+            </div>
+    </li>
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" href="https://www.teatop.com.tw/news/news/">消息快訊</a>
+        <div class="submenu">
+            <a itemprop="url" href="https://www.teatop.com.tw/news/news/">最新消息</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/news/store/">開幕資訊</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/media/">媒體專區</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/media/2/">影音專區</a>
+                    </div>
+    </li>
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" class="drink" href="javascript:;">飲品介紹</a>
+        <div class="submenu">
+            <a itemprop="url" href="https://www.teatop.com.tw/taste/">品味好茶</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/tea/">好茶介紹</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/menu/">飲品 Menu</a>
+            <a target="_blank" itemprop="url" href="https://www.teatop.com.tw/download/0/Calorimeter_North/">熱量表</a>
+        </div>
+    </li>
+    <li itemprop="name"><a itemprop="url" href="https://www.teatop.com.tw/ingredients/">嚴選食材</a></li>
+</ul><!--menu end-->
+                </nav><!--menuBox end-->
+            </div>
+            <div class="logo"><a href="https://www.teatop.com.tw/" title="TEA TOP第一味">TEA TOP第一味</a></div>
+            <div class="rightBox"><!-- rightBox -->
+                <nav class="menuBox"><!--menuBox-->
+                    <ul class="menu" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><!--menu-->
+    <li itemprop="name">
+        <a itemprop="url" href="https://www.teatop.com.tw/store/">門市據點</a>
+            </li>
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" class="plan" href="https://www.teatop.com.tw/franchise/">加盟計畫</a>
+        <div class="submenu">
+            <a itemprop="url" href="https://www.teatop.com.tw/franchise/">創業計畫</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/join/">加盟申請</a>
+                    </div>
+    </li>
+    <li itemprop="name"><a itemprop="url" href="https://www.teatop.com.tw/contact/">客服專區</a></li>
+    <li itemprop="name"><a itemprop="url" href="https://www.teatop.com.tw/recruit/">人才招募</a></li>
+    </ul><!--menu end-->
+                </nav><!--menuBox end-->
+                <div class="language">
+    <span>TW</span>
+    <ul>
+                            <li>
+                <a class="current" href="https://www.teatop.com.tw/" title="TW">
+                    TW                </a>
+            </li>
+                    <li>
+                <a  href="https://www.teatop.com.tw/en/" title="EN">
+                    EN                </a>
+            </li>
+            </ul>
+</div><!-- .language -->
+            </div><!-- rightBox end -->
+        </div><!--wrap end-->
+    </header><!--header end-->
+
+	    <!--banner-->
+    <div class="bannerArea"><!--bannnerArea-->
+       	<div class="wrap"><!--wrap-->
+            <div class="bannerBox pageBanner"><!--bannerBox-->
+                <ul id="banner">
+        <li>
+        
+            <img src="https://www.teatop.com.tw/upload/banner_ins_list/twL_banner_ins_21G21_EwUKtnlt1a.jpg" alt="飲品menu">
+            <div class="titleBox text-center"><!--titleBox-->
+                <em class="hidden"><span class="mark">#</span>Menu</em>
+<h2 class="title">飲品Menu</h2>            </div><!--titleBox end-->
+
+            </li>
+    </ul>
+            </div><!--bannerBox end-->
+        </div><!--wrap end-->
+    </div><!--bannerArea end-->
+    	<script>
+        $(function(){
+            $('ul.menu').find('a.drink').addClass('current');
+        });
+    </script>
+    <!--main-->
+    <div class="mainArea"><!--mainArea-->
+        <div class="wrap"><!--wrap-->
+            <div class="contentBox"><!--contentBox-->
+				<div class="classRowBox"><!--classRowBox-->
+	<ul class="classLink"><!--classLink-->
+            <li><a href="https://www.teatop.com.tw/menu/53/" >能量補給箱(4L)</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/north-menu/"  class="current">北部菜單</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/middle-menu/" >中部菜單</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/south-menu/" >南部菜單</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/CentralSmartStore-menu/" >中部智能店菜單</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/CentralTourism-menu/" >中部觀光菜單</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/NorthTourism-menu/" >北部觀光菜單</a></li>
+            <li><a href="https://www.teatop.com.tw/menu/NorthSmartStore-menu/" >北部智能店菜單</a></li>
+    	</ul><!--classLink end-->
+</div><!--classRowBox end-->
+				    <h1 class="articleTitle">北部菜單</h1>
+    <div class="textEditor"><!--文字編輯器-->
+        <img alt="2026.11 A5DM-芭樂綠茶(官網)_玉米下架(糖量修改)_北部" src="https://www.teatop.com.tw/upload/package_menu_b/ALL_package_menu_26L08_l5Hfpb8mgT.jpg" title="2026.11 A5DM-芭樂綠茶(官網)_玉米下架(糖量修改)_北部" /><br />
+<br />
+<br />
+&nbsp;    </div><!--文字編輯器-->
+            </div><!--contentBox end-->
+   		</div><!--wrap end-->
+    </div><!--mainArea end-->
+<script src="https://www.teatop.com.tw/public/js/jqueryui/jquery-ui-core-min.js"></script>
+
+    <div class="side_order">
+    <div class="Img">
+        <!-- <img src="https://www.teatop.com.tw/images/mascot.gif" alt=""> -->
+        <img src="https://www.teatop.com.tw/images/mascot.png" alt="">
+    </div>
+    <a class="btn_order" href="https://teatop.nidin.shop/">線上<br>點餐</a>
+    <a class="goTop">TOP</a>
+</div><!-- .side_order -->
+
+    <!--footer-->
+    <footer><!--footer-->
+        <div class="wrap"><!--wrap-->
+            <div class="downLogo">
+						<a href="https://www.teatop.com.tw/" title="TEA TOP第一味">
+							<img src="https://www.teatop.com.tw/images/ft_logo.svg" alt="TEA TOP第一味">
+							<span class="logotxt">高山青茶專賣店</span>
+						</a>
+					</div>
+            <div class="footerInfo">
+    <ul class="ftInfoList">
+        <li><span>Address</span><a target="_blank" href="https://maps.google.com.tw/?q=台中市北屯區南興路929號">台中市北屯區南興路929號</a></li>
+        <li><span>Tel</span><a href="tel:（加盟專線）0800-265568">（加盟專線）0800-265568</a></li>
+    </ul><!-- .ftInfoList -->
+</div><!-- .footerInfo -->
+            <div class="socialBox"><!--socialBox end-->
+    <ul class="socialList">
+        <li class="socialtxt">SOCIAL</li>
+                <li><a href="https://www.facebook.com/tea.topTW/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+        
+                <li><a href="https://lin.ee/6P49wuy" target="_blank" rel="noopener noreferrer" title="Line"><svg class="iconLine"><use xlink:href="#iconLine"></use></svg></a></li>
+        
+                <li><a href="https://www.instagram.com/teatop_tw/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa fa-instagram"></i></a></li>
+            </ul>
+</div><!--socialBox end-->
+        </div><!--wrap end-->
+        <div class="copyright">Copyright © 2020 TEA TOP第一味<a class="outerLink" href="https://www.ibest.tw" target="_blank">網頁設計</a> - <a class="outerLink" href="https://www.ibest.tw" target="_blank">iBest</a></div>
+    </footer><!--footer end-->
+</div><!--outerWrap end-->
+
+<!--privacy-->
+
+<!--mobile menu 手機板選單-->
+<div class="m_menu"><!--m_menu-->
+    <div class="mask"></div>
+    <div class="controlBox"><!--controlBox-->
+        <div class="language">
+    <span>TW</span>
+    <ul>
+                            <li>
+                <a class="current" href="https://www.teatop.com.tw/" title="TW">
+                    TW                </a>
+            </li>
+                    <li>
+                <a  href="https://www.teatop.com.tw/en/" title="EN">
+                    EN                </a>
+            </li>
+            </ul>
+</div><!-- .language -->
+        <div class="m_logo"><a href="https://www.teatop.com.tw/"><img src="https://www.teatop.com.tw/images/logo.svg"></a></div>
+        <a class="main"><span class="dotLine"></span><span class="dotLine2"></span><span class="dotLine3"></span><span class="close"></span></a>
+    </div><!--controlBox end-->
+
+    <div class="hideBox"><!--hideBox-->
+        <ul class="nav" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><!--menu-->
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" href="https://www.teatop.com.tw/about/">關於TEA TOP</a>
+        <div class="submenu">
+                        <a href="https://www.teatop.com.tw/about/teatop-origins/" >TEA TOP起源</a>
+            <a href="https://www.teatop.com.tw/about/teatop-spirituality/" >TEA TOP精神</a>
+            <a href="https://www.teatop.com.tw/about/44/" >TEA TOP沿革</a>
+            <a href="https://www.teatop.com.tw/about/49/" >隱私權保護政策聲明</a>
+            </div>
+    </li>
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" href="https://www.teatop.com.tw/news/news/">消息快訊</a>
+        <div class="submenu">
+            <a itemprop="url" href="https://www.teatop.com.tw/news/news/">最新消息</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/news/store/">開幕資訊</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/media/">媒體專區</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/media/2/">影音專區</a>
+                    </div>
+    </li>
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" class="drink" href="javascript:;">飲品介紹</a>
+        <div class="submenu">
+            <a itemprop="url" href="https://www.teatop.com.tw/taste/">品味好茶</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/tea/">好茶介紹</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/menu/">飲品 Menu</a>
+            <a target="_blank" itemprop="url" href="https://www.teatop.com.tw/download/0/Calorimeter_North/">熱量表</a>
+        </div>
+    </li>
+    <li itemprop="name"><a itemprop="url" href="https://www.teatop.com.tw/ingredients/">嚴選食材</a></li>
+</ul><!--menu end-->
+        <ul class="nav" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><!--menu-->
+    <li itemprop="name">
+        <a itemprop="url" href="https://www.teatop.com.tw/store/">門市據點</a>
+            </li>
+    <li itemprop="name" class="dropDown">
+        <a itemprop="url" class="plan" href="https://www.teatop.com.tw/franchise/">加盟計畫</a>
+        <div class="submenu">
+            <a itemprop="url" href="https://www.teatop.com.tw/franchise/">創業計畫</a>
+            <a itemprop="url" href="https://www.teatop.com.tw/join/">加盟申請</a>
+                    </div>
+    </li>
+    <li itemprop="name"><a itemprop="url" href="https://www.teatop.com.tw/contact/">客服專區</a></li>
+    <li itemprop="name"><a itemprop="url" href="https://www.teatop.com.tw/recruit/">人才招募</a></li>
+    </ul><!--menu end-->
+
+        <div class="socialBox"><!--socialBox end-->
+    <ul class="socialList">
+        <li class="socialtxt">SOCIAL</li>
+                <li><a href="https://www.facebook.com/tea.topTW/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+        
+                <li><a href="https://lin.ee/6P49wuy" target="_blank" rel="noopener noreferrer" title="Line"><svg class="iconLine"><use xlink:href="#iconLine"></use></svg></a></li>
+        
+                <li><a href="https://www.instagram.com/teatop_tw/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa fa-instagram"></i></a></li>
+            </ul>
+</div><!--socialBox end-->
+
+    </div><!--hideBox end-->
+</div><!--m_menu end-->
+
+<div class="fixedQuickLink"><!--fixedQuickLink-->
+    <ul>
+        <li>
+            <a href="https://www.teatop.com.tw/menu/north-menu/">
+                <svg class="icon_drink"><use xlink:href="#icon_drink"></use></svg>
+                <span class="title">飲品價目</span>
+            </a>
+        </li>
+        <li>
+            <a href="https://www.teatop.com.tw/store/">
+                <svg class="icon_store"><use xlink:href="#icon_store"></use></svg>
+                <span class="title">尋找門市</span>
+            </a>
+        </li>
+        <li>
+            <a href="https://www.teatop.com.tw/franchise/">
+                <svg class="icon_map"><use xlink:href="#icon_map"></use></svg>
+                <span class="title">加盟專區</span>
+            </a>
+        </li>
+        <li>
+            <a href="javascript:;" class="goTop">
+                <svg class="icon_top"><use xlink:href="#icon_top"></use></svg>
+                <span class="title">回頂端</span>
+            </a>
+        </li>
+    </ul>
+</div><!--fixedQuickLink end-->
+
+<!--general Js-->
+<script src="https://www.teatop.com.tw/lib/jsManage.js"></script>
+
+<!--lightGallery-->
+<link rel="stylesheet" href="https://www.teatop.com.tw/public/js/lightGallery/dist/css_style/lightgallery.css">
+<script src="https://www.teatop.com.tw/public/js/lightGallery/dist/js/lightgallery-all.min.js"></script>
+<script>
+$(document).ready(function(){
+    $('.titan').lightGallery({
+        hash: false
+    });
+});
+</script>
+
+<!-- slick -->
+<link rel="stylesheet" href="https://www.teatop.com.tw/public/js/slick-slider/slick-theme.css">
+<link rel="stylesheet" href="https://www.teatop.com.tw/public/js/slick-slider/slick.css">
+<script src="https://www.teatop.com.tw/public/js/slick-slider/slick.min.js"></script>
+<script>
+    $(function() {
+        $('#banner').slick({
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            fade: true,
+            autoplay: true,
+            autoplaySpeed: 3000,
+            cssEase: 'ease-in-out'
+        });
+    });
+</script>
+
+<!--footable-->
+<link rel="stylesheet" type="text/css" href="https://www.teatop.com.tw/public/js/footable/footable.core.css">
+<script src="https://www.teatop.com.tw/public/js/footable/footable.js"></script>
+<script>
+	$('table.responsive').footable();
+</script>
+
+<!--dotdot-->
+<script src="https://www.teatop.com.tw/public/js/jquery.dotdotdot.min.js"></script>
+<script>
+    $(document).ready(function() {
+        if($('.ellipsis').length) {
+            $('.ellipsis').dotdotdot({
+                wrap: 'letter',
+                remove: [ ' ', ',', ';', '.', '!', '?' ]
+            });
+        }
+    });
+</script>
+
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" display="none">
+	<symbol id="iconLine" viewBox="0 0 183.433 173.511">
+		<path fill="currentColor" d="M183.386,70.704c-0.289-7.491-1.932-14.663-4.937-21.514c-6.256-14.268-16.528-25.032-29.549-33.255    C131.479,4.932,112.285,0.115,89.979,0c-2.006,0.124-5.82,0.281-9.619,0.606C70.566,1.442,61.08,3.673,51.921,7.219    c-15.101,5.846-28.187,14.56-38.25,27.425C5.831,44.666,1.049,55.975,0.154,68.728C-0.775,82.01,2.507,94.3,9.613,105.544    c8.252,13.058,19.762,22.445,33.436,29.319c11.559,5.811,23.861,9.089,36.684,10.539c2.479,0.28,4.229,2.276,4.166,4.766    c-0.037,1.442-0.242,2.881-0.399,4.319c-0.479,4.4-0.935,8.804-1.468,13.199c-0.539,4.442,3.966,7.116,7.854,5.193    c13.784-6.816,27.194-14.253,39.832-23.035c8.887-6.174,17.255-12.979,24.989-20.56c6.584-6.455,12.108-13.753,17.366-21.295    C179.898,96.765,183.916,84.446,183.386,70.704z M59.079,95.217c-0.9,1.201-2.151,1.811-3.63,1.817    c-6.274,0.025-12.549,0.044-18.824-0.005c-2.623-0.021-4.506-2.028-4.512-4.663c-0.015-5.924-0.004-11.848-0.004-17.772    c0-5.88-0.015-11.76,0.008-17.639c0.008-2.359,1.678-4.124,4.154-4.498c1.938-0.292,4.149,1.142,4.756,3.166    c0.184,0.614,0.196,1.294,0.197,1.944c0.012,9.478,0.008,18.956,0.008,28.434c0,1.845,0.004,1.849,1.9,1.851    c4.081,0.005,8.162-0.001,12.242,0.008c1.941,0.004,3.421,0.871,4.203,2.629C60.296,92.103,60.178,93.75,59.079,95.217z     M73.857,74.81c0,6.015,0.002,12.031-0.002,18.046c0,2.802-1.396,4.201-4.217,4.178c-0.867-0.007-1.768-0.024-2.594-0.253    c-1.339-0.371-2.143-1.354-2.297-2.748c-0.102-0.912-0.079-1.84-0.08-2.761c-0.004-11.372-0.004-22.744-0.002-34.116    c0.001-4.128,3.546-6.211,7.265-4.262c1.392,0.73,1.931,1.947,1.931,3.475C73.854,62.516,73.857,68.663,73.857,74.81z     M117.352,91.996c0,2.34-1.193,4.135-3.168,4.791c-2.013,0.668-3.756,0.049-5.27-1.907c-5.829-7.529-11.651-15.063-17.477-22.595    c-0.285-0.367-0.586-0.72-1.146-1.408c-0.038,0.85-0.076,1.303-0.076,1.755c-0.005,6.629,0.01,13.257-0.012,19.885    c-0.008,2.318-1.668,4.138-4.004,4.502c-2.062,0.321-4.238-1.051-4.897-3.147c-0.166-0.529-0.205-1.117-0.206-1.678    c-0.011-11.589-0.012-23.178-0.005-34.766c0.002-2.299,1.197-4.104,3.077-4.724c2.045-0.674,3.902-0.018,5.4,1.931    c5.804,7.549,11.603,15.101,17.405,22.65c0.283,0.367,0.496,0.715,0.793,1.071c0.122-0.05,0.272-0.101,0.272-0.151V76.66    c0-6.496,0.082-12.993,0.105-19.49c0.01-2.453,1.391-4.067,3.733-4.601c2.692-0.614,5.415,1.475,5.44,4.266    c0.039,3.95,0.035,7.901,0.035,11.852C117.354,76.457,117.355,84.226,117.352,91.996z M133.699,63.151    c0.1,1.751,0.023,3.512,0.025,5.269c0.004,1.769,0.006,1.775,1.846,1.777c4.084,0.004,8.168-0.023,12.252,0.011    c3.113,0.025,5.027,2.303,4.594,5.376c-0.311,2.203-2.268,3.781-4.816,3.799c-4.128,0.027-8.257,0.061-12.384-0.024    c-1.282-0.027-1.562,0.435-1.511,1.585c0.076,1.754,0.091,3.517-0.004,5.268c-0.068,1.251,0.322,1.688,1.613,1.667    c4.127-0.07,8.256-0.054,12.383-0.014c3.187,0.03,5.098,2.204,4.729,5.276c-0.262,2.181-2.11,3.875-4.44,3.89    c-6.28,0.039-12.561,0.045-18.84-0.001c-2.621-0.02-4.531-2.022-4.539-4.65c-0.021-5.885-0.006-11.77-0.006-17.655    c-0.002-5.753-0.006-11.506,0-17.26c0.004-3.1,1.877-5.029,4.98-5.042c6.017-0.027,12.033-0.024,18.05,0    c2.351,0.01,4.292,1.463,4.741,3.438c0.499,2.192-0.364,4.318-2.303,5.237c-0.756,0.359-1.686,0.477-2.539,0.487    c-4.084,0.048-8.168,0.055-12.252,0.002C134.104,61.572,133.63,61.907,133.699,63.151z" />
+	</symbol>
+	<symbol id="icon-garbage" viewBox="0 0 44 52">
+		<path stroke="currentColor" style="fill:none;stroke-width:2;stroke-linejoin:round;" d="M43,15H1v-5c0-1.657,1.343-3,3-3h36  c1.656,0,3,1.343,3,3V15z" />
+		<path stroke="currentColor" style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;" d="M39,19v28  c0,2.209-1.791,4-4,4H9c-2.209,0-4-1.791-4-4V19" />
+		<path stroke="currentColor" style="fill:none;stroke-width:2;stroke-linejoin:round;" d="M15,7V4c0-1.657,1.344-3,3-3h8  c1.656,0,3,1.343,3,3v3" />
+		<line stroke="currentColor" style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;" x1="25" y1="21" x2="25" y2="45" />
+		<line stroke="currentColor" style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;" x1="19" y1="21" x2="19" y2="45" />
+		<line stroke="currentColor" style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;" x1="13" y1="21" x2="13" y2="45" />
+		<line stroke="currentColor" style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;" x1="31" y1="21" x2="31" y2="45" />
+	</symbol>
+	<symbol id="iconLock" viewBox="0 0 29.4 39">
+		<path fill="currentColor" d="M24.4,17c-0.2-2.5-0.1-5-0.6-7.3c-1-4.4-5.1-7.3-9.5-7.1c-4.6,0.2-8.3,3.4-9,7.9c-0.1,0.5-0.1,1-0.2,1.4             c-0.1,0.7-0.5,1.3-1.1,1.2c-0.6,0-1-0.6-1-1.4C3.2,6.2,7,1.7,12.5,0.6c6.7-1.4,13.4,3.7,13.8,10.6c0.1,1.6,0.1,3.2,0.1,4.8             c0,0.3,0,0.6,0,0.9c2.2,0.4,2.6,0.9,2.6,3.1c0,4,0,8,0,11.9c0,2.6-1,4.7-3.4,5.9c-0.9,0.4-2,0.7-2.9,0.7c-5.3,0.1-10.6,0.1-15.9,0             c-3.7,0-6.3-2.6-6.4-6.4c-0.1-4.3,0-8.6,0-12.9c0-1.5,0.9-2.3,2.5-2.3c6.7,0,13.4,0,20.1,0C23.4,17,23.8,17,24.4,17z M26.8,19.2             c-8.2,0-16.2,0-24.3,0c0,0.3,0,0.6,0,0.9c0,3.9,0,7.8,0,11.8c0,2.9,1.6,4.5,4.5,4.6c5.1,0,10.2,0,15.3,0c2.9,0,4.5-1.6,4.5-4.6             c0-3.9,0-7.8,0-11.8C26.8,19.9,26.8,19.6,26.8,19.2z" />
+		<path fill="currentColor" d="M14.7,32c-2.1,0-4-1.8-4-4c0-2.2,1.9-4.1,4-4c2.2,0,4,1.8,4,4C18.7,30.2,16.9,32,14.7,32z M14.7,26.1             c-1,0-1.9,0.8-1.9,1.8c0,1,0.9,1.9,1.9,1.9c0.9,0,1.9-0.9,1.9-1.9C16.6,27,15.7,26.1,14.7,26.1z" />
+	</symbol>
+	<symbol id="iconKey" viewBox="0 0 52.3 52.3">
+		<path fill="currentColor" d="M37.3,26.2c1.1-0.1,1.5,0.4,1.5,1.5c0,1.9,0.9,2.8,2.8,2.8c1,0,1.4,0.5,1.5,1.4c0.1,2.1,0.7,2.6,2.8,2.8   c0.7,0.1,1.5,0.3,1.3,1.2c-0.2,1.4,0.5,2.2,1.4,3c0.8,0.7,1.5,1.4,2.2,2.2c0.4,0.5,0.7,1.2,0.7,1.8c0.1,2.4,0,4.9,0,7.3   c0,1.3-0.3,1.6-1.6,1.6c-2.4,0-4.8,0-7.2,0c-0.9,0-1.5-0.3-2.1-0.9c-4.9-5-9.9-9.9-14.8-14.8c-0.3-0.3-0.6-0.5-1.1-1   c-0.3,0.4-0.6,0.8-0.9,1.2c-0.9,0.9-1.6,0.8-2.2-0.3c-0.1-0.2-0.2-0.4-0.3-0.6c-0.2-0.7-0.7-0.9-1.5-0.8c-1.6,0.2-3.2,0.3-4.8,0   C5.6,33-0.5,24.7,0.8,15.1C2,5.6,11.8-1.1,21.1,1c8.6,2,14.1,9.3,13.4,18.1c-0.1,1.5,0,2.3,1.5,2.8c1,0.3,1,1.1,0.3,1.9   c-0.4,0.4-0.9,0.7-1.3,0.9C35.6,26,36.4,26.2,37.3,26.2z M49.4,43.1c0-0.4-0.3-0.8-0.5-1c-0.8-0.9-1.8-1.7-2.5-2.6   c-0.6-0.7-1-1.5-1.7-2.6c-1.9-0.4-3.7-2.2-3.8-4.2c-2.5-0.6-4-2.2-4.2-4.4c-1.7,0.4-2.4-1-3.4-1.9c-1.1-1.1-1.1-1.4,0-2.5   c0.2-0.2,0.3-0.3,0.5-0.5c-0.3-0.2-0.5-0.3-0.7-0.4c-1-0.4-1.2-1.1-1-2.1c1.4-6.7-1.6-13.2-7.6-16.3C18.9,1.7,13.3,2.1,8.4,6   c-5,4-6.8,9.4-5,15.7c1.7,6,5.8,9.6,11.9,10.6c1.5,0.2,3,0.2,4.5,0c1.6-0.2,2.9-0.5,3.3,1.6c2.1-1.6,2.1-1.6,3.9,0.2   c4.9,4.9,9.9,9.9,14.8,14.8c0.4,0.4,1.2,0.7,1.8,0.7c1.9,0.1,3.8,0,5.9,0C49.5,47.3,49.5,45.2,49.4,43.1z" />
+		<path fill="currentColor" d="M18.9,13c0,2.9-2.4,5.4-5.4,5.4c-2.8,0-5.3-2.4-5.3-5.3c0-2.9,2.4-5.4,5.3-5.3C16.4,7.7,18.8,10.1,18.9,13z   M13.5,9.8c-1.8,0-3.2,1.5-3.2,3.2c0,1.7,1.4,3.1,3.2,3.1c1.8,0,3.2-1.3,3.2-3.1C16.7,11.2,15.2,9.8,13.5,9.8z" />
+	</symbol>
+
+	<!-- <symbol id="icon_tea" viewBox="0 0 21 22.559">
+		<path d="M15.51,15.49
+			c-0.103-0.978-0.89-1.894-1.718-2.196c-1.333-0.478-2.636,0.074-3.232,0.848c0.562-0.442,1.473-0.968,2.49-0.634
+			c0.475,0.153,0.943,0.551,1.19,0.922c0.793,1.229,0.188,2.821-0.926,3.389c-0.475,0.247-1.366,0.329-1.986,0.055
+			c-0.423-0.182-0.897-0.666-1.115-1.111c-0.274-0.586-0.225-1.466-0.186-2.23c0.107-2.067,0.546-3.78,1.274-5.183
+			c1.609-3.108,4.996-4.596,6.458-7.752c-2.207-0.078-3.968,0.199-5.376,0.898c-1.403,0.692-2.161,1.98-2.72,3.546
+			C8.179,2.359,5.019,0.374,0.21,0.026V0.003C0.14,0.026-0.015-0.048,0.002,0.065c0.52,1.817,1.381,3.072,2.586,4.128
+			c1.193,1.03,2.642,1.781,3.813,2.905c1.232,1.187,1.947,2.476,2.545,4.187c0.28,0.786,0.585,1.686,0.738,2.619
+			c0.085,0.495,0.133,1.008,0.192,1.509c0.048,0.487,0.081,1.007,0.234,1.449c0.179,0.514,0.599,1.021,1.004,1.303
+			C13.118,19.566,15.771,17.911,15.51,15.49 M6.456,7.05C6.443,7.03,6.437,7.007,6.43,7.004l0.1,0.11
+			C6.501,7.095,6.478,7.073,6.456,7.05 M20.646,13.615c-0.981-1.628-3.64-2.123-5.902-1.323c1.752-0.241,3.452-0.036,4.369,0.842
+			c0.572,0.552,0.949,1.433,0.767,2.578c-0.231,1.439-1.18,2.33-1.934,3.221c0.719-0.407,1.496-0.842,2.09-1.531
+			C20.831,16.472,21.4,14.857,20.646,13.615 M18.608,16.283c0.218-3.109-3.065-4.364-5.957-3.409c1.611-0.175,3.24,0.182,4.02,1.056
+			c0.497,0.553,0.834,1.395,0.77,2.383c-0.133,1.761-1.095,2.981-2.138,4.03c-0.79,0.79-1.726,1.372-2.808,1.795
+			c-0.387,0.153-0.786,0.231-1.147,0.422c0.838-0.028,1.651-0.302,2.356-0.627c1.372-0.637,2.516-1.397,3.419-2.463
+			c0.442-0.52,0.901-1.197,1.138-1.775C18.43,17.288,18.575,16.754,18.608,16.283"/>
+	</symbol> -->
+	<symbol id="icon_tea" viewBox="0 0 25 19">
+		<g>
+			<path d="M16.354,11.191c0,0,0.22,0.089,0.573,0.168c-0.107-0.054-0.207-0.116-0.317-0.168
+				c-2.101-0.941-4.125-2.155-6.101-3.644c-0.363-0.113-0.705-0.234-0.881-0.336l-0.139-0.27c0,0,0.191,0.084,0.495,0.195
+				c-1.56-1.219-3.091-2.619-4.605-4.2C5.226,2.897,5.073,2.851,4.91,2.774C4.728,2.689,4.561,2.29,4.561,2.29
+				s0.143,0.067,0.351,0.153C4.74,2.259,4.566,2.086,4.393,1.895C3.344,0.742,2.485,0.146,1.597-0.331
+				C0.499-0.919-0.581-1.264-1.354-1.5c-0.188,0-0.363,0.282-0.613,0.529c-0.152,0.149,0.244,0.313,0.88,0.418
+				c0.671,0.123,1.713,0.526,2.746,1.117C3.336,1.53,4.476,2.644,5.86,4.059c0.26,0.268,0.543,0.522,0.816,0.784
+				c0.03-0.023,0.174-0.11,0.416,0.087C7.221,5.034,7.288,5.245,7.351,5.49c1.592,1.437,3.34,2.748,5.097,3.837
+				c0.075,0.044,0.145,0.083,0.217,0.127c-0.047-0.068-0.083-0.113-0.083-0.113l0.278,0.045c0.083,0.073,0.186,0.204,0.293,0.354
+				c0.544,0.317,1.081,0.614,1.602,0.859c1.384,0.659,2.561,1.134,3.511,1.794c0.085,0.06,0.17,0.107,0.254,0.159l0.744,0.2h0.002
+				c-0.636-0.355-1.188-0.745-1.767-1.092c-0.074-0.013-0.15-0.024-0.219-0.04C16.84,11.519,16.354,11.191,16.354,11.191z"/>
+		</g>
+		<g>
+			<path d="M6.154,3.077C6.623,3.15,7.27,3.178,7.27,3.178C7.632,3.68,8.278,4.054,9.26,4.271
+				c0.957,0.214,2.765,0.299,4.167-0.179c1.305-0.446,2.352-0.624,2.352-0.624s-1.532-0.032-4.535-0.787
+				C9.164,2.158,7.91,2.767,7.411,2.855C7.158,2.902,6.748,2.951,6.098,2.834C5.733,2.77,5.241,2.581,4.912,2.441
+				c0.155,0.167,0.311,0.331,0.466,0.493C5.636,3.002,5.886,3.034,6.154,3.077z"/>
+		</g>
+		<g>
+			<path d="M4.91,2.774c0.163,0.077,0.316,0.124,0.468,0.163C5.223,2.774,5.067,2.61,4.912,2.443
+				C4.704,2.357,4.561,2.29,4.561,2.29S4.728,2.689,4.91,2.774z"/>
+		</g>
+		<g>
+			<path d="M6.663,4.851c0,0,0.735,1.171,0.855,1.978c0.015,0.099-0.132,0.243-0.419,1.233
+				C6.93,8.646,6.78,9.825,7.005,10.678c0.153,0.58,0.413,1.181,0.727,1.727c0.466,0.808-0.015,1.835,0.23,1.958
+				c0,0,0.908-0.623,0.689-2.476C8.556,11.08,8.854,9.619,8.815,8.832C8.768,7.861,8.361,7.068,7.85,6.639
+				c-0.31-0.263-0.396-0.75-0.499-1.149c-0.233-0.21-0.449-0.433-0.675-0.647C6.673,4.845,6.663,4.851,6.663,4.851z"/>
+		</g>
+		<g>
+			<path d="M6.676,4.842c0.226,0.215,0.443,0.437,0.675,0.646c-0.063-0.244-0.13-0.455-0.259-0.56
+				C6.85,4.733,6.706,4.819,6.676,4.842z"/>
+		</g>
+		<g>
+			<path d="M11.854,7.916c0,0,0.28,0.692,1.13,0.935c0.721,0.207,1.537,0.133,2.228-0.061
+				c0.854-0.24,1.325-0.599,1.767-0.96c0.391-0.32,0.688-0.502,1.017-0.638c0.423-0.173,0.82-0.158,0.82-0.158
+				s-0.317-0.122-0.781-0.179c-0.402-0.05-0.979,0.012-1.534,0.219c-1.537,0.571-4.271,0.631-4.271,0.631
+				c-0.84-0.093-1.717-0.375-2.247-0.57c0.175,0.137,0.35,0.278,0.526,0.411C11.147,7.744,11.854,7.916,11.854,7.916z"/>
+		</g>
+		<g>
+			<path d="M9.629,7.21c0.176,0.102,0.518,0.223,0.88,0.336c-0.176-0.133-0.351-0.273-0.526-0.411
+				C9.68,7.025,9.488,6.941,9.488,6.941L9.629,7.21z"/>
+		</g>
+		<g>
+			<path d="M13.946,11.573c0,0-0.01,0.341,0.344,1.365c0.2,0.582,0.295,1.728,0.098,2.519
+				c-0.365,1.448-0.651,2.043-0.651,2.043s0.985-0.38,1.687-1.855c0.404-0.849,0.916-2.195,0.204-3.383
+				c-0.657-1.098-1.609-1.075-1.609-1.075s-0.472-0.896-0.864-1.446c-0.163-0.094-0.324-0.188-0.488-0.286
+				C12.88,9.744,13.495,10.606,13.946,11.573z"/>
+		</g>
+		<g>
+			<path d="M12.581,9.342c0,0,0.035,0.045,0.084,0.112c0.164,0.1,0.325,0.192,0.488,0.287
+				c-0.107-0.15-0.211-0.28-0.293-0.354L12.581,9.342z"/>
+		</g>
+		<g>
+			<path d="M19.422,11.094c-0.565,0.047-1.167,0.372-1.167,0.372c-0.523,0.034-0.988-0.033-1.328-0.109
+				c0.193,0.1,0.389,0.194,0.571,0.304c0.395,0.069,0.814,0.098,0.814,0.098s0.321,0.164,1.179,0.275
+				c0.86,0.111,0.938,0.003,2.273-0.368c1.337-0.371,1.233-0.86,1.233-0.86C22.712,11.092,19.985,11.048,19.422,11.094z"/>
+		</g>
+		<g>
+			<path d="M16.354,11.191c0,0,0.486,0.327,0.925,0.43c0.069,0.016,0.144,0.027,0.22,0.04
+				c-0.183-0.109-0.378-0.204-0.571-0.303C16.573,11.28,16.354,11.191,16.354,11.191z"/>
+		</g>
+		<g>
+			<path d="M18.518,12.553l-0.015-0.004c0.796,1.264,3.674,2.329,3.674,2.329s-0.422-0.233-1.369-1.216
+				c-0.938-0.975-1.533-0.911-1.544-0.909c0.33,0.185,0.684,0.361,1.074,0.515C20.34,13.268,19.476,13.139,18.518,12.553z"/>
+		</g>
+		<g>
+			<path d="M18.518,12.553c0.958,0.586,1.82,0.715,1.82,0.715c-0.391-0.153-0.744-0.329-1.074-0.515h-0.003
+				L18.518,12.553z"/>
+		</g>
+	</symbol>
+	<symbol id="icon_leaf" viewBox="0 0 60 50">
+		<path d="M30.195,27.386c0,0-5.355-17.038-30.194-19.671
+			c0,0,4.462,25.247,23.65,24.318c0,0,3.867-4.182-13.089-14.25c0,0,23.782,4.273,18.14,23.597c-0.076,0.259-0.176,0.51-0.302,0.749
+			l-2.682,5.124L29.451,50c0,0,3.123-2.982,3.904-10.881c0,0-1.004-13.824,2.566-18.587c0,0,1.934-5.189,16.585-10.958
+			c0,0-16.51,10.378-14.874,17.812c0,0,17.849,0.155,27.368-27.261C65,0.126,30.641-3.437,30.195,27.386"/>
+	</symbol>
+	<symbol id="icon_teatop" viewBox="0 0 157 48">
+		<path d="M112.154,13.228c0.021-2.749,0.566-5.213,2.004-7.425
+			c2.532-3.893,6.227-5.288,10.721-4.944c1.179,0.09,2.338,0.28,3.46,0.663c2.792,0.956,4.828,2.783,5.885,5.518
+			c1.542,3.989,1.555,8.055-0.083,12.016c-1.484,3.589-4.312,5.608-8.119,6.257c-2.079,0.354-4.17,0.375-6.22-0.174
+			c-3.983-1.066-6.129-3.866-7.131-7.701C112.299,16.013,112.195,14.552,112.154,13.228 M117.077,13.444
+			c0.011,0.862,0.102,2.08,0.408,3.268c0.51,1.981,1.38,3.724,3.391,4.589c3.265,1.405,7.308-0.193,8.65-3.473
+			c1.169-2.857,1.148-5.815,0.348-8.751c-0.693-2.544-2.418-3.99-5.049-4.39c-3.432-0.522-6.055,1.039-7.159,4.329
+			C117.224,10.334,117.071,11.697,117.077,13.444"/>
+		<path d="M76.242,0.002c1.313,0.04,1.171-0.236,1.286,1.199
+			c0.118,1.461,0.233,2.922,0.293,4.386c0.023,0.566,0.216,0.8,0.779,0.915c2.696,0.555,5.382,1.162,8.075,1.735
+			c0.442,0.094,0.825,0.237,0.964,0.701c0.144,0.479-0.029,0.877-0.41,1.18c-0.264,0.21-0.338,0.517-0.449,0.803
+			c-1.772,4.548-3.539,9.098-5.309,13.647c-0.361,0.928-0.619,1.073-1.557,0.872c-2.67-0.574-5.34-1.152-8.009-1.731
+			c-1.034-0.225-1.16-0.376-1.027-1.458c0.506-4.098,1.029-8.193,1.546-12.29c0.097-0.771,0.195-1.541,0.299-2.311
+			c0.031-0.23-0.008-0.434-0.129-0.636c-0.255-0.426-0.228-0.857,0.073-1.244c0.292-0.375,0.698-0.435,1.145-0.329
+			c0.324,0.077,0.653,0.134,0.978,0.206c0.784,0.174,0.791,0.175,0.74-0.595c-0.093-1.418-0.184-2.836-0.299-4.252
+			c-0.066-0.812-0.087-0.81,0.742-0.799C76.064,0.003,76.153,0.002,76.242,0.002"/>
+		<path d="M24.955,13.173c0-3.756,0.009-7.512-0.01-11.268
+			c-0.003-0.501,0.098-0.686,0.651-0.683c5.229,0.022,10.458,0.02,15.687,0.002c0.502-0.002,0.652,0.131,0.627,0.633
+			c-0.043,0.865-0.047,1.735,0.001,2.599c0.03,0.528-0.166,0.611-0.64,0.608c-3.605-0.019-7.209,0.001-10.814-0.023
+			c-0.555-0.004-0.773,0.085-0.748,0.711c0.056,1.42,0.033,2.844,0.009,4.266c-0.007,0.436,0.128,0.566,0.565,0.563
+			c2.492-0.019,4.984,0.01,7.476-0.023c0.58-0.008,0.711,0.184,0.679,0.717c-0.044,0.731-0.047,1.468,0,2.199
+			c0.038,0.586-0.108,0.792-0.749,0.781c-2.425-0.042-4.85,0.001-7.275-0.03c-0.553-0.007-0.711,0.135-0.701,0.695
+			c0.036,1.933,0.033,3.867,0.001,5.8c-0.009,0.515,0.152,0.619,0.637,0.616c3.56-0.02,7.12,0.001,10.68-0.024
+			c0.557-0.004,0.728,0.145,0.694,0.702c-0.049,0.819-0.043,1.646-0.002,2.466c0.026,0.527-0.14,0.68-0.672,0.676
+			c-2.848-0.025-5.696-0.012-8.544-0.012c-2.292,0-4.584-0.019-6.875,0.014c-0.573,0.008-0.691-0.179-0.688-0.715
+			C24.966,20.685,24.955,16.929,24.955,13.173"/>
+		<path d="M139.398,13.201c0-3.776,0.009-7.552-0.011-11.328
+			c-0.003-0.481,0.104-0.645,0.616-0.657c3.351-0.08,6.706-0.359,10.04,0.239c1.652,0.296,3.26,0.724,4.626,1.755
+			c2.007,1.515,2.523,3.642,2.272,5.992c-0.419,3.926-2.565,6.117-6.676,6.916c-1.82,0.354-3.658,0.456-5.504,0.276
+			c-0.502-0.049-0.641,0.093-0.636,0.601c0.026,2.487-0.006,4.976,0.025,7.463c0.007,0.569-0.176,0.715-0.719,0.696
+			c-1.111-0.039-2.225-0.04-3.335,0.001c-0.543,0.02-0.714-0.127-0.71-0.691C139.411,20.708,139.398,16.955,139.398,13.201
+			 M144.136,8.751c0,1.089,0.008,2.178-0.005,3.267c-0.004,0.329,0.039,0.557,0.438,0.583c1.874,0.124,3.737,0.147,5.515-0.592
+			c0.959-0.399,1.594-1.096,1.883-2.107c0.61-2.136-0.218-3.739-2.321-4.468c-1.652-0.573-3.362-0.565-5.079-0.522
+			c-0.375,0.009-0.436,0.192-0.434,0.505C144.142,6.529,144.137,7.64,144.136,8.751"/>
+		<path d="M54.971,20.279c-1.313,0-2.626,0.018-3.939-0.01
+			c-0.429-0.009-0.618,0.133-0.76,0.536c-0.445,1.254-0.955,2.484-1.405,3.736c-0.156,0.434-0.357,0.628-0.854,0.613
+			c-1.334-0.039-2.671-0.04-4.005-0.001c-0.602,0.018-0.596-0.151-0.388-0.626c2.342-5.345,4.666-10.697,6.995-16.047
+			c1.019-2.34,2.047-4.675,3.048-7.022c0.172-0.404,0.374-0.563,0.833-0.555c1.514,0.026,1.506,0.008,2.123,1.413
+			c3.246,7.396,6.493,14.791,9.755,22.18c0.215,0.486,0.249,0.677-0.393,0.657c-1.334-0.041-2.671-0.029-4.005-0.003
+			c-0.426,0.008-0.625-0.134-0.773-0.534c-0.455-1.226-0.976-2.428-1.433-3.654c-0.184-0.494-0.412-0.727-0.995-0.701
+			C57.51,20.318,56.24,20.279,54.971,20.279 M54.964,8.311c-0.194,0.525-0.332,0.894-0.466,1.266c-0.824,2.29-1.646,4.58-2.47,6.87
+			c-0.104,0.288-0.32,0.598,0.274,0.593c1.798-0.015,3.596-0.008,5.394-0.003c0.299,0.001,0.407-0.074,0.28-0.387
+			c-0.175-0.43-0.316-0.874-0.474-1.311C56.677,13.054,55.851,10.768,54.964,8.311"/>
+		<path d="M11.048,1.235c3.427,0,6.855,0.012,10.282-0.013
+			c0.537-0.004,0.687,0.152,0.662,0.673c-0.042,0.843-0.04,1.69,0,2.533c0.023,0.49-0.107,0.643-0.621,0.637
+			c-2.492-0.028-4.985,0.005-7.477-0.026c-0.566-0.007-0.745,0.105-0.743,0.716c0.027,6.224,0.007,12.449,0.031,18.673
+			c0.002,0.606-0.17,0.751-0.747,0.726c-1.089-0.046-2.182-0.046-3.27,0c-0.583,0.024-0.752-0.136-0.75-0.735
+			c0.023-6.157,0.016-12.315,0.012-18.473C8.426,4.905,8.547,5.059,7.553,5.055C5.238,5.047,2.924,5.041,0.609,5.063
+			C0.152,5.067-0.016,4.954,0.006,4.476c0.037-0.821,0.045-1.646-0.001-2.466c-0.034-0.594,0.123-0.797,0.762-0.791
+			C4.193,1.252,7.621,1.235,11.048,1.235"/>
+		<path d="M101.691,1.235c3.403,0,6.806,0.016,10.208-0.015
+			c0.602-0.005,0.768,0.17,0.734,0.75c-0.049,0.841-0.033,1.688-0.004,2.532c0.015,0.432-0.114,0.565-0.56,0.562
+			c-2.491-0.022-4.982,0.008-7.473-0.024c-0.593-0.008-0.775,0.127-0.772,0.752c0.026,6.198,0.007,12.396,0.03,18.593
+			c0.002,0.609-0.149,0.8-0.768,0.771c-1.11-0.052-2.225-0.046-3.335-0.001c-0.567,0.023-0.695-0.165-0.694-0.708
+			c0.019-6.198-0.002-12.396,0.031-18.593c0.004-0.701-0.202-0.827-0.847-0.816c-2.312,0.039-4.626-0.001-6.939,0.028
+			c-0.513,0.007-0.646-0.146-0.624-0.636c0.038-0.842,0.041-1.689,0-2.532c-0.025-0.526,0.139-0.679,0.671-0.676
+			C94.796,1.246,98.244,1.235,101.691,1.235"/>
+		<path d="M62.049,39.176c1.534,0,3.069,0.026,4.602-0.014
+			c0.548-0.014,0.708,0.171,0.645,0.676c-0.03,0.24-0.005,0.488-0.005,0.732c-0.003,1.376-0.647,2.025-2.04,2.043
+			c-0.734,0.009-1.467,0-2.201,0.003c-0.218,0.001-0.453-0.04-0.455,0.313c-0.002,0.352,0.227,0.319,0.449,0.32
+			c0.645,0.002,1.29-0.009,1.934,0.003c1.165,0.022,2.057,0.689,2.275,1.687c0.229,1.045-0.329,2.213-1.29,2.696
+			c-0.422,0.212-0.473-0.223-0.622-0.404c-0.128-0.156-0.546-0.303-0.197-0.631c0.064-0.061,0.131-0.121,0.203-0.172
+			c0.442-0.317,0.798-0.691,0.563-1.28c-0.232-0.581-0.763-0.618-1.291-0.589c-0.658,0.036-1.535-0.286-1.911,0.14
+			c-0.325,0.369-0.098,1.225-0.112,1.865c-0.004,0.2-0.001,0.4-0.001,0.6c0,0.873,0,0.853-0.879,0.829
+			c-0.365-0.01-0.451-0.148-0.444-0.478c0.017-0.777,0.019-1.555-0.003-2.331c-0.006-0.224,0.169-0.642-0.267-0.605
+			c-0.429,0.036-1.013-0.345-1.272,0.329c-0.448,1.162-1.221,2.044-2.262,2.713c-0.237,0.153-0.484,0.266-0.548-0.094
+			c-0.061-0.337-0.805-0.583-0.166-1.019c0.594-0.406,1.123-0.873,1.473-1.512c0.1-0.183,0.259-0.341-0.121-0.482
+			c-1.234-0.459-1.821-1.714-1.466-2.967c0.095-0.334,0.338-0.231,0.535-0.232c1.178-0.01,2.357-0.004,3.535-0.005
+			c0.283,0,0.578,0.071,0.578-0.404c0-0.485-0.31-0.39-0.582-0.391c-1.156-0.004-2.313-0.031-3.468,0.01
+			c-0.595,0.022-0.493-0.34-0.502-0.686c-0.009-0.363-0.066-0.688,0.511-0.676C58.847,39.199,60.448,39.176,62.049,39.176
+			 M64.359,40.514c-0.42,0-0.839,0.003-1.259-0.001c-0.271-0.002-0.518-0.04-0.516,0.383c0.001,0.387,0.182,0.427,0.489,0.418
+			c0.507-0.015,1.016,0.004,1.523-0.007c0.351-0.008,0.706,0.054,1.052-0.055c0.249-0.078,0.352-0.263,0.347-0.502
+			c-0.006-0.321-0.266-0.228-0.444-0.233C65.154,40.506,64.757,40.514,64.359,40.514 M59.669,42.589
+			c-0.443,0-0.886-0.001-1.329,0.001c-0.133,0-0.289-0.006-0.325,0.155c-0.03,0.133,0.042,0.257,0.146,0.352
+			c0.138,0.127,0.306,0.177,0.487,0.178c0.753,0.002,1.507-0.002,2.26,0.003c0.235,0.002,0.368-0.06,0.375-0.333
+			c0.007-0.316-0.162-0.364-0.417-0.359C60.467,42.594,60.067,42.589,59.669,42.589"/>
+		<path d="M93.844,43.019c0,1.505-0.034,2.898,0.016,4.288
+			c0.021,0.588-0.268,0.563-0.678,0.571c-0.435,0.009-0.69-0.021-0.671-0.587c0.046-1.375,0.015-2.753,0.015-4.191
+			c-0.645,0.16-0.829,0.658-0.994,1.148c-0.234,0.693-0.388,1.415-0.766,2.051c-0.169,0.285-0.364,0.56-0.58,0.811
+			c-0.646,0.753-0.852,0.728-1.375-0.101c-0.112-0.178-0.149-0.292,0.041-0.44c0.764-0.594,1.058-1.454,1.303-2.341
+			c0.321-1.165,0.852-2.157,2.144-2.483c0.341-0.086,0.2-0.341,0.221-0.536c0.032-0.301-0.183-0.299-0.393-0.298
+			c-0.712,0.001-1.426-0.034-2.135,0.011c-0.542,0.034-0.557-0.25-0.544-0.648c0.012-0.366-0.054-0.709,0.522-0.671
+			c0.686,0.046,1.379-0.007,2.068,0.018c0.373,0.013,0.492-0.103,0.498-0.485c0.019-1.14,0.037-1.139-1.099-1.14
+			c-0.311,0-0.628-0.036-0.933,0.008c-0.623,0.089-0.805-0.157-0.766-0.763c0.027-0.416,0.103-0.604,0.564-0.571
+			c0.553,0.04,1.113-0.015,1.667,0.017c0.427,0.025,0.634-0.105,0.556-0.551c-0.107-0.611,0.305-0.538,0.689-0.55
+			c0.39-0.012,0.731-0.017,0.63,0.532c-0.09,0.494,0.159,0.595,0.6,0.569c0.576-0.034,1.158,0.018,1.734-0.016
+			c0.572-0.033,0.449,0.356,0.445,0.665c-0.004,0.301,0.148,0.7-0.436,0.666c-0.621-0.036-1.246,0.014-1.868-0.016
+			c-0.384-0.018-0.482,0.114-0.486,0.488c-0.011,1.138-0.028,1.137,1.101,1.137c0.512,0,1.025,0.028,1.534-0.007
+			c0.578-0.04,0.438,0.355,0.443,0.661c0.005,0.314,0.117,0.684-0.452,0.653c-0.732-0.039-1.468-0.011-2.202-0.008
+			c-0.194,0.001-0.437-0.039-0.407,0.276c0.02,0.211-0.133,0.474,0.257,0.57c1.14,0.281,1.708,1.124,2.023,2.182
+			c0.292,0.981,0.591,1.932,1.399,2.67c0.4,0.366-0.241,0.586-0.37,0.889c-0.115,0.269-0.296,0.234-0.522,0.05
+			c-0.925-0.759-1.354-1.794-1.663-2.897C94.799,44.027,94.603,43.424,93.844,43.019"/>
+		<path d="M88.851,41.498c0,1.242-0.01,2.484,0.006,3.725
+			c0.005,0.367-0.101,0.511-0.489,0.5c-0.887-0.025-1.776-0.023-2.664-0.001c-0.361,0.009-0.451-0.132-0.45-0.464
+			c0.009-2.528,0.009-5.056,0-7.584c-0.001-0.33,0.084-0.476,0.448-0.466c0.887,0.023,1.776,0.024,2.664,0
+			c0.386-0.011,0.496,0.129,0.491,0.498C88.841,38.97,88.851,40.234,88.851,41.498 M87.565,41.536c0-0.863-0.016-1.726,0.007-2.588
+			c0.01-0.361-0.127-0.461-0.462-0.441c-0.293,0.018-0.568-0.039-0.563,0.419c0.018,1.681,0.02,3.363-0.001,5.043
+			c-0.006,0.442,0.232,0.419,0.542,0.437c0.377,0.022,0.497-0.105,0.485-0.483C87.547,43.129,87.565,42.332,87.565,41.536"/>
+		<path d="M76.248,42.134c-1.487,0-2.975-0.036-4.46,0.017
+			c-0.63,0.023-0.617-0.29-0.599-0.722c0.016-0.389-0.107-0.769,0.565-0.761c2.995,0.036,5.992,0.036,8.987,0.001
+			c0.745-0.009,0.508,0.456,0.553,0.827c0.055,0.45-0.035,0.669-0.586,0.653C79.223,42.104,77.735,42.134,76.248,42.134"/>
+		<path d="M62.079,38.174c-0.089-0.335,0.075-0.527,0.446-0.686
+			c0.523-0.224,0.708-0.786,0.949-1.245c0.324-0.616,0.769-0.874,1.449-0.807c0.308,0.03,0.622,0.005,0.933,0.005
+			c0.884,0.001,1.014,0.151,0.879,1.003c-0.017,0.107-0.006,0.211-0.127,0.28c-0.119,0.068-0.44-0.079-0.32,0.254
+			c0.095,0.262,0.159,0.596,0.517,0.624c0.798,0.062,0.401,0.661,0.419,1.005c0.026,0.513-0.437,0.321-0.699,0.303
+			c-0.851-0.06-1.262-0.64-1.536-1.37c-0.067-0.179-0.102-0.45-0.315-0.477c-0.272-0.035-0.326,0.268-0.422,0.447
+			c-0.339,0.638-0.783,1.116-1.533,1.261C62.073,38.894,62.076,38.913,62.079,38.174"/>
+		<path d="M59.823,35.441c0.342,0,0.522-0.018,0.697,0.004
+			c0.263,0.033,0.692-0.146,0.719,0.249c0.024,0.346,0.35,0.858-0.272,1.069c-0.191,0.065-0.132,0.209-0.084,0.324
+			c0.092,0.22,0.154,0.492,0.457,0.513c0.844,0.059,0.424,0.7,0.423,1.051c-0.001,0.477-0.467,0.277-0.727,0.25
+			c-0.647-0.066-1.085-0.43-1.352-1.037c-0.127-0.289-0.131-0.774-0.49-0.796c-0.308-0.019-0.389,0.44-0.537,0.699
+			c-0.363,0.636-0.914,0.923-1.61,1.048c-0.344,0.062-0.414-0.033-0.419-0.356c-0.007-0.458-0.027-0.852,0.55-1.025
+			c0.321-0.096,0.472-0.471,0.603-0.769C58.212,35.687,58.886,35.192,59.823,35.441"/>
+	</symbol>
+	<symbol id="icon_cup" viewBox="0 0 32 49">
+		<path d="M31.935,18.232
+			c0.267-1.035-0.322-2.051-1.317-2.27l-0.889-0.196c-0.025-0.014-0.047-0.025-0.067-0.036l-12.175-2.657l-4.085-0.898L12.527,0.095
+			L8.3,0l0.77,11.22l-3.677-0.805c-0.989-0.219-2.006,0.438-2.268,1.476c-0.189,0.713,0.036,1.423,0.522,1.857
+			c-0.006,0.059-0.019,0.109-0.025,0.166c0.025,0.006,0.064,0.017,0.094,0.025L0.052,43.324c-0.017,0.101-0.028,0.194-0.036,0.289
+			l-0.017,0.098h0.017c0,0.763,0.425,1.411,1.095,1.554l16.988,3.704c0.673,0.146,1.367-0.255,1.726-0.937l0.028,0.006l10.844-28.184
+			c0.092-0.104,0.175-0.222,0.256-0.342C31.416,19.25,31.791,18.793,31.935,18.232"/>
+	</symbol>
+	<symbol id="icon_talents" viewBox="0 0 37 41">
+		<path d="M5.838,10.289c1.447,0,2.622-1.184,2.622-2.645
+			c0-1.461-1.175-2.645-2.622-2.645c-1.448,0-2.622,1.184-2.622,2.645C3.215,9.105,4.39,10.289,5.838,10.289"/>
+		<path d="M31.162,10.289c1.448,0,2.622-1.184,2.622-2.645
+			c0-1.461-1.174-2.645-2.622-2.645c-1.447,0-2.622,1.184-2.622,2.645C28.54,9.105,29.715,10.289,31.162,10.289"/>
+		<path d="M5.838,14.168l-1.394-2.435h-2.43v0.003C0.902,11.737,0,12.647,0,13.769
+			v7.923c0,1.122,0.902,2.032,2.014,2.032v1.218v0.001v10.352c0,1.121,0.902,2.031,2.014,2.031c0.8,0,1.485-0.475,1.81-1.156
+			c0.325,0.681,1.009,1.156,1.809,1.156c0.801,0,1.487-0.475,1.811-1.157V11.734H7.231L5.838,14.168z"/>
+		<path d="M34.986,11.737v-0.003h-2.43l-1.394,2.435l-1.393-2.435h-2.105v24.662
+			c0.359,0.559,0.98,0.931,1.69,0.931c0.799,0,1.484-0.474,1.809-1.156c0.325,0.682,1.01,1.156,1.81,1.156
+			c1.112,0,2.014-0.91,2.014-2.031V24.943v-0.001v-1.219c1.112,0,2.014-0.91,2.014-2.032v-7.923
+			C37,12.647,36.098,11.737,34.986,11.737"/>
+		<path d="M23.554,9.077L23.554,9.077l0-0.004h-3.212L18.5,12.291l-1.842-3.217
+			h-3.212v0.004c-1.47,0-2.662,1.202-2.662,2.685v10.473c0,1.483,1.192,2.685,2.662,2.685v6.881v6.513
+			c0,1.483,1.192,2.685,2.661,2.685c1.058,0,1.963-0.627,2.393-1.527c0.429,0.9,1.334,1.527,2.392,1.527
+			c1.47,0,2.662-1.202,2.662-2.685V26.532v-0.001v-1.61h0c1.47,0,2.662-1.202,2.662-2.685V11.763
+			C26.215,10.279,25.024,9.077,23.554,9.077"/>
+		<path d="M18.501,6.991c1.913,0,3.465-1.565,3.465-3.496S20.413,0,18.501,0
+			c-1.914,0-3.466,1.565-3.466,3.496S16.586,6.991,18.501,6.991"/>
+	</symbol>
+
+	<symbol id="icon_time" viewBox="0 0 15 15">
+		<path d="M7.5,0C3.365,0,0,3.365,0,7.5C0,11.636,3.365,15,7.5,15
+			c4.135,0,7.5-3.364,7.5-7.5C15,3.365,11.635,0,7.5,0 M11.408,8.503H7.42c-0.341,0-0.617-0.276-0.617-0.617v-4.67
+			c0-0.341,0.276-0.618,0.617-0.618c0.341,0,0.618,0.276,0.618,0.618v4.053h3.37c0.342,0,0.618,0.276,0.618,0.618
+			C12.026,8.227,11.75,8.503,11.408,8.503"/>
+	</symbol>
+	<symbol id="icon_tel" viewBox="0 0 15 15">
+		<path d="M10.799,5.873c0.264,0.531,0.397,1.096,0.397,1.68
+			c0,0.316,0.264,0.573,0.589,0.574h0.001c0.325,0,0.589-0.256,0.59-0.573c0-0.759-0.173-1.493-0.516-2.18
+			c-0.424-0.853-1.084-1.566-1.907-2.065c-0.8-0.484-1.721-0.747-2.662-0.759C6.965,2.547,6.698,2.8,6.693,3.116
+			C6.689,3.433,6.95,3.693,7.275,3.696C8.79,3.716,10.14,4.55,10.799,5.873"/>
+		<path d="M14.223,4.263c-0.644-1.292-1.645-2.373-2.895-3.126
+			C10.113,0.405,8.716,0.012,7.289,0C7.287,0,7.285,0,7.283,0C6.96,0,6.696,0.253,6.693,0.568C6.691,0.885,6.953,1.144,7.278,1.146
+			c2.527,0.021,4.782,1.406,5.882,3.616c0.439,0.881,0.661,1.82,0.66,2.791c0,0.316,0.264,0.573,0.59,0.574l0,0
+			c0.325,0,0.59-0.256,0.59-0.573C15.001,6.408,14.739,5.301,14.223,4.263"/>
+		<path d="M12.234,10.207c-0.208-0.218-0.504-0.342-0.811-0.342
+			c-0.225,0-0.441,0.064-0.626,0.188l-1.253,0.782c-0.252-0.103-1.104-0.563-3.009-2.548C4.619,6.291,4.212,5.442,4.127,5.195
+			l0.891-1.162C5.356,3.619,5.332,3.017,4.96,2.629L3.007,0.594c-0.22-0.229-0.519-0.355-0.841-0.355
+			c-0.348,0-0.674,0.15-0.894,0.413l-0.544,0.65C0.239,1.862-0.006,2.557,0,3.365c0.005,0.71,0.206,1.514,0.597,2.388
+			c0.656,1.47,1.877,3.175,3.438,4.801c0.821,0.854,2.111,2.076,3.596,3.04C9.067,14.527,10.35,15,11.443,15
+			c0.71,0,1.337-0.201,1.863-0.6l0.702-0.48c0.272-0.187,0.448-0.478,0.482-0.8c0.035-0.321-0.076-0.643-0.303-0.879L12.234,10.207z"
+			/>
+	</symbol>
+	<symbol id="icon_marker" viewBox="0 0 12 16">
+		<path d="M6,0C2.691,0,0,2.497,0,5.565c0,1.458,0.979,3.646,2.909,6.502
+			c1.425,2.108,2.87,3.822,2.885,3.84C5.843,15.966,5.919,16,6,16h0.001c0.08,0,0.157-0.035,0.206-0.094
+			c0.015-0.018,1.459-1.748,2.885-3.865C11.021,9.173,12,6.995,12,5.565C12,2.497,9.309,0,6,0 M6,8.249
+			c-1.595,0-2.894-1.204-2.894-2.684S4.405,2.882,6,2.882c1.596,0,2.894,1.204,2.894,2.684S7.596,8.249,6,8.249"/>
+	</symbol>
+	<symbol id="icon_home" viewBox="0 0 15 14.063">
+		<path d="M14.906,7.27L7.725,0.093c-0.124-0.124-0.325-0.124-0.45,0L0.094,7.27
+			c-0.2,0.2-0.059,0.542,0.225,0.542h1.556v6.25h11.25v-6.25h1.557C14.965,7.813,15.106,7.47,14.906,7.27 M9.375,13.438h-3.75v-3.75
+			h3.75V13.438z"/>
+	</symbol>
+	<symbol id="icon_search" viewBox="0 0 22 22">
+		<path d="M21.559,20.649l-5.222-5.223c1.399-1.609,2.248-3.711,2.248-6.007
+			c0-5.055-4.113-9.162-9.165-9.162c-5.056,0-9.164,4.112-9.164,9.162c0,5.051,4.112,9.162,9.164,9.162
+			c2.296,0,4.399-0.849,6.009-2.248l5.224,5.222c0.123,0.123,0.289,0.189,0.454,0.189c0.159,0,0.326-0.063,0.451-0.189
+			C21.807,21.305,21.807,20.895,21.559,20.649 M1.539,9.419c0-4.344,3.536-7.875,7.877-7.875c4.346,0,7.876,3.534,7.876,7.875
+			c0,4.341-3.53,7.88-7.876,7.88C5.075,17.299,1.539,13.763,1.539,9.419"/>
+		<path d="M21.559,20.649
+			l-5.222-5.223c1.399-1.609,2.248-3.711,2.248-6.007c0-5.055-4.113-9.162-9.165-9.162c-5.056,0-9.164,4.112-9.164,9.162
+			c0,5.051,4.112,9.162,9.164,9.162c2.296,0,4.399-0.849,6.009-2.248l5.224,5.222c0.123,0.123,0.289,0.189,0.454,0.189
+			c0.159,0,0.326-0.063,0.451-0.189C21.807,21.305,21.807,20.895,21.559,20.649z M1.539,9.419c0-4.344,3.536-7.875,7.877-7.875
+			c4.346,0,7.876,3.534,7.876,7.875c0,4.341-3.53,7.88-7.876,7.88C5.075,17.299,1.539,13.763,1.539,9.419z"/>
+	</symbol>
+	<symbol id="icon_drink" viewBox="0 0 14.203 25">
+		<path style="fill:#FFFFFF;" d="M5.287,4.535L3.916,0.053c0,0,0-0.053-0.053-0.053H3.811L2.281,0.475
+			c-0.053,0-0.053,0.053-0.053,0.105l1.213,3.955H5.287z"/>
+		<path style="fill:#FFFFFF;" d="M4.918,9.494c-1.582,0-2.268-0.422-2.426-0.58l1.318,13.818h6.486l1.266-13.238
+			c-0.053-0.053-0.736-0.688-2.479-0.688c-1.107,0-1.687,0.266-2.32,0.424L6.289,7.648H4.443L4.918,9.494
+			C4.971,9.494,4.971,9.494,4.918,9.494z"/>
+		<path style="fill:#FFFFFF;" d="M13.99,5.645c-0.105-0.158-0.316-0.213-0.527-0.213H0.699c-0.211,0-0.369,0.105-0.527,0.213
+			C0.068,5.801-0.039,5.959,0.014,6.17l1.74,18.197C1.807,24.736,2.072,25,2.441,25h9.333c0.369,0,0.633-0.264,0.686-0.633
+			L14.203,6.17C14.15,5.959,14.095,5.801,13.99,5.645z M11.089,23.629H3.02L1.438,6.803h11.287L11.089,23.629z"/>
+	</symbol>
+	<symbol id="icon_store" viewBox="0 0 29.424 25">
+		<path style="fill:#FFFFFF;" d="M24.86,0.49C24.718,0.211,24.368,0,24.087,0H5.127C4.776,0,4.496,0.211,4.285,0.563L0,9.48v1.688
+			c0,0.98,0.772,1.824,1.685,1.754c0.212,0,0.422-0.068,0.633-0.141v11.236C2.318,24.578,2.739,25,3.231,25h22.682
+			c0.492,0,0.914-0.422,0.914-0.982V12.57c0.279,0.211,0.631,0.352,0.98,0.352c0.914,0,1.615-0.771,1.615-1.756v-0.068V9.482
+			L24.86,0.49z M9.832,10.113V9.48l1.194-8.217c0-0.141,0.141-0.209,0.211-0.209h2.177c0.141,0,0.211,0.139,0.211,0.279L12.993,9.48
+			l0,0v0.631v1.055c0,0.982-0.772,1.824-1.685,1.756c-0.914,0-1.615-0.773-1.615-1.756v-1.055h0.139V10.113z M3.231,11.236v-1.123
+			V9.48l3.301-8.217c0.069-0.07,0.141-0.141,0.21-0.141h2.107c0.141,0,0.28,0.141,0.209,0.352L6.601,9.551l0,0v0.633v1.053
+			c0,0.912-0.633,1.686-1.476,1.756C4.074,13.063,3.231,12.219,3.231,11.236z M13.695,22.262c0,0.422-0.281,0.703-0.703,0.703H6.11
+			c-0.352,0-0.702-0.354-0.702-0.703v-5.971c0-0.42,0.281-0.701,0.702-0.701h6.882c0.351,0,0.703,0.352,0.703,0.701V22.262z
+			 M19.593,10.113L19.593,10.113v1.053c0,0.982-0.771,1.826-1.686,1.756c-0.912,0-1.615-0.771-1.615-1.756v-1.123V9.41l-0.561-8.145
+			c0-0.141,0.068-0.281,0.209-0.281h2.248c0.141,0,0.211,0.07,0.211,0.211l1.193,8.287V10.113L19.593,10.113z M23.597,22.965h-3.512
+			v-4.566c0-0.279,0.211-0.49,0.492-0.49h2.598c0.281,0,0.492,0.211,0.492,0.49v4.566H23.597z M26.124,11.236
+			c0,0.912-0.703,1.686-1.615,1.756c-0.912,0-1.686-0.844-1.686-1.756v-1.053V9.551l-2.457-8.076
+			c-0.07-0.141,0.068-0.352,0.209-0.352h2.037c0.07,0,0.211,0.07,0.211,0.141l3.23,8.217v1.756H26.124L26.124,11.236z"/>
+	</symbol>
+	<symbol id="icon_map" viewBox="0 0 16.707 25">
+		<path style="fill:#FFFFFF;" d="M15.58,12.5c0.711-1.244,1.127-2.666,1.127-4.146C16.707,3.732,12.974,0,8.353,0S0,3.732,0,8.354
+			c0,1.539,0.416,2.961,1.125,4.146l6.814,12.264C8.056,24.941,8.175,25,8.353,25s0.355-0.119,0.416-0.236L15.58,12.5z M8.353,5.154
+			c1.777,0,3.199,1.422,3.199,3.199s-1.422,3.199-3.199,3.199s-3.199-1.422-3.199-3.199S6.576,5.154,8.353,5.154z"/>
+	</symbol>
+	<symbol id="icon_top" viewBox="0 0 32.168 25">
+		<rect x="1.625" y="22.969" style="fill:#FFFFFF;" width="30.543" height="2.035"/>
+		<g>
+			<rect x="-2.56" y="7.616" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -3.5747 8.6372)" style="fill:#FFFFFF;" width="22.397" height="2.036"/>
+			<rect x="11.927" y="7.627" transform="matrix(0.7071 0.7071 -0.7071 0.7071 12.8868 -13.8207)" style="fill:#FFFFFF;" width="22.397" height="2.036"/>
+		</g>
+	</symbol>
+</svg>
+
+
+
+<!--customer Js-->
+</body>
+</html>

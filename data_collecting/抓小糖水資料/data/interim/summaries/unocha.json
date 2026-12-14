@@ -1,0 +1,19 @@
+{
+ "slug": "unocha",
+ "brand_name": "烏弄",
+ "homepage": "https://unocha.com.tw/",
+ "menu_items": 44,
+ "stores": 108,
+ "menu_items_with_price": 44,
+ "menu_sources": [
+  "https://unocha.com.tw/drinks.php"
+ ],
+ "store_sources": [
+  "https://unocha.com.tw/store.php"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 3
+ },
+ "ran_at": "2026-12-13T01:31:50+08:00"
+}

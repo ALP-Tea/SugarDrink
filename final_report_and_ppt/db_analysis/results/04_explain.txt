@@ -1,0 +1,160 @@
+=== P0 各表的大小 ===
+       relname       | est_rows | relpages | total_size 
+---------------------+----------+----------+------------
+ store_products      |   176283 |     1136 | 28 MB
+ product_ratings     |    98915 |     1240 | 27 MB
+ user_favorites      |    40186 |      320 | 4872 kB
+ users               |    10198 |      188 | 2488 kB
+ stores              |     3102 |       45 | 1248 kB
+ store_monthly_views |     3102 |       17 | 416 kB
+ product_categories  |     1056 |        6 | 192 kB
+ products            |      814 |        8 | 496 kB
+ districts           |      368 |        3 | 96 kB
+ ip_rate_limits      |      300 |        3 | 88 kB
+ cities              |       22 |        1 | 56 kB
+ brands              |       19 |        1 | 56 kB
+ categories          |        5 |        1 | 56 kB
+
+=== P1 有索引（目前設計）：執行時間中位數（毫秒）與使用的掃描方式 ===
+=== P2 拿掉 10 個自訂索引（交易內 DROP INDEX，量完 ROLLBACK） ===
+--- 沒有自訂索引時，菜單查詢的執行計畫
+                                                                                    QUERY PLAN                                                                                     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate  (cost=2496.45..2543.82 rows=162 width=48) (actual time=2.883..4.080 rows=91 loops=1)
+   Group Key: p.product_id
+   Buffers: shared hit=1247
+   ->  Incremental Sort  (cost=2496.45..2540.17 rows=162 width=22) (actual time=2.878..3.969 rows=1361 loops=1)
+         Sort Key: p.product_id, pr.user_id
+         Presorted Key: p.product_id
+         Full-sort Groups: 27  Sort Method: quicksort  Average Memory: 26kB  Peak Memory: 26kB
+         Pre-sorted Groups: 5  Sort Method: quicksort  Average Memory: 33kB  Peak Memory: 33kB
+         Buffers: shared hit=1247
+         ->  Merge Join  (cost=2496.21..2532.88 rows=162 width=22) (actual time=2.840..2.968 rows=1361 loops=1)
+               Merge Cond: (p.product_id = sp.product_id)
+               Buffers: shared hit=1247
+               ->  Index Only Scan using products_pkey on products p  (cost=0.28..32.48 rows=814 width=8) (actual time=0.008..0.013 rows=101 loops=1)
+                     Heap Fetches: 0
+                     Buffers: shared hit=3
+               ->  Sort  (cost=2495.93..2496.34 rows=162 width=22) (actual time=2.829..2.862 rows=1361 loops=1)
+                     Sort Key: sp.product_id
+                     Sort Method: quicksort  Memory: 104kB
+                     Buffers: shared hit=1244
+                     ->  Hash Right Join  (cost=10.07..2489.99 rows=162 width=22) (actual time=0.031..2.715 rows=1361 loops=1)
+                           Hash Cond: (pr.product_id = sp.product_id)
+                           Buffers: shared hit=1244
+                           ->  Seq Scan on product_ratings pr  (cost=0.00..2476.44 rows=1312 width=26) (actual time=0.008..2.570 rows=1360 loops=1)
+                                 Filter: (store_id = 22)
+                                 Rows Removed by Filter: 97555
+                                 Buffers: shared hit=1240
+                           ->  Hash  (cost=9.38..9.38 rows=55 width=12) (actual time=0.019..0.019 rows=91 loops=1)
+                                 Buckets: 1024  Batches: 1  Memory Usage: 12kB
+                                 Buffers: shared hit=4
+                                 ->  Index Only Scan using store_products_pkey on store_products sp  (cost=0.42..9.38 rows=55 width=12) (actual time=0.008..0.012 rows=91 loops=1)
+                                       Index Cond: (store_id = 22)
+                                       Heap Fetches: 0
+                                       Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=6
+ Planning Time: 0.170 ms
+ Execution Time: 4.123 ms
+
+ custom_indexes_after_rollback 
+-------------------------------
+                            10
+
+=== P3 比較表：有索引 vs 沒有自訂索引 ===
+ id |                    label                     | with_idx_ms | without_idx_ms | times_slower 
+----+----------------------------------------------+-------------+----------------+--------------
+ B1 | 搜尋：台北市＋品名含「珍珠」                 |       0.642 |          0.637 |          1.0
+ B2 | 搜尋：分類「純茶」＋品名含「烏龍」           |       1.072 |          0.483 |          0.5
+ B3 | 店家菜單：新長春店（評分最多，1,360 則）     |       1.796 |          4.203 |          2.3
+ B4 | 本月熱門飲品 Top 5（加權評分）               |       6.236 |         15.526 |          2.5
+ B5 | 本月熱門店家 Top 5（瀏覽數）                 |       0.011 |          0.661 |         60.1
+ B6 | 評論歷史：demo_user_1                        |       0.102 |          0.099 |          1.0
+ B7 | 縣市與行政區選單（/stores/regions）          |       0.555 |          1.979 |          3.6
+ B8 | 店主名下店家：demo_owner_1（目前前端未使用） |       0.003 |          0.078 |         26.0
+
+--- 有索引時的掃描方式
+ id |                                                                                                    plan                                                                                                     
+----+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ B1 | Index Only Scan store_products(idx_store_products_store_cover) + Index Scan products(products_pkey) + Index Scan stores(stores_pkey)
+ B2 | Index Only Scan product_categories(idx_product_categories_cat_prod) + Index Only Scan store_products(idx_store_products_prod_store) + Index Scan stores(stores_pkey) + Seq Scan products
+ B3 | Index Only Scan product_categories(product_categories_pkey) + Index Only Scan store_products(idx_store_products_store_cover) + Index Scan product_ratings(idx_ratings_store_prod_score) + Seq Scan products
+ B4 | Bitmap Heap Scan product_ratings + Bitmap Index Scan(idx_ratings_updated_prod_score) + Seq Scan products
+ B5 | Index Only Scan store_monthly_views(idx_monthly_views_rank) + Index Scan stores(stores_pkey)
+ B6 | Bitmap Heap Scan product_ratings + Bitmap Index Scan(product_ratings_pkey) + Seq Scan products
+ B7 | Index Only Scan stores(idx_stores_loc_cover)
+ B8 | Index Scan stores(idx_stores_owner)
+
+--- 沒有自訂索引時的掃描方式
+ id |                                                                                        plan                                                                                        
+----+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ B1 | Index Scan products(products_pkey) + Index Scan store_products(store_products_pkey) + Index Scan stores(stores_pkey)
+ B2 | Index Only Scan product_categories(product_categories_pkey) + Index Scan products(products_pkey) + Index Scan store_products(store_products_pkey) + Index Scan stores(stores_pkey)
+ B3 | Index Scan store_products(store_products_pkey) + Seq Scan product_categories + Seq Scan product_ratings + Seq Scan products
+ B4 | Seq Scan product_ratings + Seq Scan products
+ B5 | Seq Scan store_monthly_views + Seq Scan stores
+ B6 | Bitmap Heap Scan product_ratings + Bitmap Index Scan(product_ratings_pkey) + Seq Scan products
+ B7 | Seq Scan stores
+ B8 | Seq Scan stores
+
+=== P4 有索引時，菜單查詢的執行計畫（新長春店 store 22） ===
+                                                                                 QUERY PLAN                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate  (cost=673.89..677.94 rows=162 width=48) (actual time=1.638..1.780 rows=91 loops=1)
+   Group Key: p.product_id
+   Buffers: shared hit=1616
+   ->  Sort  (cost=673.89..674.30 rows=162 width=22) (actual time=1.631..1.667 rows=1361 loops=1)
+         Sort Key: p.product_id, pr.user_id
+         Sort Method: quicksort  Memory: 104kB
+         Buffers: shared hit=1616
+         ->  Nested Loop Left Join  (cost=10.50..667.95 rows=162 width=22) (actual time=0.073..0.698 rows=1361 loops=1)
+               Buffers: shared hit=1616
+               ->  Hash Join  (cost=10.07..28.36 rows=55 width=20) (actual time=0.064..0.122 rows=91 loops=1)
+                     Hash Cond: (p.product_id = sp.product_id)
+                     Buffers: shared hit=12
+                     ->  Seq Scan on products p  (cost=0.00..16.14 rows=814 width=8) (actual time=0.004..0.027 rows=814 loops=1)
+                           Buffers: shared hit=8
+                     ->  Hash  (cost=9.38..9.38 rows=55 width=12) (actual time=0.053..0.053 rows=91 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 12kB
+                           Buffers: shared hit=4
+                           ->  Index Only Scan using store_products_pkey on store_products sp  (cost=0.42..9.38 rows=55 width=12) (actual time=0.042..0.046 rows=91 loops=1)
+                                 Index Cond: (store_id = 22)
+                                 Heap Fetches: 0
+                                 Buffers: shared hit=4
+               ->  Memoize  (cost=0.43..12.03 rows=2 width=26) (actual time=0.001..0.005 rows=15 loops=91)
+                     Cache Key: sp.product_id
+                     Cache Mode: logical
+                     Hits: 0  Misses: 91  Evictions: 0  Overflows: 0  Memory Usage: 89kB
+                     Buffers: shared hit=1604
+                     ->  Index Scan using idx_ratings_store_prod_score on product_ratings pr  (cost=0.42..12.02 rows=2 width=26) (actual time=0.001..0.004 rows=15 loops=91)
+                           Index Cond: ((store_id = 22) AND (product_id = sp.product_id))
+                           Buffers: shared hit=1604
+ Planning:
+   Buffers: shared hit=128
+ Planning Time: 2.748 ms
+ Execution Time: 1.837 ms
+
+=== R1 菜單查詢改寫：先在子查詢彙總評分並排除已刪除評分（新長春店 store 22） ===
+--- 兩種寫法結果不同的品項（原寫法把已刪除的評分也算進平均與則數）
+ product_id |  product_name  | old_avg | new_avg | old_count | new_count 
+------------+----------------+---------+---------+-----------+-----------
+         99 | 益生菌纖維綠茶 |     7.4 |     7.9 |         8 |         7
+         14 | 特級奶綠       |     6.9 |     7.2 |         7 |         5
+         43 | 蜂蜜烏龍       |     7.6 |     7.3 |         5 |         4
+         54 | 甘蔗金桔       |     7.3 |     7.6 |         6 |         5
+         47 | 蜜茶           |     7.3 |     7.1 |         9 |         8
+         52 | 紅心芭樂檸檬   |     7.0 |     6.8 |         7 |         6
+          6 | 特選普洱       |     8.5 |     8.4 |        13 |        12
+          8 | 相思紅豆奶茶   |     7.6 |     7.5 |        14 |        13
+
+ menu_items | items_differ 
+------------+--------------
+         91 |           24
+
+--- 執行時間（中位數，毫秒）
+ version | median_ms | min_ms | max_ms 
+---------+-----------+--------+--------
+ old     |     1.810 |  1.797 |  1.826
+ new     |     0.580 |  0.566 |  0.586
+

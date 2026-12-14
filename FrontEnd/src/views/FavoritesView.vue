@@ -20,6 +20,9 @@
         <template #default="{ row }">
           <span v-if="row.sell_price !== undefined">${{ row.sell_price }}</span>
           <span v-else>-</span>
+          <el-tag v-if="row.is_available === false" size="small" type="info" style="margin-left: 6px">
+            已下架
+          </el-tag>
         </template>
       </el-table-column>
       <el-table-column label="操作" width="220">

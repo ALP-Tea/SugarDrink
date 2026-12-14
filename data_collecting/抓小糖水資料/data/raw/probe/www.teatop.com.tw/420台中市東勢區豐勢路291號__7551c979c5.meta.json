@@ -1,0 +1,15 @@
+{
+ "url": "https://www.teatop.com.tw/420台中市東勢區豐勢路291號",
+ "final_url": "https://www.teatop.com.tw/420%e5%8f%b0%e4%b8%ad%e5%b8%82%e6%9d%b1%e5%8b%a2%e5%8d%80%e8%b1%90%e5%8b%a2%e8%b7%af291%e8%99%9f/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 404,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 56366,
+ "body_file": "420台中市東勢區豐勢路291號__7551c979c5.html",
+ "error": "",
+ "elapsed_s": 0.06,
+ "fetched_at": "2026-12-13T00:44:50+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

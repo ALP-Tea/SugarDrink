@@ -14,6 +14,9 @@ def search_stores(
     stores = store_repo.search_stores(conn, city, district, category, product_name)
     return {"count": len(stores), "stores": stores}
 
+def get_regions(conn: psycopg.Connection) -> dict:
+    return {"regions": store_repo.get_regions(conn)}
+
 def get_monthly_top5(conn: psycopg.Connection) -> dict:
     taipei_tz = timezone(timedelta(hours=8))
     current_ym = datetime.now(taipei_tz).strftime("%Y-%m")

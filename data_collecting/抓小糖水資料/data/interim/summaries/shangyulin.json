@@ -1,0 +1,34 @@
+{
+ "slug": "shangyulin",
+ "brand_name": "上宇林",
+ "homepage": "https://www.shangyulin.com.tw/",
+ "menu_items": 19,
+ "stores": 52,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.shangyulin.com.tw/product.php",
+  "https://www.shangyulin.com.tw/product.php?main=2",
+  "https://www.shangyulin.com.tw/product.php?main=3",
+  "https://www.shangyulin.com.tw/product.php?main=4",
+  "https://www.shangyulin.com.tw/product.php?main=5",
+  "https://www.shangyulin.com.tw/product.php?main=6",
+  "https://www.shangyulin.com.tw/product.php?main=7",
+  "https://www.shangyulin.com.tw/product.php?main=11",
+  "https://www.shangyulin.com.tw/product.php?page=2"
+ ],
+ "store_sources": [
+  "https://www.shangyulin.com.tw/location.php",
+  "https://www.shangyulin.com.tw/location.php?&page=2",
+  "https://www.shangyulin.com.tw/location.php?&page=3",
+  "https://www.shangyulin.com.tw/location.php?&page=4",
+  "https://www.shangyulin.com.tw/location.php?&page=5",
+  "https://www.shangyulin.com.tw/location.php?&page=6"
+ ],
+ "issues": [
+  "menu: prices not in text (線上菜單 about.php is JPG; product pages show hidden '0' placeholders) -> names only"
+ ],
+ "requests": {
+  "cache_hit": 17
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

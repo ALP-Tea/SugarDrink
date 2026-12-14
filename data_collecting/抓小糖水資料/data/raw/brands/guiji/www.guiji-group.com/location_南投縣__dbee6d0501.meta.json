@@ -1,0 +1,15 @@
+{
+ "url": "https://www.guiji-group.com/location/南投縣",
+ "final_url": "https://www.guiji-group.com/location/%E5%8D%97%E6%8A%95%E7%B8%A3",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 60952,
+ "body_file": "location_南投縣__dbee6d0501.html",
+ "error": "",
+ "elapsed_s": 0.1,
+ "fetched_at": "2026-12-13T01:08:28+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,215 @@
+=== U1a search_stores(city=台北市, product_name=珍珠) ===
+ store_id | owner_id | brand_name | store_name | city_name | district_name | operating_status 
+----------+----------+------------+------------+-----------+---------------+------------------
+        9 | fiftylan | 50嵐       | 公館店     | 台北市    | 中正區        | OPEN
+(1 row)
+
+=== U1b search_stores(category=純茶, product_name=烏龍) ===
+ store_id | owner_id | brand_name |         store_name         | city_name | district_name | operating_status 
+----------+----------+------------+----------------------------+-----------+---------------+------------------
+        4 | tofu     | 鶴茶樓     | 鶴頂紅茶商店（新店七張店） | 新北市    | 新店區        | OPEN
+        8 | onemuday | 一沐日     | 公館羅斯福店               | 台北市    | 中正區        | OPEN
+        9 | fiftylan | 50嵐       | 公館店                     | 台北市    | 中正區        | OPEN
+(3 rows)
+
+=== U2 get_store_menu_and_track_view(store_id=4) ===
+ store_id | owner_id | brand_name |         store_name         | city_name | district_name | operating_status 
+----------+----------+------------+----------------------------+-----------+---------------+------------------
+        4 | tofu     | 鶴茶樓     | 鶴頂紅茶商店（新店七張店） | 新北市    | 新店區        | OPEN
+(1 row)
+
+--- view_count before
+ store_id | year_month | view_count 
+----------+------------+------------
+        4 | 2026-12    |        137
+(1 row)
+
+ increment_store_view 
+----------------------
+ 
+(1 row)
+
+--- view_count after
+ store_id | year_month | view_count 
+----------+------------+------------
+        4 | 2026-12    |        138
+(1 row)
+
+--- menu
+ product_id |     product_name      | sell_price | is_available | categories | avg_rating | rating_count 
+------------+-----------------------+------------+--------------+------------+------------+--------------
+          1 | 白鶴烏龍              |         35 | t            | {純茶}     |        7.5 |            6
+          2 | 黑鶴烏龍              |         35 | t            | {純茶}     |        7.0 |            1
+          3 | 紅鶴烏龍              |         40 | t            | {純茶}     |            |            0
+          4 | 蘭香綠茶              |         30 | t            | {純茶}     |            |            0
+          5 | 金萱青茶              |         35 | t            | {純茶}     |            |            0
+          6 | 鶴頂紅茶              |         35 | t            | {純茶}     |            |            0
+          7 | 藝伎紅茶              |         40 | t            | {純茶}     |            |            0
+          8 | 883蕎麥茶王           |         40 | t            | {純茶}     |            |            0
+          9 | 多多蘭香綠茶          |         55 | t            | {調飲}     |            |            0
+         10 | 多多白鶴烏龍          |         60 | t            | {調飲}     |            |            0
+         11 | 多多藝伎紅茶          |         65 | t            | {調飲}     |            |            0
+         12 | 貴妃烏龍奶蓋 綠茶     |         55 | t            | {調飲}     |            |            0
+         13 | 貴妃烏龍奶蓋 白鶴烏龍 |         60 | t            | {調飲}     |            |            0
+         14 | 貴妃烏龍奶蓋 金萱青茶 |         60 | t            | {調飲}     |            |            0
+         15 | 復古奶茶              |         55 | t            | {奶類}     |            |            0
+         16 | 黑鶴烏龍奶茶          |         55 | t            | {奶類}     |            |            0
+         17 | 白鶴那堤              |         65 | t            | {奶類}     |            |            0
+         18 | 黑鶴那堤              |         65 | t            | {奶類}     |            |            0
+         19 | 紅鶴那堤              |         70 | t            | {奶類}     |            |            0
+         20 | 鶴頂那堤              |         65 | t            | {奶類}     |            |            0
+         21 | 綺夢那堤              |         70 | t            | {奶類}     |            |            0
+         22 | 藝伎那堤              |         70 | t            | {奶類}     |            |            0
+         23 | 蕎麥那堤              |         70 | t            | {奶類}     |            |            0
+         24 | 黑鶴燕麥奶            |         80 | t            | {奶類}     |            |            0
+         25 | 蘋果鶴頂紅茶          |         65 | t            | {果茶}     |            |            0
+         26 | 柳丁蘭香綠茶          |         75 | t            | {果茶}     |            |            0
+         27 | 蜜桃白鶴烏龍          |         75 | t            | {果茶}     |            |            0
+         28 | 荔枝白鶴烏龍          |         75 | t            | {果茶}     |            |            0
+         29 | 葡萄鶴頂紅茶          |         80 | t            | {果茶}     |            |            0
+         30 | 珍珠 奶茶             |         65 | t            | {純茶}     |            |            0
+         31 | 珍珠 綺夢那堤         |         80 | t            | {純茶}     |            |            0
+         32 | 功夫烏龍茶丸 烏龍奶茶 |         70 | t            | {純茶}     |        7.8 |            6
+         33 | 功夫烏龍茶丸 黑鶴那堤 |         80 | t            | {純茶}     |            |            0
+         34 | 貴妃烏龍粉粿 奶茶     |         70 | t            | {純茶}     |            |            0
+         35 | 貴妃烏龍凍 紅鶴烏龍   |         50 | t            | {純茶}     |            |            0
+         36 | 杏仁凍 白鶴烏龍       |         50 | t            | {純茶}     |            |            0
+         37 | 蕎麥粉粿 蕎麥茶       |         55 | t            | {純茶}     |        7.5 |            6
+         38 | 鶴記鴛鴦凍 奶茶       |         75 | t            | {純茶}     |            |            0
+         39 | 鶴記芝麻糊凍 鶴頂那堤 |         85 | t            | {純茶}     |            |            0
+(39 rows)
+
+=== U3 upsert_rating(user=15, store=4, product=1) ===
+--- 第一次評分：沒有舊紀錄，走 INSERT
+ user_id | store_id | product_id | score |          updated_at           |      comment       | is_edited | is_deleted 
+---------+----------+------------+-------+-------------------------------+--------------------+-----------+------------
+ 15      |        4 |          1 |     9 | 2026-12-14 00:58:47.733738+08 | 茶香很足，甜度剛好 | f         | f
+(1 row)
+
+--- 第二次評分：主鍵衝突，走 DO UPDATE，is_edited 變成 true
+ user_id | store_id | product_id | score |          updated_at           |     comment      | is_edited | is_deleted 
+---------+----------+------------+-------+-------------------------------+------------------+-----------+------------
+ 15      |        4 |          1 |     7 | 2026-12-14 00:58:47.733738+08 | 第二次喝覺得偏苦 | t         | f
+(1 row)
+
+--- 評分 50嵐公館店（store 9）沒有賣的白鶴烏龍（product 1）：複合外鍵擋下
+ERROR 23503 insert or update on table "product_ratings" violates foreign key constraint "product_ratings_store_id_product_id_fkey"
+=== U4 soft_delete_rating(user=10, store=4, product=1) ===
+--- 第一次刪除：is_deleted 變 true
+ user_id | store_id | product_id | score |          updated_at           | comment | is_edited | is_deleted 
+---------+----------+------------+-------+-------------------------------+---------+-----------+------------
+ 10      |        4 |          1 |     8 | 2026-12-14 00:58:47.736162+08 |         | t         | t
+(1 row)
+
+--- 再刪一次：0 列，API 回 404
+ user_id | store_id | product_id | score | updated_at | comment | is_edited | is_deleted 
+---------+----------+------------+-------+------------+---------+-----------+------------
+(0 rows)
+
+--- 刪除後重新評分：沿用同一列，is_edited 回到 false
+ user_id | store_id | product_id | score |          updated_at           | comment | is_edited | is_deleted 
+---------+----------+------------+-------+-------------------------------+---------+-----------+------------
+ 10      |        4 |          1 |     6 | 2026-12-14 00:58:47.736162+08 |         | f         | f
+(1 row)
+
+=== U5 toggle_favorite(user=10, store=4, product=1) ===
+--- 第一次按：DELETE 回傳 0 列，改做 INSERT
+ product_id 
+------------
+(0 rows)
+
+--- 第二次按：DELETE 回傳 1 列，代表取消收藏
+ product_id 
+------------
+          1
+(1 row)
+
+--- list_user_favorites(user=15)
+ store_id | brand_name |         store_name         | city_name | district_name | product_id | product_name | sell_price | is_available |          created_at           
+----------+------------+----------------------------+-----------+---------------+------------+--------------+------------+--------------+-------------------------------
+        4 | 鶴茶樓     | 鶴頂紅茶商店（新店七張店） | 新北市    | 新店區        |          3 | 紅鶴烏龍     |         40 | t            | 2026-12-10 00:53:12.648875+08
+        4 | 鶴茶樓     | 鶴頂紅茶商店（新店七張店） | 新北市    | 新店區        |          2 | 黑鶴烏龍     |         35 | t            | 2026-12-10 00:53:12.154067+08
+        4 | 鶴茶樓     | 鶴頂紅茶商店（新店七張店） | 新北市    | 新店區        |          1 | 白鶴烏龍     |         35 | t            | 2026-12-10 00:53:11.244137+08
+(3 rows)
+
+=== U6a list_user_ratings(user=13) ===
+ store_id | product_id | brand_name |     product_name      | score | comment | is_edited |          updated_at           
+----------+------------+------------+-----------------------+-------+---------+-----------+-------------------------------
+        4 |         37 | 鶴茶樓     | 蕎麥粉粿 蕎麥茶       |    10 |         | f         | 2026-12-10 00:49:59.522863+08
+        4 |         32 | 鶴茶樓     | 功夫烏龍茶丸 烏龍奶茶 |    10 |         | f         | 2026-12-10 00:49:56.339274+08
+        4 |          1 | 鶴茶樓     | 白鶴烏龍              |     8 |         | f         | 2026-12-10 00:46:45.339662+08
+(3 rows)
+
+=== U6b list_user_ratings(user=13, only_with_comment=true, store_id=4) ===
+ store_id | product_id | brand_name | product_name | score | comment | is_edited | updated_at 
+----------+------------+------------+--------------+-------+---------+-----------+------------
+(0 rows)
+
+=== U7 get_monthly_top5_drinks(min_ratings=5, tanh_k=0.35) ===
+ product_id | brand_name |     product_name      | rating_count | balanced_avg | weighted_score 
+------------+------------+-----------------------+--------------+--------------+----------------
+         32 | 鶴茶樓     | 功夫烏龍茶丸 烏龍奶茶 |            6 |         7.87 |          7.783
+          1 | 鶴茶樓     | 白鶴烏龍              |            6 |         7.67 |          7.675
+         37 | 鶴茶樓     | 蕎麥粉粿 蕎麥茶       |            6 |         7.52 |          7.590
+(3 rows)
+
+=== O1 add_product_to_store(store=9, owner=fiftylan, 冬瓜檸檬青, 50 元, [調飲]) ===
+--- _assert_store_owner：owner_id 必須等於 JWT 裡的 fiftylan
+ store_id | owner_id | brand_name | store_name | city_name | district_name | operating_status 
+----------+----------+------------+------------+-----------+---------------+------------------
+        9 | fiftylan | 50嵐       | 公館店     | 台北市    | 中正區        | OPEN
+(1 row)
+
+--- upsert_brand_product：品牌層級新增商品
+product_id = 160
+--- attach_categories
+--- upsert_store_product：分店層級上架
+ store_id | product_id | sell_price | is_available 
+----------+------------+------------+--------------
+        9 |        160 |         50 | t
+(1 row)
+
+--- 同品牌已有的品名：回傳既有 product_id，不會產生重複商品，也不改品牌定價
+ product_id 
+------------
+        125
+(1 row)
+
+ product_id | brand_name | product_name | default_price 
+------------+------------+--------------+---------------
+        125 | 50嵐       | 珍珠奶茶     |            60
+(1 row)
+
+=== O1-fail 分類不在五類內：CHECK 擋下，整個請求的交易回滾，前面新增的商品也不會留下 ===
+ERROR 23514 new row for relation "categories" violates check constraint "chk_fixed_categories"
+ left_behind 
+-------------
+           0
+(1 row)
+
+=== O2 update_store_product(store=9, product=125 珍珠奶茶) ===
+--- 改價：sell_price 60 → 65
+ store_id | product_id | sell_price | is_available 
+----------+------------+------------+--------------
+        9 |        125 |         65 | t
+(1 row)
+
+--- 下架：is_available → false
+ store_id | product_id | sell_price | is_available 
+----------+------------+------------+--------------
+        9 |        125 |         65 | f
+(1 row)
+
+--- 下架後，以「珍珠奶茶」搜尋台北市店家
+ store_id | owner_id | brand_name | store_name | city_name | district_name | operating_status 
+----------+----------+------------+------------+-----------+---------------+------------------
+(0 rows)
+
+--- 負數價格：CHECK (sell_price >= 0) 擋下
+ERROR 23514 new row for relation "store_products" violates check constraint "store_products_sell_price_check"
+--- 回滾後的狀態
+ store_id | product_id | sell_price | is_available 
+----------+------------+------------+--------------
+        9 |        125 |         60 | t
+(1 row)
+

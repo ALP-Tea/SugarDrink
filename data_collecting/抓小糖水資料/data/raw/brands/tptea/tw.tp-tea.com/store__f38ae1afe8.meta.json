@@ -1,0 +1,18 @@
+{
+ "url": "https://tw.tp-tea.com/store/",
+ "final_url": "https://tw.tp-tea.com/store/?index_m_id=1&city=%E6%96%B0%E7%AB%B9%E5%B8%82",
+ "method": "GET",
+ "params": {
+  "index_m_id": "1",
+  "city": "新竹市"
+ },
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 35704,
+ "body_file": "store__f38ae1afe8.html",
+ "error": "",
+ "elapsed_s": 0.14,
+ "fetched_at": "2026-12-13T01:16:13+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

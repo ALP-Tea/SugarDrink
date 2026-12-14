@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <title>關於我們｜迷客夏milksha</title>
+<meta charset="UTF-8">
+<link rel="icon" href="./images/favicon.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SEO 與追蹤碼 -->
+<!-- 手機加到主畫面的圖示（同原網站 head.php） -->
+<link rel="apple-touch-icon-precomposed" sizes="64x64" href="./image/app/64x64.png">
+<link rel="apple-touch-icon-precomposed" sizes="48x48" href="./image/app/48x48.png">
+<link rel="apple-touch-icon-precomposed" sizes="32x32" href="./image/app/32x32.png">
+<link rel="apple-touch-icon-precomposed" sizes="16x16" href="./image/app/16x16.png">
+<meta name="description" content="純淨、天然，最好喝的珍珠奶茶。台灣首創使用純鮮奶的奶茶。">
+<meta name="keywords" content="珍珠奶茶,手搖飲">
+<!-- 分享預覽（Open Graph）：標題、說明同上，縮圖 images/share-image.jpg（1200×630） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="迷客夏milksha">
+<meta property="og:title" content="關於我們｜迷客夏milksha">
+<meta property="og:description" content="純淨、天然，最好喝的珍珠奶茶。台灣首創使用純鮮奶的奶茶。">
+<meta property="og:url" content="https://www.milksha.com/about.php">
+<meta property="og:image" content="https://www.milksha.com/images/share-image.jpg?v=1793093515">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KG97P5JH');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KG97P5JH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1090749326375999');
+fbq('init', '775710580871834');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1090749326375999&ev=PageView&noscript=1"><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=775710580871834&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel Code -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11188445855"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-11188445855');
+  gtag('config', 'G-LYB789B4ZN');
+</script>
+<!-- End SEO 與追蹤碼 -->
+<!-- 首屏第一張照片提早下載（照片出來前不會先看到底色）；直式螢幕下載直式裁切版 -->
+<link rel="preload" as="image" href="./images/is1-banner-1.jpg?v=1793093512" media="not ((max-width: 1024px) and (orientation: portrait))" fetchpriority="high">
+<link rel="preload" as="image" href="./images/is1-banner-1-sp.jpg?v=1793093512" media="(max-width: 1024px) and (orientation: portrait)" fetchpriority="high">
+
+<script>
+// 有開場動態的元素在動畫接手前先隱藏（樣式見 sass/style.scss 的 .js-anim），避免載入時閃一下。
+// 使用者設定「減少動態」時不做動畫，所以不隱藏；動畫函式庫沒載入成功時也要還原，內容才看得到。
+(function (root) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.classList.add('js-anim');
+    // 首頁開場 loading 已經看過（localStorage）：在畫面畫出任何內容前就標記，loading 層從一開始就不顯示，不會閃一下
+    try { if (localStorage.getItem('milksha-loader-seen') === '1') root.classList.add('loader-seen'); } catch (error) {}
+    window.addEventListener('load', function () {
+        if (!window.gsap || !window.ScrollTrigger) root.classList.remove('js-anim');
+    });
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/splidejs/4.1.4/css/splide-core.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="./stylesheets/style.css?v=1794380296">
+</head>
+<body class="bg-green">
+    <script>
+    // 網址帶錨點進站（#ingredients、#ingredients-milk…）：在任何內容畫出來之前先把頁面藏起來，
+    // 等 AboutTabs 換好分頁、捲到定位後才淡入顯示，不會先看到首屏再跳過去（樣式見 sass/style.scss 的 .about-jump；保險：3 秒後一定顯示）
+    if (location.hash.length > 1) {
+        document.documentElement.classList.add('about-jump');
+        setTimeout(() => document.documentElement.classList.remove('about-jump'), 3000);
+    }
+    </script>
+        <header class="absolute inset-x-0 top-0 z-30">
+    <a href="index.php" class="absolute vw-left-[54.25] vw-top-[37.5] block vw-w-[214] lg:left-[15px] lg:top-[20px] lg:w-[109.4px]" aria-label="milksha 迷客夏 首頁" data-site-logo>
+        <img src="./images/topmenu-logo.svg" alt="" class="block h-auto w-full" width="214" height="51">
+    </a>
+</header>
+
+<button type="button" class="group fixed vw-left-[1814.2] vw-top-[27.8] z-70 block vw-h-[68.3] vw-w-[68.9] lg:left-auto lg:right-[14.7px] lg:top-[12.5px] lg:h-[42px] lg:w-[38.6px] cursor-pointer border-0 bg-transparent p-0 text-white" aria-expanded="false" aria-controls="site-menu" aria-label="開啟選單" data-menu-toggle>
+    <!-- 圖形比 viewBox 略大，overflow-visible 才不會被切到 -->
+    <svg class="absolute inset-0 block h-full w-full overflow-visible transition-transform duration-[600ms] ease-[cubic-bezier(.3,1.5,.5,1)] group-hover:-rotate-[14deg] group-hover:scale-[1.06] group-aria-expanded:rotate-0 group-aria-expanded:scale-0" viewBox="1814.2 27.8 68.9 68.3" fill="currentColor" aria-hidden="true"><path d="M 1814.230469 52.449219 C 1810.804688 67.097656 1818.589844 88.601562 1832.929688 96.082031 C 1846.332031 103.25 1857.859375 97.636719 1862.84375 88.289062 C 1867.210938 80.1875 1867.210938 75.824219 1868.765625 71.460938 C 1870.324219 66.785156 1873.445312 62.734375 1877.492188 59.304688 C 1880.921875 56.191406 1883.101562 52.726562 1883.101562 47.464844 C 1883.101562 42.199219 1878.6875 30.535156 1862.683594 27.84375 C 1843.054688 24.539062 1827.945312 33.753906 1827.945312 33.753906 C 1823.578125 36.558594 1816.722656 42.789062 1814.230469 52.449219 "/></svg>
+    <span class="absolute inset-0" aria-hidden="true">
+        <!-- 手機：兩條線展開後移到右上角交叉成「×」（設計稿 × 的中心在按鈕右上）。
+             線高 1px、位置加上按鈕的 12.5px 後剛好落在整數像素上，高解析度螢幕上兩條線才會一樣粗 -->
+        <i class="absolute vw-left-[18.2] vw-top-[30] vw-h-[2] vw-w-[31.7] -translate-y-1/2 rounded-full bg-green-900 transition-all duration-[450ms] group-aria-expanded:vw-top-[35.45] group-aria-expanded:rotate-45 group-aria-expanded:bg-white lg:left-[11px] lg:top-[17.5px] lg:h-px lg:w-[18px] lg:translate-y-0 lg:group-aria-expanded:left-[19.4px] lg:group-aria-expanded:top-[15px] lg:group-aria-expanded:h-[2px] lg:group-aria-expanded:w-[21.3px]"></i>
+        <i class="absolute vw-left-[18.2] vw-top-[40.8] vw-h-[2] vw-w-[19.5] -translate-y-1/2 rounded-full bg-green-900 transition-all duration-[450ms] group-hover:vw-w-[31.7] group-aria-expanded:vw-top-[35.45] group-aria-expanded:vw-w-[31.7] group-aria-expanded:-rotate-45 group-aria-expanded:bg-white lg:left-[11px] lg:top-[23.5px] lg:h-px lg:w-[11.5px] lg:translate-y-0 lg:group-hover:w-[18px] lg:group-aria-expanded:left-[19.4px] lg:group-aria-expanded:top-[15px] lg:group-aria-expanded:h-[2px] lg:group-aria-expanded:w-[21.3px]"></i>
+    </span>
+</button>
+
+<div id="site-menu" class="invisible fixed inset-0 z-60" role="dialog" aria-modal="true" aria-label="主選單" data-menu-panel>
+    <!-- 左側：背景輕微模糊並覆上 33% 白（依設計稿仍看得出畫面內容） -->
+    <div class="absolute inset-0 bg-white/[.33] backdrop-blur-[calc(10/19.2*1vw)]" data-menu-backdrop></div>
+
+    <!-- 右側：綠色選單面板 -->
+    <div class="absolute right-0 top-0 h-full vw-w-[827] overflow-hidden bg-green text-white-100 lg:flex lg:w-full lg:flex-col lg:overflow-y-auto lg:overflow-x-hidden" data-menu-sheet>
+        <img src="./images/menu-brush.svg" alt="" class="pointer-events-none absolute inset-0 img-cover object-center lg:hidden" aria-hidden="true">
+        <!-- 手機與平板：整頁綠色面板，筆刷改用手機稿的構圖；Logo、選單、社群、版權依序排列（不用絕對定位，子選單展開時把下方往下推，內容超過螢幕高度時可捲動） -->
+        <img src="./images/menu-brush-sp.svg" alt="" class="pointer-events-none absolute left-0 top-0 hidden h-full min-h-[752px] w-full object-cover object-center lg:block" loading="lazy" aria-hidden="true">
+
+        <a href="index.php" class="absolute vw-left-[111.3] vw-top-[75] block vw-w-[209.7] text-white-100 lg:relative lg:inset-auto lg:mx-auto lg:mt-[51px] lg:w-[102px] lg:flex-none" aria-label="milksha 迷客夏 首頁" data-menu-reveal>
+            <svg class="block h-auto w-full overflow-visible" viewBox="0 0 276.71 155.11" fill="currentColor" aria-hidden="true"><path d="M 46.92 52.84L 34.71 52.84C 32.6 52.84 31.34 51.6 31.34 49.74C 31.34 48.29 31.97 47.26 33.87 45.4L 54.49 25.8C 57.44 22.91 61.02 21.26 64.17 20.64C 66.91 20.02 67.75 19.19 69.64 14.86C 72.38 9.49 73.22 8.25 74.27 8.25C 74.7 8.25 75.33 8.67 75.33 9.49L 75.33 21.26C 75.33 28.27 79.96 32.82 87.11 32.82L 178.87 32.82C 175.92 34.67 171.29 38.8 169.61 45.2C 167.29 54.9 172.55 69.14 182.24 74.1C 191.29 78.84 199.07 75.13 202.44 68.93C 205.39 63.57 205.39 60.68 206.44 57.79C 207.49 54.69 209.6 52.01 212.33 49.74C 214.65 47.68 216.12 44.78 216.12 41.89L 216.12 39.83C 221.59 44.58 224.75 51.39 224.75 62.12L 224.75 93.79L 232.88 91.27L 233.17 91.27L 233.17 60.47C 233.17 39.63 217.8 24.56 196.55 24.56L 87.95 24.56C 84.8 24.56 83.74 23.53 83.74 20.43L 83.74 9.49C 83.74 3.51 79.75 0 74.48 0C 70.91 0 67.12 1.44 63.75 8.05C 61.65 12.38 61.02 12.79 59.54 13.21C 55.96 14.03 52.6 15.89 49.02 19.4L 27.97 39.63C 24.4 43.13 22.71 46.23 22.71 50.36C 22.71 56.55 27.55 61.09 34.29 61.09L 46.49 61.09C 62.5 61.09 74.41 71.81 75.27 86.79L 83.47 84.21C 81.3 66.07 66.18 52.84 46.92 52.84"/><path d="M 79.63 93.85C 76.82 93.85 74.59 96.04 74.59 98.7C 74.59 101.46 76.82 103.65 79.63 103.65C 82.35 103.65 84.58 101.46 84.58 98.7C 84.58 96.04 82.35 93.85 79.63 93.85 M 49.85 109.83C 43.35 109.83 38.21 114.11 35.79 119.53C 33.46 113.26 28.71 109.83 22.21 109.83C 15.81 109.83 10.09 114.3 8.44 119.06L 8.44 110.69L 8.24 110.69L 0 113.16L 0 153.97L 8.44 153.97L 8.44 125.72C 9.7 120.39 13.29 116.3 18.24 116.3C 23.08 116.3 27.84 119.35 27.84 127.24L 27.84 153.97L 36.37 153.97L 36.37 125.72C 38.02 120.29 41.22 116.3 46.36 116.3C 51.4 116.3 55.77 119.35 55.77 127.24L 55.77 153.97L 64.3 153.97L 64.3 125.53C 64.3 115.44 58 109.83 49.85 109.83 M 95.15 91.09L 95.15 153.97L 103.68 153.97L 103.68 88.62L 103.1 88.62Z M 75.27 113.16L 75.27 153.97L 83.7 153.97L 83.7 110.69L 83.51 110.69Z M 150.53 110.69L 144.23 110.69L 123.37 130.66L 123.37 88.62L 122.89 88.62L 114.93 91.1L 114.93 153.97L 123.37 153.97L 123.37 132.85L 141.41 153.97L 152.37 153.97L 130.71 129.35Z M 260.42 109.83C 250.72 109.83 242.57 116.01 243.64 125.72L 251.11 123.43C 250.14 118.2 253.63 113.64 259.45 113.64C 264.98 113.64 268.28 117.63 268.28 124.86L 268.28 126.67L 257.99 130C 248.49 132.85 241.99 136.28 241.99 144.36C 241.99 150.64 247.23 155.11 253.92 155.11C 259.93 155.11 265.27 152.16 268.28 147.59L 268.28 153.97L 276.71 153.97L 276.71 126.1C 276.71 115.25 269.92 109.83 260.42 109.83M 268.28 142.55C 265.95 146.36 262.26 150.07 257.31 150.07C 252.76 150.07 250.14 147.21 250.14 143.12C 250.14 137.51 253.44 135.13 260.61 132.95L 268.28 130.38Z M 217.55 109.83C 211.05 109.83 205.72 114.3 203.78 119.06L 203.78 88.62L 203.49 88.62L 195.34 91.09L 195.34 153.97L 203.78 153.97L 203.78 125.53C 204.75 121.34 208.43 116.3 214.06 116.3C 219.88 116.3 224.63 119.35 224.63 127.81L 224.63 153.97L 233.17 153.97L 233.17 126.1C 233.17 114.97 226.18 109.83 217.55 109.83 M 172.26 128.38C 165.66 126.19 163.43 123.91 163.43 120.1C 163.43 115.82 166.63 113.26 171 113.26C 175.46 113.26 177.98 116.87 178.75 122.1L 186.12 119.72C 184.19 113.73 179.14 109.83 171.67 109.83C 162.46 109.83 156.06 115.16 156.06 121.91C 156.06 128.86 160.52 133.42 169.54 136.46C 176.72 138.84 179.82 140.17 179.82 144.84C 179.82 149.02 176.33 151.59 171.87 151.59C 166.44 151.59 162.85 147.4 161.98 141.6L 154.6 143.88C 156.35 150.35 161.78 155.11 171.48 155.11C 180.11 155.11 187.19 149.78 187.19 142.46C 187.19 133.61 181.18 131.33 172.26 128.38"/></svg>
+        </a>
+
+        <nav class="absolute vw-left-[111.3] vw-top-[356.6] flex vw-gap-x-[60.6] items-start lg:relative lg:inset-auto lg:mx-auto lg:mt-[49.5px] lg:block lg:w-[177.4px] lg:flex-none" aria-label="主選單連結">
+                        <ul class="vw-w-[271.9] lg:w-full lg:[&:not(:first-child)]:mt-[23.7px]">
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal data-accordion-item>
+                                        <!-- 點文字直接前往該頁；點「＋」才展開子選單（可點範圍以不可見的區域撐大） -->
+                    <div class="relative">
+                        <a href="about.php" class="block vw-mr-[50] vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:mr-[40px] lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" aria-current="page" data-menu-link>關於我們</a>
+                                                <button type="button" class="absolute vw-right-[11.4] vw-bottom-[18.15] block vw-h-[15.3] vw-w-[15.3] cursor-pointer border-0 bg-transparent p-0 before:absolute before:-inset-[calc(14/19.2*1vw)] lg:bottom-[13.5px] lg:right-[4.5px] lg:h-[10.4px] lg:w-[10.4px] lg:before:-inset-[15px]" aria-expanded="false" aria-controls="menu-sub-about" aria-label="展開關於我們子選單" data-accordion-toggle>
+                            <i class="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-white" aria-hidden="true"></i>
+                            <i class="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-white" aria-hidden="true" data-accordion-plus></i>
+                        </button>
+                                            </div>
+                                        <ul id="menu-sub-about" class="h-0 overflow-hidden vw-ml-[-24] vw-pl-[36.1] lg:ml-0 lg:pl-[1.2px]" data-accordion-panel>
+                        <li class="vw-h-[1.9] lg:h-[6.5px]" aria-hidden="true"></li>
+                                                <li class="vw-h-[42.4] lg:h-[24.85px]">
+                            <a href="about.php#brand-history" class="group/sub relative block font-ch font-[350] vw-text-[20] vw-leading-[42.4] tracking-[.135em] text-white-100 transition-colors duration-300 hover:text-white aria-[current=page]:text-white lg:text-[14px] lg:leading-[24.85px]">
+                                <span class="absolute vw-left-[-23.2] vw-top-[17.4] block vw-h-[9] vw-w-[9] scale-0 rounded-full bg-white transition-transform duration-300 group-hover/sub:scale-100 group-aria-[current=page]/sub:scale-100 lg:hidden" aria-hidden="true"></span>
+                                品牌沿革                            </a>
+                        </li>
+                                                <li class="vw-h-[42.4] lg:h-[24.85px]">
+                            <a href="about.php#ingredients" class="group/sub relative block font-ch font-[350] vw-text-[20] vw-leading-[42.4] tracking-[.135em] text-white-100 transition-colors duration-300 hover:text-white aria-[current=page]:text-white lg:text-[14px] lg:leading-[24.85px]">
+                                <span class="absolute vw-left-[-23.2] vw-top-[17.4] block vw-h-[9] vw-w-[9] scale-0 rounded-full bg-white transition-transform duration-300 group-hover/sub:scale-100 group-aria-[current=page]/sub:scale-100 lg:hidden" aria-hidden="true"></span>
+                                安心原料                            </a>
+                        </li>
+                                                <li class="vw-h-[42.4] lg:h-[24.85px]">
+                            <a href="about.php#green-charity" class="group/sub relative block font-ch font-[350] vw-text-[20] vw-leading-[42.4] tracking-[.135em] text-white-100 transition-colors duration-300 hover:text-white aria-[current=page]:text-white lg:text-[14px] lg:leading-[24.85px]">
+                                <span class="absolute vw-left-[-23.2] vw-top-[17.4] block vw-h-[9] vw-w-[9] scale-0 rounded-full bg-white transition-transform duration-300 group-hover/sub:scale-100 group-aria-[current=page]/sub:scale-100 lg:hidden" aria-hidden="true"></span>
+                                綠光公益                            </a>
+                        </li>
+                                                <li class="vw-h-[26.72] lg:h-[19.75px]" aria-hidden="true"></li>
+                    </ul>
+                                                        </li>
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="video.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>媒體報導</a>
+                                    </li>
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="news.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>迷客消息</a>
+                                    </li>
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="products.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>飲品介紹</a>
+                                    </li>
+                            </ul>
+                        <ul class="vw-w-[271.9] lg:w-full lg:[&:not(:first-child)]:mt-[23.7px]">
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="store.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>全球據點</a>
+                                    </li>
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="join.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>加盟專區</a>
+                                    </li>
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="contact.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>聯絡我們</a>
+                                    </li>
+                                                <li class="line-dashed relative [&:not(:first-child)]:vw-pt-[37.1] lg:[&:not(:first-child)]:pt-[23.7px]" data-menu-reveal>
+                                        <a href="recruit.php" class="block vw-pl-[10] vw-pb-[17.6] font-ch font-[350] vw-text-[23] leading-none tracking-[.135em] text-white-100 transition-opacity duration-300 hover:opacity-70 lg:pb-[12px] lg:pl-[1.2px] lg:text-[15.64px]" data-menu-link>人才招募</a>
+                                    </li>
+                            </ul>
+                    </nav>
+
+        <!-- 社群與版權：桌機靠面板底部定位（視窗比設計稿 980px 高矮時不會被切掉）；手機與平板接在選單下方 -->
+        <div class="absolute vw-right-[111.3] vw-bottom-[119.5] lg:relative lg:inset-auto lg:mt-[145px] lg:w-full lg:flex-none" data-menu-reveal>
+            <ul class="flex justify-end vw-gap-[25] lg:justify-center lg:gap-[17.4px]">
+            <li>
+        <a href="https://www.facebook.com/share/1C4kLkfAcw/?mibextid=wwXIfr" class="block vw-w-[33] lg:w-[22.5px] text-white transition-transform duration-[350ms] ease-[cubic-bezier(.3,1.6,.5,1)] hover:-translate-y-[calc(5/19.2*1vw)] hover:-rotate-6" aria-label="Facebook" target="_blank" rel="noopener">
+                        <svg class="block h-auto w-full" viewBox="0 0 33.07 33.07" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 26.49 0L 6.58 0C 2.96 0 0 2.96 0 6.58L 0 26.49C 0 30.11 2.96 33.07 6.58 33.07L 16.57 33.07C 15.7 33.07 14.85 33 14.02 32.87C 14.02 31.06 14.02 23.64 14.02 21.75C 13.03 21.75 11.25 21.76 9.97 21.75C 9.97 20.81 9.96 18.77 9.97 17.16C 10.69 17.14 13.19 17.16 14.03 17.13C 14.03 16.09 14.02 15.09 14.02 13.77C 14.01 9.13 17.04 6.47 23.6 7.78C 23.6 8.88 23.6 10.88 23.6 11.69C 18 11.35 19.05 13.58 18.99 17.16C 20.16 17.16 22.71 17.17 23.41 17.17C 23.13 18.98 22.76 21.36 22.7 21.75C 21.37 21.76 20.15 21.76 19 21.77C 19 24.03 19.01 31.6 18.99 32.89C 18.2 33.01 17.4 33.07 16.59 33.07L 26.49 33.07C 30.11 33.07 33.07 30.11 33.07 26.49L 33.07 6.58C 33.07 2.96 30.11 0 26.49 0"/></svg>
+                    </a>
+    </li>
+            <li>
+        <a href="https://www.instagram.com/milksha_tw?vrfl=MW00MHpueTd4dzc1dA==" class="block vw-w-[33] lg:w-[22.5px] text-white transition-transform duration-[350ms] ease-[cubic-bezier(.3,1.6,.5,1)] hover:-translate-y-[calc(5/19.2*1vw)] hover:-rotate-6" aria-label="Instagram" target="_blank" rel="noopener">
+                        <svg class="block h-auto w-full" viewBox="0 0 33.48 33.23" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 25.38 5.8C 24.79 5.87 24.3 6.18 24.08 6.5C 23.78 6.92 23.54 7.32 23.63 8.02C 23.76 9.04 24.67 9.9 25.86 9.74C 26.89 9.61 27.74 8.72 27.58 7.52C 27.45 6.52 26.55 5.64 25.38 5.8M 16.27 8.12C 14.29 8.24 12.39 9.02 11.01 10.32C 10.55 10.75 10.37 10.93 9.98 11.42C 8.75 13 8.1 15.05 8.22 17.13C 8.33 18.99 8.94 20.41 9.95 21.78C 11.58 24.01 14.45 25.3 17.26 25.12C 18.93 25.02 20.68 24.37 21.92 23.4L 22.48 22.91C 24.34 21.24 25.41 18.77 25.26 16.12C 25.17 14.59 24.69 13.29 23.97 12.1C 23.62 11.53 23.45 11.35 23.02 10.92C 22.85 10.73 22.7 10.54 22.52 10.35L 21.94 9.88C 20.26 8.67 18.5 7.99 16.27 8.12M 16.47 11.11C 18.04 10.99 19.37 11.6 20.5 12.57C 21.5 13.44 22.17 14.9 22.27 16.32C 22.34 17.43 22.01 18.72 21.4 19.6C 20.4 21.09 18.96 22.03 17.07 22.14C 14.82 22.27 12.8 21.07 11.79 19.11C 10.09 15.83 12.14 11.41 16.47 11.11M 12.38 0.06C 8.95 0.13 6.22 0.17 3.64 2.17C 3.33 2.4 3.05 2.63 2.8 2.92C 2.71 3.02 2.65 3.09 2.57 3.19C 2.14 3.69 2.28 3.53 1.88 4.06C 1.59 4.44 1.34 4.92 1.13 5.41C 0.17 7.63 0.17 10.1 0.14 12.72C 0.11 15.5 0 22.24 0.34 24.89C 0.75 28.09 2.45 30.9 5.5 32.2C 7.74 33.16 10.16 33.17 12.81 33.2C 14.19 33.22 15.58 33.22 16.96 33.21C 18.35 33.2 19.74 33.23 21.12 33.2C 24.61 33.13 27.57 33.04 30.13 30.84C 30.32 30.68 30.53 30.5 30.68 30.33C 33.26 27.52 33.3 24.45 33.35 20.55C 33.38 17.82 33.48 10.95 33.13 8.33C 32.92 6.84 32.33 4.96 31.43 3.82C 30.43 2.54 29.47 1.74 27.96 1.05C 25.9 0.1 23.09 0.08 20.62 0.05C 17.9 0.01 15.1 0 12.38 0.06M 20.82 30.21C 17.47 30.21 14.15 30.27 10.78 30.15C 8.96 30.08 7.06 29.86 5.81 28.97C 3.52 27.33 3.27 25.1 3.17 22.41C 3.07 19.54 3.13 16.12 3.12 13.21C 3.11 11.05 3.07 7.93 4.14 6.09C 4.58 5.33 5.04 4.87 5.7 4.35C 6.04 4.08 6.57 3.83 7 3.67C 7.67 3.41 8.41 3.26 9.18 3.18C 11.42 2.95 15.86 3.03 18.49 3.03C 20.69 3.03 24.55 2.9 26.53 3.69C 26.89 3.83 27.2 3.98 27.51 4.18C 27.66 4.27 27.83 4.38 27.94 4.48C 28.1 4.61 28.18 4.72 28.31 4.84C 28.82 5.31 29.18 5.69 29.54 6.5C 30.52 8.66 30.35 12.12 30.36 14.51C 30.37 17.24 30.42 21.77 30.22 23.96C 30.05 25.91 29.49 27.37 28.24 28.49C 27.48 29.17 26.72 29.55 25.66 29.82C 24.35 30.16 22.25 30.21 20.82 30.21"/></svg>
+                    </a>
+    </li>
+            <li>
+        <a href="https://page.line.me/377nuvye?openQrModal=true" class="block vw-w-[33] lg:w-[22.5px] text-white transition-transform duration-[350ms] ease-[cubic-bezier(.3,1.6,.5,1)] hover:-translate-y-[calc(5/19.2*1vw)] hover:-rotate-6" aria-label="LINE" target="_blank" rel="noopener">
+                        <svg class="block h-auto w-full" viewBox="0 0 33.07 33.07" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 25 18.78L 28 18.78C 28.34 18.78 28.44 18.89 28.45 19.23C 28.45 19.58 28.45 19.94 28.44 20.29C 28.44 20.58 28.33 20.7 28.04 20.7C 26.44 20.7 24.85 20.7 23.25 20.7C 22.97 20.7 22.84 20.57 22.84 20.29C 22.84 17.79 22.84 15.29 22.84 12.79C 22.84 12.49 22.96 12.37 23.27 12.37C 24.85 12.37 26.43 12.37 28.01 12.37C 28.33 12.37 28.44 12.48 28.45 12.81C 28.45 13.16 28.45 13.52 28.44 13.87C 28.44 14.18 28.33 14.29 28.02 14.29C 27.01 14.29 26.01 14.29 25.01 14.29L 24.78 14.29L 24.78 15.57L 25.01 15.57C 26 15.57 26.98 15.57 27.97 15.57C 28.35 15.57 28.44 15.68 28.45 16.05C 28.45 16.38 28.45 16.72 28.45 17.06C 28.44 17.38 28.33 17.49 28.01 17.49C 27.01 17.49 26.01 17.49 25.01 17.49L 24.78 17.49L 24.78 18.78ZM 21.22 20.7C 20.87 20.7 20.52 20.69 20.17 20.7C 19.98 20.71 19.85 20.63 19.74 20.48C 18.64 18.99 17.55 17.51 16.45 16.03C 16.41 15.98 16.37 15.94 16.33 15.89C 16.32 15.89 16.31 15.9 16.3 15.91L 16.3 16.67C 16.3 17.88 16.3 19.09 16.3 20.3C 16.3 20.57 16.17 20.7 15.9 20.7C 15.53 20.7 15.16 20.7 14.78 20.7C 14.51 20.7 14.38 20.57 14.38 20.31C 14.38 17.79 14.38 15.27 14.38 12.76C 14.38 12.5 14.51 12.37 14.77 12.37C 15.13 12.37 15.49 12.38 15.85 12.37C 16.05 12.36 16.18 12.44 16.3 12.6C 17.38 14.06 18.46 15.51 19.54 16.97C 19.59 17.04 19.64 17.11 19.74 17.17L 19.74 16.96L 19.74 12.84C 19.74 12.47 19.84 12.37 20.2 12.37C 20.54 12.37 20.88 12.37 21.23 12.37C 21.54 12.37 21.65 12.49 21.65 12.79C 21.65 15.28 21.65 17.78 21.65 20.27C 21.65 20.59 21.54 20.7 21.22 20.7M 13.19 20.19C 13.19 20.61 13.1 20.7 12.68 20.7C 12.36 20.7 12.04 20.7 11.73 20.7C 11.38 20.7 11.27 20.59 11.27 20.25C 11.27 19.01 11.27 17.78 11.27 16.54C 11.27 15.3 11.27 14.06 11.27 12.82C 11.27 12.48 11.38 12.37 11.72 12.37C 12.05 12.37 12.39 12.37 12.72 12.37C 13.09 12.37 13.19 12.48 13.19 12.85C 13.19 13.34 13.19 13.83 13.19 14.31C 13.19 16.27 13.19 18.23 13.19 20.19M 10.23 20.3C 10.22 20.57 10.1 20.7 9.83 20.7C 8.22 20.7 6.62 20.7 5.01 20.7C 4.75 20.7 4.62 20.57 4.62 20.3C 4.62 17.79 4.62 15.29 4.62 12.78C 4.62 12.49 4.75 12.37 5.05 12.37C 5.39 12.37 5.74 12.37 6.09 12.37C 6.43 12.37 6.55 12.48 6.55 12.83C 6.55 14.73 6.55 16.63 6.55 18.53L 6.55 18.78L 8.63 18.78C 9.03 18.78 9.42 18.78 9.81 18.78C 10.1 18.78 10.22 18.9 10.23 19.18C 10.23 19.56 10.23 19.93 10.23 20.3M 16.53 0C 7.4 0 0 7.4 0 16.53C 0 25.67 7.4 33.07 16.53 33.07C 25.66 33.07 33.07 25.67 33.07 16.53C 33.07 7.4 25.66 0 16.53 0"/></svg>
+                    </a>
+    </li>
+    </ul>
+        </div>
+        <div class="absolute vw-right-[111.4] vw-bottom-[69] text-right font-en text-white lg:relative lg:inset-auto lg:mt-[10.2px] lg:w-full lg:flex-none lg:pb-[50px] lg:text-center" lang="en" data-menu-reveal>
+            <p class="vw-text-[12] leading-[1.5] lg:text-[11px] lg:leading-[14px]">© milksha ALL RIGHTS RESERVED</p>
+            <p class="vw-text-[10] leading-[1.5] opacity-50 lg:text-[8px] lg:leading-[10px]">SITE BY <small class="font-ch font-light text-[1em]">很好設計</small> GOODS DESIGN</p>
+        </div>
+    </div>
+</div>
+
+    <main id="top">
+        <!-- 備註：和首頁一樣的開頭形式 -->
+        <!-- 一屏區塊的高度用固定的 100lvh（瀏覽器工具列收起時的最大高度）：工具列伸縮時不跳動、也不露出下一區；內容用 svh 從頂端定位，工具列展開時也看得到 -->
+        <section class="relative isolate h-[100lvh] overflow-hidden text-white" aria-labelledby="about-title" data-hero-intro>
+                        <!-- 視差會把整組照片放大 10%：先用 class 套好同樣的比例，JS 啟動時才不會由小跳大（手機不做視差，維持原尺寸） -->
+            <div class="splide absolute inset-0 scale-[1.1] sm:scale-100" aria-label="關於我們主視覺" data-hero-slider data-para="10" data-para-start="top top">
+                <div class="splide__track h-full">
+                    <ul class="splide__list h-full">
+                                                <li class="splide__slide relative h-full w-full">
+                            <picture>
+                                <source media="(max-width: 1024px) and (orientation: portrait)" srcset="./images/is1-banner-1-sp.jpg?v=1793093512" width="1125" height="2000">
+                                <img src="./images/is1-banner-1.jpg?v=1793093512" alt="坐在公園樹下用筆電、身旁放著迷客夏飲品的女生" class="absolute inset-0 img-cover object-center" width="1920" height="980">
+                            </picture>
+                        </li>
+                                                <li class="splide__slide relative h-full w-full">
+                            <picture>
+                                <source media="(max-width: 1024px) and (orientation: portrait)" srcset="./images/is1-banner-2-sp.jpg?v=1793093512" width="1125" height="2000">
+                                <img src="./images/is1-banner-2.jpg?v=1793093512" alt="躺在公園長椅上戴著耳機喝迷客夏飲品的男生" class="absolute inset-0 img-cover object-center" width="1920" height="980" loading="lazy">
+                            </picture>
+                        </li>
+                                                <li class="splide__slide relative h-full w-full">
+                            <picture>
+                                <source media="(max-width: 1024px) and (orientation: portrait)" srcset="./images/is1-banner-3-sp.jpg?v=1793093512" width="1125" height="2000">
+                                <img src="./images/is1-banner-3.jpg?v=1793093512" alt="坐在公園長椅上拿著迷客夏飲品乾杯的一對男女" class="absolute inset-0 img-cover object-center" width="1920" height="980" loading="lazy">
+                            </picture>
+                        </li>
+                                            </ul>
+                </div>
+            </div>
+            <!-- 照片上蓋一層灰色色塊（#4d4d4d、13%），讓白色文字更清楚；標題與副標寫在後面，疊在這層之上 -->
+            <div class="pointer-events-none absolute inset-0 bg-[#4d4d4d]/[.13]" aria-hidden="true"></div>
+
+            <!-- 標題與下方內文以首屏中線為基準定位（設計稿：標題在中線上方 103.1、內文在中線下方 26.9），視窗比設計稿矮時不會被擠出畫面 -->
+            <!-- 外框大小由文字＋vw padding 撐開並置中（1920 寬時 645×84.9），字變大時兩側直線跟著外移、變高，不會壓到字 -->
+            <h1 class="absolute left-1/2 top-[calc(50%-(103.1/19.2*1vw))] -translate-x-1/2 lg:inset-x-0 lg:translate-x-0 lg:top-[36.84svh] lg:mx-auto lg:h-[39.1px] lg:w-[297px]" id="about-title" data-hero-title>
+                <span class="absolute left-0 top-0 h-full vw-w-[9.2] bg-white lg:w-[4.2px]" aria-hidden="true" data-hero-bar="left"></span>
+                <span class="relative block vw-pb-[26.3] vw-pt-[13.6] vw-px-[92.64] lg:absolute lg:inset-0 lg:p-0" data-hero-text><span class="relative block whitespace-nowrap text-center lg:absolute lg:left-0 lg:w-full font-ch font-medium vw-text-[45] leading-none tracking-[.2133em] lg:top-[6.2px] lg:text-[21.54px] lg:font-bold lg:tracking-[.2em]">為了你,嚴選每一杯</span></span>
+                <span class="absolute right-0 top-0 h-full vw-w-[9.2] bg-white lg:w-[4.2px]" aria-hidden="true" data-hero-bar="right"></span>
+            </h1>
+
+            <p class="absolute vw-left-[2.5] top-[calc(50%+(26.9/19.2*1vw))] vw-w-[1920] text-center font-ch font-normal vw-text-[20] vw-leading-[40.13] tracking-[.331em] lg:left-0 lg:top-[45.85svh] lg:w-full lg:text-[15.2px] lg:leading-[26.9px] lg:tracking-[.125em]" aria-label="堅持嚴選食材,越簡單,越困難。源於台灣酪農對土地的愛戀,迷客夏始終如一。認真做好東西,總有一天會被看見，這是是我們一直相信的事。">
+                                <span class="block whitespace-nowrap" aria-hidden="true"><span class="inline-block" data-hero-char>堅</span><span class="inline-block" data-hero-char>持</span><span class="inline-block" data-hero-char>嚴</span><span class="inline-block" data-hero-char>選</span><span class="inline-block" data-hero-char>食</span><span class="inline-block" data-hero-char>材</span><span class="inline-block" data-hero-char>,</span><br class="hidden lg:inline"><span class="inline-block" data-hero-char>越</span><span class="inline-block" data-hero-char>簡</span><span class="inline-block" data-hero-char>單</span><span class="inline-block" data-hero-char>,</span><span class="inline-block" data-hero-char>越</span><span class="inline-block" data-hero-char>困</span><span class="inline-block" data-hero-char>難</span><span class="inline-block" data-hero-char>。</span></span>
+                                <span class="block whitespace-nowrap" aria-hidden="true"><span class="inline-block" data-hero-char>源</span><span class="inline-block" data-hero-char>於</span><span class="inline-block" data-hero-char>台</span><span class="inline-block" data-hero-char>灣</span><span class="inline-block" data-hero-char>酪</span><span class="inline-block" data-hero-char>農</span><span class="inline-block" data-hero-char>對</span><span class="inline-block" data-hero-char>土</span><span class="inline-block" data-hero-char>地</span><span class="inline-block" data-hero-char>的</span><span class="inline-block" data-hero-char>愛</span><span class="inline-block" data-hero-char>戀</span><span class="inline-block" data-hero-char>,</span><br class="hidden lg:inline"><span class="inline-block" data-hero-char>迷</span><span class="inline-block" data-hero-char>客</span><span class="inline-block" data-hero-char>夏</span><span class="inline-block" data-hero-char>始</span><span class="inline-block" data-hero-char>終</span><span class="inline-block" data-hero-char>如</span><span class="inline-block" data-hero-char>一</span><span class="inline-block" data-hero-char>。</span></span>
+                                <span class="block whitespace-nowrap lg:hidden" aria-hidden="true"><span class="inline-block" data-hero-char>認</span><span class="inline-block" data-hero-char>真</span><span class="inline-block" data-hero-char>做</span><span class="inline-block" data-hero-char>好</span><span class="inline-block" data-hero-char>東</span><span class="inline-block" data-hero-char>西</span><span class="inline-block" data-hero-char>,</span><span class="inline-block" data-hero-char>總</span><span class="inline-block" data-hero-char>有</span><span class="inline-block" data-hero-char>一</span><span class="inline-block" data-hero-char>天</span><span class="inline-block" data-hero-char>會</span><span class="inline-block" data-hero-char>被</span><span class="inline-block" data-hero-char>看</span><span class="inline-block" data-hero-char>見</span><span class="inline-block" data-hero-char>，</span></span>
+                                <span class="block whitespace-nowrap lg:hidden" aria-hidden="true"><span class="inline-block" data-hero-char>這</span><span class="inline-block" data-hero-char>是</span><span class="inline-block" data-hero-char>是</span><span class="inline-block" data-hero-char>我</span><span class="inline-block" data-hero-char>們</span><span class="inline-block" data-hero-char>一</span><span class="inline-block" data-hero-char>直</span><span class="inline-block" data-hero-char>相</span><span class="inline-block" data-hero-char>信</span><span class="inline-block" data-hero-char>的</span><span class="inline-block" data-hero-char>事</span><span class="inline-block" data-hero-char>。</span></span>
+                            </p>
+        </section>
+
+        <!-- 照片與原料圖共用的遮罩形狀（依設計稿剪裁路徑，以外框比例定義） -->
+        <svg class="absolute h-0 w-0" aria-hidden="true" focusable="false">
+            <defs>
+                <clipPath id="about-clip-squircle" clipPathUnits="objectBoundingBox"><path d="M0 .49655C0 .49771 .00001 .49885 .00001 .5C.00001 .50116 0 .50229 0 .50345C0 .9714 .08933 1 .49921 1C.9091 1 1 .9714 1 .50345C1 .50229 .99999 .50115 .99999 .5C.99999 .49885 1 .49771 1 .49655C1 .0286 .9091 0 .49921 0C.08933 0 0 .0286 0 .49655Z"/></clipPath>
+                <clipPath id="about-clip-milk" clipPathUnits="objectBoundingBox"><path d="M.13234 .24307C.08887 .32111 0 .41349 0 .5105C0 .66469 .03964 .77953 .13996 .87581C.22882 .96109 .37465 1 .50435 1C.64078 1 .74022 .94934 .83044 .85606C.92282 .76053 1 .65761 1 .5105C1 .37982 .94315 .24645 .86828 .15442C.77657 .04168 .61725 0 .46522 0C.28121 0 .21915 .0872 .13234 .24307Z"/></clipPath>
+                <clipPath id="about-clip-sugar" clipPathUnits="objectBoundingBox"><path d="M.13172 .15442C.05686 .24646 0 .37982 0 .5105C0 .65761 .07718 .76054 .16957 .85606C.25978 .94934 .35922 1 .49565 1C.62536 1 .77118 .96109 .86004 .87581C.96036 .77953 1 .66469 1 .5105C1 .4135 .91113 .32111 .86766 .24307C.78085 .08721 .71879 0 .53478 0C.38275 0 .22343 .04168 .13172 .15442Z"/></clipPath>
+                <clipPath id="about-clip-taro" clipPathUnits="objectBoundingBox"><path d="M.60986 0C.55801 0 .50457 .00997 .45343 .02975C.27949 .09701 .19029 .01341 .1011 .15149C.05644 .22063 .00518 .41238 .00518 .49832C.00518 .63492 -.02827 .73457 .07481 .81987C.1661 .89542 .32017 1 .45343 1C.63682 1 .57831 .89752 .8005 .79023C1.17123 .6112 .92626 .17691 .84933 .09537C.78905 .03147 .70196 0 .60986 0Z"/></clipPath>
+                <clipPath id="about-clip-boba" clipPathUnits="objectBoundingBox"><path d="M.25067 .10097C.155 .16168 .07534 .21498 .03004 .30573C-.09696 .56016 .21024 .84553 .34338 .80882C.48327 .77025 .50971 .97365 .64248 .99589C.93684 1.0452 1.06439 .64676 .96864 .36606C.91333 .20391 .73939 .0248 .46576 .00085C.45915 .00027 .45277 0 .4466 0C.35175 0 .30691 .06528 .25067 .10097Z"/></clipPath>
+                <clipPath id="about-clip-tea-sp" clipPathUnits="objectBoundingBox"><path d="M0.18976 0.17635C0.06455 0.24100 -0.01531 0.37263 0.00245 0.51297C0.01696 0.62755 0.19233 1.11727 0.54565 0.97396C0.64021 0.93561 0.70071 0.93754 0.74845 0.93946C0.80760 0.94184 0.84715 0.94422 0.90761 0.86995C0.98700 0.77244 1.00141 0.58493 0.99990 0.46413C0.99820 0.32772 0.90454 0.28096 0.80348 0.18331C0.73989 0.12187 0.56748 0.02231 0.48973 0.00556C0.47205 0.00176 0.45648 0 0.44257 0C0.33429 -0.00001 0.32568 0.10617 0.18976 0.17635Z"/></clipPath>
+                <clipPath id="about-clip-tea" clipPathUnits="objectBoundingBox"><path d="M.15067 .09537C.07374 .17691 -.17123 .6112 .1995 .79023C.42169 .89752 .36318 1 .54657 1C.67983 1 .8339 .89542 .92519 .81987C1.02827 .73457 .99482 .63492 .99482 .49832C.99482 .41238 .94356 .22063 .8989 .15149C.80971 .01341 .72051 .09701 .54657 .02975C.49543 .00997 .44199 0 .39014 0C.29804 0 .21095 .03147 .15067 .09537Z"/></clipPath>
+            </defs>
+        </svg>
+
+        <div class="relative" id="about" data-about>
+            <!-- ===== 品牌沿革 ===== -->
+            <section class="relative vw-h-[1321.2] overflow-hidden bg-green-800 lg:h-[751.8px]" aria-labelledby="about-history-title" data-about-panel="brand-history">
+                <h2 class="vw-nofloor absolute left-0 vw-top-[90.86] vw-w-[1920] whitespace-nowrap text-center font-en font-normal vw-text-[161] leading-none tracking-[.018em] text-white-200 lg:top-[47.4px] lg:w-full lg:text-[38px]" id="about-history-title" lang="en" data-about-heading>BRAND HISTORY</h2>
+                <div class="absolute inset-x-0 bottom-0 vw-top-[440] bg-white-200 lg:top-[165px]"></div>
+                <!-- 內容層（桌機的依序排版、手機的置中欄位）會蓋住籤列，籤列需疊在上層才點得到 -->
+<!-- 手機（≤767）：整組以左下角為基準等比放大（--about-tabs-k = 螢幕寬 ÷ 375 × 1.12，由頁尾 script 設定），下緣仍接著白色面板 -->
+<div class="absolute left-0 vw-top-[300] lg:top-[105px] vw-h-[140] vw-w-[1920] z-10 lg:h-[60px] lg:w-full lg:origin-bottom-left lg:scale-[var(--about-tabs-k,1)]">
+    <img src="./images/about-tabs-1.svg" alt="" class="absolute inset-0 block h-full w-full lg:hidden" width="1920" height="140" aria-hidden="true">
+    <!-- 手機與平板：籤的形狀用手機稿（固定 350px 寬），面板上緣再往右延伸到螢幕邊緣 -->
+    <img src="./images/about-tabs-1-sp.svg" alt="" class="absolute left-0 top-0 hidden h-[60px] w-[350px] max-w-none lg:block" width="350" height="60" aria-hidden="true">
+    <span class="absolute bottom-0 left-[350px] right-0 hidden rounded-tr-[10px] border-0 border-t-[.5px] border-solid border-gray-600/60 bg-white-200 lg:block lg:top-[42px]" aria-hidden="true"></span>
+
+    <div role="tablist" aria-label="關於我們">
+                        <button type="button" role="tab" class="group absolute vw-left-[0] vw-w-[200] lg:left-0 lg:w-[95px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="true" data-about-tab="brand-history">
+            <span class="absolute vw-left-[98.22] vw-top-[36.66] lg:left-[15.9px] lg:top-[14.98px] lg:text-[12px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">品牌沿革</span>
+            <span class="absolute vw-left-[99.31] top-[calc(45.6/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[9.8px] lg:top-[30.54px] lg:text-[8px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">BRAND HISTORY</span>
+        </button>
+                        <button type="button" role="tab" class="group absolute vw-left-[215] vw-w-[225] lg:left-[95px] lg:w-[95px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="false" data-about-tab="ingredients">
+            <span class="absolute vw-left-[103.24] vw-top-[33.96] lg:left-[16.6px] lg:top-[13.52px] lg:text-[11px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">安心原料</span>
+            <span class="absolute vw-left-[108.41] top-[calc(38.99/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[24.9px] lg:top-[26.69px] lg:text-[7px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">NATURAL</span>
+        </button>
+                        <button type="button" role="tab" class="group absolute vw-left-[450] vw-w-[225] lg:left-[190px] lg:w-[100px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="false" data-about-tab="green-charity">
+            <span class="absolute vw-left-[104.22] vw-top-[33.96] lg:left-[15.8px] lg:top-[13.52px] lg:text-[11px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">綠光公益</span>
+            <span class="absolute vw-left-[103.41] top-[calc(38.99/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[2.6px] lg:top-[27.11px] lg:text-[6.5px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">GREEN LIGHT PROJECT</span>
+        </button>
+            </div>
+
+    <!-- 備註：會像跑馬燈的方式移動（手機稿的籤列沒有跑馬燈）。每句寬度＝字寬＋右側 25 的空隙（1920 寬時約 186；字變大時跟著變寬，不會互相重疊），緩慢移動 -->
+    <div class="absolute vw-left-[700] vw-top-[32.5] vw-h-[49.2] vw-w-[1149.5] overflow-hidden lg:hidden" aria-hidden="true">
+        <div class="flex w-max font-en vw-text-[15.4] vw-leading-[47] tracking-[.02em] text-white" lang="en" data-about-marquee>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                    </div>
+    </div>
+</div>
+    
+                <!-- 手機與平板：內容以 375px 手機稿為基準置中 -->
+                <div class="absolute inset-x-0 bottom-0 vw-top-[432] lg:top-0 lg:mx-auto lg:w-[375px]" data-history>
+                    <!-- 背景筆刷（整筆寬 2746.6px，畫面只露出左段） -->
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden opacity-10 lg:overflow-visible" aria-hidden="true">
+                        <img src="./images/about-brush-history.svg" alt="" class="absolute vw-left-[271.8] vw-top-[37.3] block vw-h-[761.7] vw-w-[2746.6] max-w-none lg:left-[15.8px] lg:top-[506.6px] lg:h-[160.4px] lg:w-[579.9px]" width="2747" height="762">
+                        <!-- 手機稿上方另有一筆較大的同款筆刷 -->
+                        <img src="./images/about-brush-history.svg" alt="" class="absolute left-[-224.7px] top-[225.9px] hidden h-[183px] w-[661.7px] max-w-none lg:block" width="2747" height="762" loading="lazy">
+                    </div>
+
+                    <img src="./images/about-outline-squircle.svg" alt="" class="pointer-events-none absolute vw-left-[967.85] vw-top-[127.09] block vw-h-[574.14] vw-w-[730.83] lg:hidden" width="731" height="574" aria-hidden="true">
+                    <img src="./images/about-outline-squircle-sp.svg" alt="" class="pointer-events-none absolute left-[37.45px] top-[247.8px] hidden h-[234.2px] w-[297.74px] lg:block" width="298" height="234" loading="lazy" aria-hidden="true">
+
+                    <div class="splide absolute inset-0" aria-label="品牌沿革" data-history-splide>
+                        <div class="splide__track h-full">
+                            <ul class="splide__list h-full">
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2006</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>品牌創立</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">「綠光牧場主題飲品」</span>
+                                                                                        <span class="block whitespace-nowrap">在台南開出第一家門市,</span>
+                                                                                        <span class="block whitespace-nowrap">用鮮奶取代奶精。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2006.jpg" alt="牧場裡探出頭的乳牛" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2008</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>公司成立</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">迷客夏國際股份有限公司成立。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2008.jpg" alt="迷客夏國際股份有限公司的企業識別牆" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2012</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>品牌創研中心</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">品牌創研中心成立,</span>
+                                                                                        <span class="block whitespace-nowrap">建立原料自主送驗機制。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2012.jpg" alt="產品研發中心的門牌" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2016</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>開放加盟・發起公益</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">開放台灣連鎖加盟,</span>
+                                                                                        <span class="block whitespace-nowrap">並發起「綠光公益計畫」</span>
+                                                                                        <span class="block whitespace-nowrap">關注弱勢孩童議題。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2016.jpg" alt="綠光公益計畫與國小學童一同下田的合照" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2018</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>台灣破 200 家 進軍海外</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">台灣門市突破 200 家；</span>
+                                                                                        <span class="block whitespace-nowrap">以 <span class="tracking-[.06em]" lang="en">Milksha</span> 為名進軍香港。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2018.jpg" alt="香港上環的 Milksha 門市" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2019</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>海外市場擴張</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">持續拓展海外市場,</span>
+                                                                                        <span class="block whitespace-nowrap">進入澳洲墨爾本。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2019.jpg" alt="海外的 milksha 門市外觀" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2021</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>攜手 <span class="tracking-[.06em]" lang="en">JFC</span></span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">菲律賓餐飲集團 <span class="tracking-[.06em]" lang="en">Jollibee</span> 策略投資,</span>
+                                                                                        <span class="block whitespace-nowrap">注入國際級資源。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2021.jpg" alt="迷客夏夥伴在辦公室的大合照" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2022</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>品牌英文名統一</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">品牌英文名正式統一為 <span class="tracking-[.06em]" lang="en">Milksha</span>,</span>
+                                                                                        <span class="block whitespace-nowrap">建立一致全球識別。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2022.jpg" alt="台北天母門市的吧台空間" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2025</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>集團擴張</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">收購雙月,</span>
+                                                                                        <span class="block whitespace-nowrap">並代理韓國 <span class="tracking-[.06em]" lang="en">COMPOSE COFFEE</span>。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2025.jpg" alt="雙月" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                                <li class="splide__slide relative h-full">
+                                    <!-- 標題與內文從年份大字的位置開始依序往下排（不用絕對定位）：
+                                         年份大字在輪播外（各張共用），這裡先放一個同字級、高 1em 的透明佔位，以 margin-bottom 推出標題，內文再以 margin-top 接在標題下；
+                                         大字變大（字級最小 80%）時標題跟著往下讓，不會被蓋住 -->
+                                    <div class="absolute vw-left-[167.9] vw-top-[217.13] vw-w-[800] text-center lg:left-0 lg:top-[505.4px] lg:w-full">
+                                        <span class="block h-[1em] vw-mb-[10.59] font-ch font-bold vw-text-[187.88] lg:mb-[8.1px] lg:text-[82px]" aria-hidden="true"></span>
+                                        <h3 class="font-ch">
+                                            <span class="sr-only" data-history-year>2026</span>
+                                            <span class="block whitespace-nowrap font-medium vw-text-[34] leading-none tracking-[.18em] pl-[.18em] text-green-900 lg:text-[16px]" data-history-text>品牌升級</span>
+                                        </h3>
+                                        <p class="lap-plus vw-mt-[44.8] font-ch font-normal vw-text-[15] vw-leading-[32] tracking-[.248em] pl-[.248em] text-green-900 lg:mt-[13.2px] lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.194em] lg:pl-[.194em] lg:text-green-600" data-history-text>
+                                                                                        <span class="block whitespace-nowrap">全新品牌識別、</span>
+                                                                                        <span class="block whitespace-nowrap">門市空間與產品體驗同步上線,</span>
+                                                                                        <span class="block whitespace-nowrap"><span class="tracking-[.06em]" lang="en">milksha</span>3.0亮相。</span>
+                                                                                    </p>
+                                    </div>
+                                                                        <div class="absolute vw-left-[989.85] vw-top-[149.09] vw-h-[530.14] vw-w-[686.83] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:left-[47.1px] lg:top-[257.4px] lg:h-[215px] lg:w-[278.5px]">
+                                        <img src="./images/about-history-2026.jpg" alt="迷客夏小牛標誌" class="img-cover object-center" width="687" height="530" loading="lazy" data-history-photo>
+                                    </div>
+                                                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 年份大字：四位數各自是一條 0–9 的直排數字，換年份時把對應的數字捲到定位（只有變動的位數會動） -->
+                    <p class="pointer-events-none absolute vw-left-[267.9] vw-top-[217.13] flex vw-w-[600] justify-center font-ch font-bold vw-text-[187.88] leading-none text-green-400 lg:left-0 lg:top-[505.4px] lg:w-full lg:pl-[.04em] lg:text-[82px]" aria-hidden="true" data-history-roller>
+                                                <span class="block h-[1em] overflow-hidden [&:not(:last-child)]:-mr-[.016em] lg:[&:not(:last-child)]:mr-[.04em]" data-history-col><span class="block will-change-transform" data-history-strip><i class="block h-[1em] not-italic">0</i><i class="block h-[1em] not-italic">1</i><i class="block h-[1em] not-italic">2</i><i class="block h-[1em] not-italic">3</i><i class="block h-[1em] not-italic">4</i><i class="block h-[1em] not-italic">5</i><i class="block h-[1em] not-italic">6</i><i class="block h-[1em] not-italic">7</i><i class="block h-[1em] not-italic">8</i><i class="block h-[1em] not-italic">9</i></span></span>
+                                                <span class="block h-[1em] overflow-hidden [&:not(:last-child)]:-mr-[.016em] lg:[&:not(:last-child)]:mr-[.04em]" data-history-col><span class="block will-change-transform" data-history-strip><i class="block h-[1em] not-italic">0</i><i class="block h-[1em] not-italic">1</i><i class="block h-[1em] not-italic">2</i><i class="block h-[1em] not-italic">3</i><i class="block h-[1em] not-italic">4</i><i class="block h-[1em] not-italic">5</i><i class="block h-[1em] not-italic">6</i><i class="block h-[1em] not-italic">7</i><i class="block h-[1em] not-italic">8</i><i class="block h-[1em] not-italic">9</i></span></span>
+                                                <span class="block h-[1em] overflow-hidden [&:not(:last-child)]:-mr-[.016em] lg:[&:not(:last-child)]:mr-[.04em]" data-history-col><span class="block will-change-transform" data-history-strip><i class="block h-[1em] not-italic">0</i><i class="block h-[1em] not-italic">1</i><i class="block h-[1em] not-italic">2</i><i class="block h-[1em] not-italic">3</i><i class="block h-[1em] not-italic">4</i><i class="block h-[1em] not-italic">5</i><i class="block h-[1em] not-italic">6</i><i class="block h-[1em] not-italic">7</i><i class="block h-[1em] not-italic">8</i><i class="block h-[1em] not-italic">9</i></span></span>
+                                                <span class="block h-[1em] overflow-hidden [&:not(:last-child)]:-mr-[.016em] lg:[&:not(:last-child)]:mr-[.04em]" data-history-col><span class="block will-change-transform" data-history-strip><i class="block h-[1em] not-italic">0</i><i class="block h-[1em] not-italic">1</i><i class="block h-[1em] not-italic">2</i><i class="block h-[1em] not-italic">3</i><i class="block h-[1em] not-italic">4</i><i class="block h-[1em] not-italic">5</i><i class="block h-[1em] not-italic">6</i><i class="block h-[1em] not-italic">7</i><i class="block h-[1em] not-italic">8</i><i class="block h-[1em] not-italic">9</i></span></span>
+                                            </p>
+
+                    <!-- 備註：年分 icon；點按可切換，使用者尚未控制時以輪播形式轉化；目前年份為清楚的深綠、其餘為淡綠 -->
+                    <nav aria-label="品牌沿革年份">
+                        <button type="button" class="absolute vw-left-[121.12] vw-top-[346.15] block vw-h-[10.8] vw-w-[14.83] cursor-pointer border-0 bg-transparent p-0 text-green-900 transition-transform duration-300 before:absolute before:-inset-[calc(12/19.2*1vw)] hover:-translate-y-[calc(3/19.2*1vw)] lg:left-[39.7px] lg:top-[540.8px] lg:h-[20.1px] lg:w-[14.7px] lg:before:-inset-[14px]" aria-label="上一個年份" data-history-prev>
+                            <svg class="hidden h-full w-full lg:block" viewBox="0 0 17.2 23.62" fill="currentColor" aria-hidden="true"><path d="M7.37 11.81C11.77 10.28 15.94 5.62 17.2 0L10.39 0C10.42 0.32 10.43 0.64 10.43 0.95C10.43 6.44 5.9 10.41 0 11.81C5.9 13.21 10.43 17.18 10.43 22.66C10.43 22.98 10.42 23.3 10.39 23.62L17.2 23.62C15.94 18 11.77 13.33 7.37 11.81"/></svg>
+                            <svg class="block h-full w-full lg:hidden" viewBox="0 0 14.83 10.8" fill="currentColor" aria-hidden="true"><path d="M7.41 4.63C8.37 7.39 11.3 10.01 14.83 10.8L14.83 6.53C14.63 6.54 14.43 6.55 14.23 6.55C10.79 6.55 8.29 3.7 7.41 0C6.54 3.7 4.04 6.55 0.6 6.55C0.4 6.55 0.2 6.54 0 6.53L0 10.8C3.53 10.01 6.46 7.39 7.41 4.63"/></svg>
+                        </button>
+                        <!-- 手機（≤767）：年份列以自己的中心等比放大（--about-years-k = 螢幕寬 ÷ 375 × 1.3）；上下箭頭不放大 -->
+                        <ol class="lg:pointer-events-none lg:absolute lg:inset-0 lg:origin-[50%_213.5px] lg:scale-[var(--about-years-k,1)]">
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="current" data-history-go="0" aria-current="true">
+                                    <span class="absolute vw-left-[0.94] vw-top-[-13.17] vw-w-[63.26] vw-h-[49.19] lg:left-[.5px] lg:top-[-7px] lg:h-[26.1px] lg:w-[33.6px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 63.26 49.19" aria-hidden="true"><path d="M3.54 47.94C2.68 48.19 2.33 47.14 1.18 46.88C1.17 46.2 1.14 45.48 1 44.71C1.4 44.45 1.92 43.68 1.69 43.12C1.83 42.45 2.48 43.13 2.58 42.64L2.84 41.23L3.4 41.28C3.47 41.17 3.45 40.91 3.39 40.59L5.48 39.14L5.46 38.54L5.85 38.44L6.3 38.87L6.41 37.81C6.44 37.79 6.72 37.72 7.02 37.66C7.51 36.32 8.65 35.72 9.89 35.1C10.8 33.96 11.96 33.04 13.44 33.07C13.79 32.23 14.65 32.93 15.11 32.37C15.97 31.71 16.56 30.61 17.7 30.45C18.7 29.54 19.78 28.87 21.16 28.78L21.58 28.43L21.39 28.01L22.79 27.69C23.14 27.24 23.19 26.74 23.29 26.18C23.61 26.43 23.72 26.53 23.81 26.69C23.62 27.06 23.93 26.76 24.05 26.66C24.2 26.54 24.13 26.36 23.96 26.15L24 25.57L24.74 25.43L25.41 24.83L26.14 25.15C26.31 24.78 26.36 23.85 26.81 23.86C27.62 23.23 28.37 22.62 29.28 22.35C29.56 22.99 29.73 22.74 29.89 22.33C30.31 22.35 30.22 22.02 30.27 21.7C32.64 20.01 35.3 18.89 37.18 17.28L42.41 13.69C43.08 12.49 44.48 12.38 45.14 11.15C46.57 10.27 47.76 8.98 49.42 8.23C51.11 6.19 53.26 5.04 55.64 4.08C56.81 3.11 58.26 2.59 59.61 1.96C60.5 1.47 61.34 1 62.26 1.62C61.62 3.07 61.03 4.46 59.9 5.51C58.62 8.03 56.8 9.89 54.37 11.24C52.62 12.85 50.82 14.27 48.99 15.54L43.66 19.53C43.28 20.27 42.61 20.98 41.72 20.95C39.99 22.23 38.27 23.34 36.36 24.46C35.65 24.99 34.88 25.63 34.3 26.48C36.38 26.81 38.12 25.83 39.87 25.05C40.96 25.32 41.86 24.84 42.77 24.6C44.42 25.01 45.91 24.18 47.56 24.52C48.59 24.32 49.7 23.98 50.75 24.67C51.2 24.52 51.65 24.23 51.7 24.7C52.06 25.1 51.96 25.5 51.55 25.86C51.32 26.05 51.13 26.42 51.01 26.81C51.02 27.43 51.74 26.61 52.12 27.46C51.8 27.57 51.27 27.74 50.71 27.71C50.76 28.37 50.09 28.63 49.38 28.89C48.14 29.54 47.18 30.5 46.04 30.93C44.63 31.47 43.32 32.48 41.74 33.28C40.29 33.51 39.13 34.11 38.15 35.05C35.73 36.2 33.53 37.42 31.36 38.74C29.83 39.8 27.94 40.23 26.43 41.4C24.62 41.55 23.47 43.03 21.77 43.05C21 43.36 20.21 43.59 19.49 43.72C17.78 44.43 15.7 44.12 13.83 45.03C11.41 45.61 8.94 46.33 6.7 47.64C6.06 47.52 5.45 47.6 5.06 48.02C4.59 47.94 3.68 47.17 3.54 47.94" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2006</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="next" data-history-go="1">
+                                    <span class="absolute vw-left-[4.99] vw-top-[-2.74] vw-w-[64.27] vw-h-[39.23] lg:left-[2.65px] lg:top-[-1.45px] lg:h-[20.8px] lg:w-[34.1px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 64.27 39.23" aria-hidden="true"><path d="M5.79 33.64C5.5 37.1 4.88 33.99 3.8 33.5L2.11 35.2L2.76 32.53C2.81 32.54 1.83 32.32 1 32.13C1.72 27.37 6 23.42 10.67 23.75C7.42 22.33 8.17 22.4 8.98 22.1L12.61 23.03L9.26 20.6C11.91 19.94 13.86 17.43 15.91 15.3C26 8.81 36.77 5.85 48.69 4.79C51.86 2.35 56.21 2.15 59.73 2.79L61.03 1L62.54 2.16L60.72 4.17L62.72 4L63.27 6L61.25 7.45C60.97 9.86 57.01 7.84 58.31 10.58C48.9 18.51 38.65 26.56 27.31 32.6C25.18 33.79 21.95 35.7 19.7 34.02C18.03 35.37 14.93 36.79 12.61 36.12C12.26 37.2 11.51 37.83 10.4 38.13C8.93 38.23 8.92 37.27 8.83 35.97C7.36 35.4 6.08 33.56 5.79 33.64" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2008</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="below" data-history-go="2">
+                                    <span class="absolute vw-left-[-6.61] vw-top-[-4.35] vw-w-[79.05] vw-h-[45.25] lg:left-[-3.5px] lg:top-[-2.3px] lg:h-[24px] lg:w-[42px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 79.05 45.25" aria-hidden="true"><path d="M67.16 9.55C71.51 8.72 73.77 4.42 78.05 2.9C77.58 10.64 67.61 8.39 67.02 15.78C63.81 17.46 60.71 19.36 60.46 23.64C49.21 30.13 40.24 39.06 28.44 41C22.93 40.4 17.75 44.25 14.03 39.13L1 35.62L5.58 30.3C3.69 24.73 10.93 20.32 16.09 20.87C17.29 16.28 18.95 13.39 23.5 12.74L23.79 9.94L26.06 8.46L27.12 11.57L36.41 5.38C38.84 9.68 43.11 6.59 45.93 8.26C47.56 4.73 48.67 3.14 51.54 1.86C53.62 1.89 55.96 2.65 57.37 4.34C59.93 2.95 63.1 1.48 65.25 1C63.39 8.92 55.43 3.29 53.2 10.92C58.8 9.82 63.71 7.75 69.57 5.1L67.16 9.55" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2012</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="below" data-history-go="3">
+                                    <span class="absolute vw-left-[-1.09] vw-top-[-1.22] vw-w-[67.31] vw-h-[37.31] lg:left-[-.6px] lg:top-[-.65px] lg:h-[19.8px] lg:w-[35.7px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 67.31 37.31" aria-hidden="true"><path d="M1 29.04C5.18 28.42 5.29 23.97 4.04 20.41C8.97 18.41 13.46 16.22 17.79 15.41C21.3 13.78 27.3 12.31 29.35 7.18C31.81 5.17 33.37 10.89 34.12 6.63C37.47 5.6 37.35 4.46 36.83 2.21C42.27 1.26 48.16 8.2 48.99 1C53.49 2.1 58.8 2.56 66.31 3.1C59.4 5.28 57.16 10.22 55.9 15.63C43.85 23.42 32.64 28.25 19.35 35.15C14.92 36.31 8.84 34.83 3.35 33.33L5.48 31.2L7.72 30.07L1 29.04" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2016</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="below" data-history-go="4">
+                                    <span class="absolute vw-left-[4.29] vw-top-[1.34] vw-w-[65.68] vw-h-[26.39] lg:left-[2.3px] lg:top-[.7px] lg:h-[14px] lg:w-[34.9px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 65.68 26.39" aria-hidden="true"><path d="M41.05 19.77C38.29 20.68 35.32 20.81 33.26 22.86C26.6 24.82 18.54 25.39 11.63 23.22C11.48 24.11 11.41 24.4 11.16 24.54L9.99 23.24C6.64 22.29 3.37 21.25 1 19.4C1.73 15.62 3.19 13.1 6.76 12.64C8.78 10.51 11.79 9.97 14.39 9.57L19.08 7.83C28.2 7.48 37.04 6.18 45.58 3.31C46.93 1.89 48.71 2.21 50.61 2.6L51.07 1L53.13 1.03L53.2 2.72C54.8 1.02 56.12 3.96 57.47 2.4C59.64 3.31 61.4 4.32 64.68 4.54C64.58 5.04 64.33 5.7 63.95 6.65C63.53 6.8 62.9 6.57 62.24 6.21C61.61 7.31 58.56 5.97 60.36 7.89C59.01 8.41 57.06 8.39 55.61 7.72L52.84 8.06C53.4 9.41 49.98 9.6 52.83 10.05C52.62 11.34 51.35 12.59 49.95 13.54C48.87 14.35 48.3 15.23 49.13 16.43C45.76 16.3 42.85 17.37 41.05 19.77" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2018</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="below" data-history-go="5">
+                                    <span class="absolute vw-left-[0.94] vw-top-[-13.17] vw-w-[63.26] vw-h-[49.19] lg:left-[.5px] lg:top-[-7px] lg:h-[26.1px] lg:w-[33.6px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 63.26 49.19" aria-hidden="true"><path d="M3.54 47.94C2.68 48.19 2.33 47.14 1.18 46.88C1.17 46.2 1.14 45.48 1 44.71C1.4 44.45 1.92 43.68 1.69 43.12C1.83 42.45 2.48 43.13 2.58 42.64L2.84 41.23L3.4 41.28C3.47 41.17 3.45 40.91 3.39 40.59L5.48 39.14L5.46 38.54L5.85 38.44L6.3 38.87L6.41 37.81C6.44 37.79 6.72 37.72 7.02 37.66C7.51 36.32 8.65 35.72 9.89 35.1C10.8 33.96 11.96 33.04 13.44 33.07C13.79 32.23 14.65 32.93 15.11 32.37C15.97 31.71 16.56 30.61 17.7 30.45C18.7 29.54 19.78 28.87 21.16 28.78L21.58 28.43L21.39 28.01L22.79 27.69C23.14 27.24 23.19 26.74 23.29 26.18C23.61 26.43 23.72 26.53 23.81 26.69C23.62 27.06 23.93 26.76 24.05 26.66C24.2 26.54 24.13 26.36 23.96 26.15L24 25.57L24.74 25.43L25.41 24.83L26.14 25.15C26.31 24.78 26.36 23.85 26.81 23.86C27.62 23.23 28.37 22.62 29.28 22.35C29.56 22.99 29.73 22.74 29.89 22.33C30.31 22.35 30.22 22.02 30.27 21.7C32.64 20.01 35.3 18.89 37.18 17.28L42.41 13.69C43.08 12.49 44.48 12.38 45.14 11.15C46.57 10.27 47.76 8.98 49.42 8.23C51.11 6.19 53.26 5.04 55.64 4.08C56.81 3.11 58.26 2.59 59.61 1.96C60.5 1.47 61.34 1 62.26 1.62C61.62 3.07 61.03 4.46 59.9 5.51C58.62 8.03 56.8 9.89 54.37 11.24C52.62 12.85 50.82 14.27 48.99 15.54L43.66 19.53C43.28 20.27 42.61 20.98 41.72 20.95C39.99 22.23 38.27 23.34 36.36 24.46C35.65 24.99 34.88 25.63 34.3 26.48C36.38 26.81 38.12 25.83 39.87 25.05C40.96 25.32 41.86 24.84 42.77 24.6C44.42 25.01 45.91 24.18 47.56 24.52C48.59 24.32 49.7 23.98 50.75 24.67C51.2 24.52 51.65 24.23 51.7 24.7C52.06 25.1 51.96 25.5 51.55 25.86C51.32 26.05 51.13 26.42 51.01 26.81C51.02 27.43 51.74 26.61 52.12 27.46C51.8 27.57 51.27 27.74 50.71 27.71C50.76 28.37 50.09 28.63 49.38 28.89C48.14 29.54 47.18 30.5 46.04 30.93C44.63 31.47 43.32 32.48 41.74 33.28C40.29 33.51 39.13 34.11 38.15 35.05C35.73 36.2 33.53 37.42 31.36 38.74C29.83 39.8 27.94 40.23 26.43 41.4C24.62 41.55 23.47 43.03 21.77 43.05C21 43.36 20.21 43.59 19.49 43.72C17.78 44.43 15.7 44.12 13.83 45.03C11.41 45.61 8.94 46.33 6.7 47.64C6.06 47.52 5.45 47.6 5.06 48.02C4.59 47.94 3.68 47.17 3.54 47.94" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2019</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="above" data-history-go="6">
+                                    <span class="absolute vw-left-[4.99] vw-top-[-2.74] vw-w-[64.27] vw-h-[39.23] lg:left-[2.65px] lg:top-[-1.45px] lg:h-[20.8px] lg:w-[34.1px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 64.27 39.23" aria-hidden="true"><path d="M5.79 33.64C5.5 37.1 4.88 33.99 3.8 33.5L2.11 35.2L2.76 32.53C2.81 32.54 1.83 32.32 1 32.13C1.72 27.37 6 23.42 10.67 23.75C7.42 22.33 8.17 22.4 8.98 22.1L12.61 23.03L9.26 20.6C11.91 19.94 13.86 17.43 15.91 15.3C26 8.81 36.77 5.85 48.69 4.79C51.86 2.35 56.21 2.15 59.73 2.79L61.03 1L62.54 2.16L60.72 4.17L62.72 4L63.27 6L61.25 7.45C60.97 9.86 57.01 7.84 58.31 10.58C48.9 18.51 38.65 26.56 27.31 32.6C25.18 33.79 21.95 35.7 19.7 34.02C18.03 35.37 14.93 36.79 12.61 36.12C12.26 37.2 11.51 37.83 10.4 38.13C8.93 38.23 8.92 37.27 8.83 35.97C7.36 35.4 6.08 33.56 5.79 33.64" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2021</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="above" data-history-go="7">
+                                    <span class="absolute vw-left-[-1.09] vw-top-[-1.22] vw-w-[67.31] vw-h-[37.31] lg:left-[-.6px] lg:top-[-.65px] lg:h-[19.8px] lg:w-[35.7px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 67.31 37.31" aria-hidden="true"><path d="M1 29.04C5.18 28.42 5.29 23.97 4.04 20.41C8.97 18.41 13.46 16.22 17.79 15.41C21.3 13.78 27.3 12.31 29.35 7.18C31.81 5.17 33.37 10.89 34.12 6.63C37.47 5.6 37.35 4.46 36.83 2.21C42.27 1.26 48.16 8.2 48.99 1C53.49 2.1 58.8 2.56 66.31 3.1C59.4 5.28 57.16 10.22 55.9 15.63C43.85 23.42 32.64 28.25 19.35 35.15C14.92 36.31 8.84 34.83 3.35 33.33L5.48 31.2L7.72 30.07L1 29.04" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2022</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="above" data-history-go="8">
+                                    <span class="absolute vw-left-[-6.61] vw-top-[-4.35] vw-w-[79.05] vw-h-[45.25] lg:left-[-3.5px] lg:top-[-2.3px] lg:h-[24px] lg:w-[42px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 79.05 45.25" aria-hidden="true"><path d="M67.16 9.55C71.51 8.72 73.77 4.42 78.05 2.9C77.58 10.64 67.61 8.39 67.02 15.78C63.81 17.46 60.71 19.36 60.46 23.64C49.21 30.13 40.24 39.06 28.44 41C22.93 40.4 17.75 44.25 14.03 39.13L1 35.62L5.58 30.3C3.69 24.73 10.93 20.32 16.09 20.87C17.29 16.28 18.95 13.39 23.5 12.74L23.79 9.94L26.06 8.46L27.12 11.57L36.41 5.38C38.84 9.68 43.11 6.59 45.93 8.26C47.56 4.73 48.67 3.14 51.54 1.86C53.62 1.89 55.96 2.65 57.37 4.34C59.93 2.95 63.1 1.48 65.25 1C63.39 8.92 55.43 3.29 53.2 10.92C58.8 9.82 63.71 7.75 69.57 5.1L67.16 9.55" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2025</span>
+                                </button>
+                            </li>
+                                                        <li>
+                                <button type="button" class="pointer-events-none absolute vw-left-[103.4] vw-top-[481] block cursor-pointer border-0 bg-transparent p-0 text-green-600 opacity-0 transition-[top,opacity,color] duration-700 ease-out data-[state=above]:vw-top-[200] data-[state=below]:vw-top-[560] data-[state=prev]:pointer-events-auto data-[state=prev]:vw-top-[274.17] data-[state=prev]:opacity-100 data-[state=current]:vw-top-[383.27] data-[state=current]:text-green-900 data-[state=current]:opacity-100 data-[state=next]:pointer-events-auto data-[state=next]:vw-top-[480.97] data-[state=next]:opacity-100 lg:left-[300px] lg:top-[208.7px] lg:transition-[left,opacity,color] lg:before:absolute lg:before:-inset-x-[8px] lg:before:-inset-y-[16px] lg:data-[state=above]:left-[40px] lg:data-[state=above]:top-[208.7px] lg:data-[state=below]:top-[208.7px] lg:data-[state=prev]:left-[103.9px] lg:data-[state=prev]:top-[208.7px] lg:data-[state=current]:left-[174.1px] lg:data-[state=current]:top-[208.7px] lg:data-[state=next]:left-[236.9px] lg:data-[state=next]:top-[208.7px]" data-state="prev" data-history-go="9">
+                                    <span class="absolute vw-left-[4.29] vw-top-[1.34] vw-w-[65.68] vw-h-[26.39] lg:left-[2.3px] lg:top-[.7px] lg:h-[14px] lg:w-[34.9px] block"><svg class="block h-full w-full overflow-visible" viewBox="0 0 65.68 26.39" aria-hidden="true"><path d="M41.05 19.77C38.29 20.68 35.32 20.81 33.26 22.86C26.6 24.82 18.54 25.39 11.63 23.22C11.48 24.11 11.41 24.4 11.16 24.54L9.99 23.24C6.64 22.29 3.37 21.25 1 19.4C1.73 15.62 3.19 13.1 6.76 12.64C8.78 10.51 11.79 9.97 14.39 9.57L19.08 7.83C28.2 7.48 37.04 6.18 45.58 3.31C46.93 1.89 48.71 2.21 50.61 2.6L51.07 1L53.13 1.03L53.2 2.72C54.8 1.02 56.12 3.96 57.47 2.4C59.64 3.31 61.4 4.32 64.68 4.54C64.58 5.04 64.33 5.7 63.95 6.65C63.53 6.8 62.9 6.57 62.24 6.21C61.61 7.31 58.56 5.97 60.36 7.89C59.01 8.41 57.06 8.39 55.61 7.72L52.84 8.06C53.4 9.41 49.98 9.6 52.83 10.05C52.62 11.34 51.35 12.59 49.95 13.54C48.87 14.35 48.3 15.23 49.13 16.43C45.76 16.3 42.85 17.37 41.05 19.77" fill="none" stroke="currentColor" stroke-width="0.25"/></svg></span>
+                                    <span class="relative block font-ch font-normal vw-text-[18] leading-none tracking-[.045em] lg:text-[9.56px]">2026</span>
+                                </button>
+                            </li>
+                                                    </ol>
+                        <button type="button" class="absolute vw-left-[121.12] vw-top-[432.76] block vw-h-[10.8] vw-w-[14.83] cursor-pointer border-0 bg-transparent p-0 text-green-900 transition-transform duration-300 before:absolute before:-inset-[calc(12/19.2*1vw)] hover:translate-y-[calc(3/19.2*1vw)] lg:left-[321.3px] lg:top-[540.8px] lg:h-[20.1px] lg:w-[14.7px] lg:before:-inset-[14px]" aria-label="下一個年份" data-history-next>
+                            <svg class="hidden h-full w-full lg:block" viewBox="0 0 17.2 23.62" fill="currentColor" aria-hidden="true"><path d="M9.83 11.81C5.44 10.28 1.27 5.62 0 0L6.81 0C6.79 0.32 6.77 0.64 6.77 0.95C6.77 6.44 11.3 10.41 17.2 11.81C11.3 13.21 6.77 17.18 6.77 22.66C6.77 22.98 6.79 23.3 6.81 23.62L0 23.62C1.27 18 5.44 13.33 9.83 11.81"/></svg>
+                            <svg class="block h-full w-full lg:hidden" viewBox="0 0 14.83 10.8" fill="currentColor" aria-hidden="true"><path d="M7.41 6.17C8.37 3.41 11.3 0.79 14.83 0L14.83 4.28C14.63 4.26 14.43 4.25 14.23 4.25C10.79 4.25 8.29 7.1 7.41 10.8C6.54 7.1 4.04 4.25 0.6 4.25C0.4 4.25 0.2 4.26 0 4.28L0 0C3.53 0.79 6.46 3.41 7.41 6.17"/></svg>
+                        </button>
+                    </nav>
+                </div>
+            </section>
+
+            <!-- ===== 安心原料 ===== -->
+            <section class="relative hidden overflow-hidden bg-green-400 lg:h-[3123.5px]" aria-labelledby="about-natural-title" data-about-panel="ingredients">
+                <h2 class="vw-nofloor absolute left-0 vw-top-[90.86] vw-w-[1920] whitespace-nowrap text-center font-en font-normal vw-text-[161] leading-none tracking-[.018em] text-white-200 lg:top-[47.4px] lg:w-full lg:text-[38px]" id="about-natural-title" lang="en" data-about-heading>NATURAL</h2>
+                <div class="absolute inset-x-0 bottom-0 vw-top-[440] bg-white-200 lg:top-[165px]"></div>
+                <!-- 內容層（桌機的依序排版、手機的置中欄位）會蓋住籤列，籤列需疊在上層才點得到 -->
+<!-- 手機（≤767）：整組以左下角為基準等比放大（--about-tabs-k = 螢幕寬 ÷ 375 × 1.12，由頁尾 script 設定），下緣仍接著白色面板 -->
+<div class="absolute left-0 vw-top-[300] lg:top-[105px] vw-h-[140] vw-w-[1920] z-10 lg:h-[60px] lg:w-full lg:origin-bottom-left lg:scale-[var(--about-tabs-k,1)]">
+    <img src="./images/about-tabs-2.svg" alt="" class="absolute inset-0 block h-full w-full lg:hidden" width="1920" height="140" aria-hidden="true">
+    <!-- 手機與平板：籤的形狀用手機稿（固定 350px 寬），面板上緣再往右延伸到螢幕邊緣 -->
+    <img src="./images/about-tabs-2-sp.svg" alt="" class="absolute left-0 top-0 hidden h-[60px] w-[350px] max-w-none lg:block" width="350" height="60" aria-hidden="true">
+    <span class="absolute bottom-0 left-[350px] right-0 hidden rounded-tr-[10px] border-0 border-t-[.5px] border-solid border-gray-600/60 bg-white-200 lg:block lg:top-[40.25px]" aria-hidden="true"></span>
+
+    <div role="tablist" aria-label="關於我們">
+                        <button type="button" role="tab" class="group absolute vw-left-[0] vw-w-[200] lg:left-0 lg:w-[95px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="false" data-about-tab="brand-history">
+            <span class="absolute vw-left-[98.22] vw-top-[33.96] lg:left-[19.2px] lg:top-[10.41px] lg:text-[11px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">品牌沿革</span>
+            <span class="absolute vw-left-[99.31] top-[calc(38.99/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[15px] lg:top-[23.69px] lg:text-[7px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">BRAND HISTORY</span>
+        </button>
+                        <button type="button" role="tab" class="group absolute vw-left-[215] vw-w-[225] lg:left-[95px] lg:w-[95px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="true" data-about-tab="ingredients">
+            <span class="absolute vw-left-[103.24] vw-top-[25.16] lg:left-[13.3px] lg:top-[14.38px] lg:text-[12px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">安心原料</span>
+            <span class="absolute vw-left-[108.41] top-[calc(30.2/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[19.1px] lg:top-[29.7px] lg:text-[9px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">NATURAL</span>
+        </button>
+                        <button type="button" role="tab" class="group absolute vw-left-[450] vw-w-[225] lg:left-[190px] lg:w-[100px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="false" data-about-tab="green-charity">
+            <span class="absolute vw-left-[104.22] vw-top-[33.96] lg:left-[16.5px] lg:top-[11.31px] lg:text-[11px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">綠光公益</span>
+            <span class="absolute vw-left-[103.41] top-[calc(38.99/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[3.3px] lg:top-[25.11px] lg:text-[6.5px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">GREEN LIGHT PROJECT</span>
+        </button>
+            </div>
+
+    <!-- 備註：會像跑馬燈的方式移動（手機稿的籤列沒有跑馬燈）。每句寬度＝字寬＋右側 25 的空隙（1920 寬時約 186；字變大時跟著變寬，不會互相重疊），緩慢移動 -->
+    <div class="absolute vw-left-[700] vw-top-[32.5] vw-h-[49.2] vw-w-[1149.5] overflow-hidden lg:hidden" aria-hidden="true">
+        <div class="flex w-max font-en vw-text-[15.4] vw-leading-[47] tracking-[.02em] text-white-200" lang="en" data-about-marquee>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                    </div>
+    </div>
+</div>
+    
+                <!-- 背景筆刷：五個區塊分開裁切，各自依設計稿位置接上（底色與面板相同） -->
+                <img src="./images/about-brush-natural-1.png" alt="" class="pointer-events-none lg:hidden absolute vw-left-[1281] vw-top-[530] block vw-h-[1106] vw-w-[639] max-w-none" width="639" height="1106" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-2.png" alt="" class="pointer-events-none lg:hidden absolute vw-left-[0] vw-top-[1161] block vw-h-[1181] vw-w-[761] max-w-none" width="761" height="1181" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-3.png" alt="" class="pointer-events-none lg:hidden absolute vw-left-[1190] vw-top-[2981] block vw-h-[1260] vw-w-[730] max-w-none" width="730" height="1260" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-4.png" alt="" class="pointer-events-none lg:hidden absolute vw-left-[0] vw-top-[4291] block vw-h-[1156] vw-w-[662] max-w-none" width="662" height="1156" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-5.png" alt="" class="pointer-events-none lg:hidden absolute vw-left-[1321] vw-top-[5441] block vw-h-[607] vw-w-[599] max-w-none" width="599" height="607" loading="lazy" aria-hidden="true">
+
+                <!-- 手機與平板的背景筆刷（手機稿的構圖，同樣分塊裁切） -->
+                <img src="./images/about-brush-natural-sp-1.png" alt="" class="pointer-events-none absolute left-0 top-[165px] h-[589.7px] w-[119.83px] hidden max-w-none lg:block" width="240" height="1180" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-sp-2.png" alt="" class="pointer-events-none absolute right-0 top-[296.44px] h-[533.44px] w-[262.62px] hidden max-w-none lg:block" width="526" height="1068" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-sp-3.png" alt="" class="pointer-events-none absolute left-0 top-[905.59px] h-[546.83px] w-[274.52px] hidden max-w-none lg:block" width="550" height="1094" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-sp-4.png" alt="" class="pointer-events-none absolute right-0 top-[1657.84px] h-[565.62px] w-[297.3px] hidden max-w-none lg:block" width="595" height="1132" loading="lazy" aria-hidden="true">
+                <img src="./images/about-brush-natural-sp-5.png" alt="" class="pointer-events-none absolute left-0 top-[2613.52px] h-[509.98px] w-[252.1px] hidden max-w-none lg:block" width="505" height="1020" loading="lazy" aria-hidden="true">
+
+                <!-- 桌機：五段左右圖文依序排列（flex 列＋margin，不用絕對定位），1920 寬時位置與設計稿相同；
+                     照片固定 vw 尺寸，文字組以 vw-max-w 限制寬度、與照片之間以 vw 的 margin 留間距，字變大放不下時內文在欄內換行。
+                     手機與平板：此層改為以 375px 手機稿為基準置中的定位層，各元素依手機稿絕對定位（lg:） -->
+                <div class="relative vw-pb-[309.69] vw-pt-[638.98] lg:absolute lg:inset-x-0 lg:inset-y-0 lg:mx-auto lg:block lg:w-[375px] lg:p-0">
+                                                <!-- data-about-anchor：網址帶 #ingredients-<key>（首頁嚴選原料的 MORE）時，開啟本分頁並捲到這個區塊 -->
+                <article class="flex items-start vw-pl-[240.7] lg:contents" data-about-item data-about-anchor="ingredients-milk">
+                    <!-- 照片外圈的點狀虛線依使用者指示先拿掉（圖檔 images/about-outline-*.svg 仍保留，之後要加回來可再接上） -->
+                    <div class="flex-none vw-w-[682.83] aspect-[682.83/648.52] overflow-hidden [clip-path:url(#about-clip-milk)] lg:absolute lg:left-[58.67px] lg:top-[211.15px] lg:h-[244.72px] lg:w-[257.67px] " data-about-reveal="photo">
+                        <!-- 手機稿的裁切範圍與桌機不同，觸控版改用手機稿裁切的圖 -->
+                        <picture>
+                            <source media="(max-width: 1024px)" srcset="./images/about-natural-milk-sp.jpg" width="644" height="612">
+                            <img src="./images/about-natural-milk.jpg" alt="手提一瓶綠光鮮奶" class="img-cover object-center" loading="lazy">
+                        </picture>
+                    </div>
+                    <!-- 文字組：直排標籤在左、英文標題與內文在右（兩欄 grid；標籤跨兩列） -->
+                    <div class="grid flex-none grid-cols-[auto_auto] grid-rows-[auto_1fr] items-start justify-start vw-ml-[120.77] vw-mt-[164.61] lg:contents">
+                    <h3 class="contents">
+                        <!-- 直排標籤：外層只負責放到版面上的位置；裡面是直排文字流，用 padding 推出文字與綠底邊緣的距離，高度跟著字數走。
+                             要調整：上下左右留白改 pt／pb／pl／pr，字距改 tracking，句點的位置改它的 mt（上下）與 left（左右） -->
+                        <span class="writing-vertical col-start-1 row-span-2 row-start-1 vw-mt-[4] block whitespace-nowrap bg-green-900 font-ch font-medium text-white leading-none vw-pt-[11.2] vw-pb-[1.9] vw-pl-[5.4] vw-pr-[6.6] vw-text-[34] tracking-[calc(8.2/19.2*1vw)] lg:absolute lg:m-0 lg:left-[64.4px] lg:top-[203.6px] lg:pb-[2.7px] lg:pl-[5.8px] lg:pr-[5.8px] lg:pt-[5.1px] lg:text-[18.6px] lg:tracking-[4.47px]" data-about-reveal="label"><span>綠光鮮奶</span><span class="relative font-normal tracking-normal vw-text-[27] vw-mt-[-11.4] vw-left-[16.2] lg:left-[7.5px] lg:mt-[-6.4px] lg:text-[14.44px]" aria-hidden="true">。</span></span>
+                        <span class="col-start-2 row-start-1 vw-ml-[38.61] block whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.06em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[491.5px]" lang="en" data-about-reveal="up">/ milksha Milk /</span>
+                    </h3>
+                    <!-- 手機與平板：不照桌機的斷行，整段置中自然換行 -->
+                    <p class="col-start-2 row-start-2 vw-ml-[68.81] vw-mt-[57.27] vw-max-w-[509.83] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.28em] text-green-600 [font-feature-settings:&#039;halt&#039;] [text-wrap:pretty] lg:absolute lg:m-0 lg:max-w-none lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[546.6px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">迷客夏自家鮮奶品牌，嚴選鮮乳原料，</span><span class="block floor:inline lg:inline">堅持使用100%成分無調整鮮乳，</span><span class="block floor:inline lg:inline">保留每一滴鮮奶的自然原味。</span>                    </p>
+                    </div>
+                </article>
+                                                <div class="vw-ml-[153.69] h-px vw-w-[1612.6] vw-mt-[217.69] bg-green-600 lg:top-[729.9px] lg:absolute lg:m-0 lg:left-[38.2px] lg:h-[.5px] lg:w-[297px] lg:bg-green" aria-hidden="true"></div>
+                                <!-- data-about-anchor：網址帶 #ingredients-<key>（首頁嚴選原料的 MORE）時，開啟本分頁並捲到這個區塊 -->
+                <article class="flex items-start vw-mt-[236.85] vw-pl-[265.8] lg:contents" data-about-item data-about-anchor="ingredients-sugar">
+                    <!-- 照片外圈的點狀虛線依使用者指示先拿掉（圖檔 images/about-outline-*.svg 仍保留，之後要加回來可再接上） -->
+                    <div class="flex-none order-2 vw-w-[694.69] aspect-[694.69/659.79] overflow-hidden [clip-path:url(#about-clip-sugar)] lg:absolute lg:left-[57.28px] lg:top-[800.35px] lg:h-[247.36px] lg:w-[260.45px] " data-about-reveal="photo">
+                        <!-- 手機稿的裁切範圍與桌機不同，觸控版改用手機稿裁切的圖 -->
+                        <picture>
+                            <source media="(max-width: 1024px)" srcset="./images/about-natural-sugar-sp.jpg" width="651" height="618">
+                            <img src="./images/about-natural-sugar.jpg" alt="手炒黑糖塊特寫" class="img-cover object-center" loading="lazy">
+                        </picture>
+                    </div>
+                    <!-- 文字組：直排標籤在左、英文標題與內文在右（兩欄 grid；標籤跨兩列） -->
+                    <div class="grid flex-none grid-cols-[auto_auto] grid-rows-[auto_1fr] items-start justify-start order-1 w-full vw-max-w-[628.09] vw-mr-[114.06] vw-mt-[199.35] lg:contents">
+                    <h3 class="contents">
+                        <!-- 直排標籤：外層只負責放到版面上的位置；裡面是直排文字流，用 padding 推出文字與綠底邊緣的距離，高度跟著字數走。
+                             要調整：上下左右留白改 pt／pb／pl／pr，字距改 tracking，句點的位置改它的 mt（上下）與 left（左右） -->
+                        <span class="writing-vertical col-start-1 row-span-2 row-start-1 vw-mt-[4.41] block whitespace-nowrap bg-green-900 font-ch font-medium text-white leading-none vw-pt-[11.2] vw-pb-[1.9] vw-pl-[5.4] vw-pr-[6.6] vw-text-[34] tracking-[calc(8.2/19.2*1vw)] lg:absolute lg:m-0 lg:left-[64.4px] lg:top-[788.4px] lg:pb-[2.7px] lg:pl-[5.8px] lg:pr-[5.8px] lg:pt-[5.1px] lg:text-[18.6px] lg:tracking-[4.47px]" data-about-reveal="label"><span>手炒黑糖</span><span class="relative font-normal tracking-normal vw-text-[27] vw-mt-[-11.4] vw-left-[16.2] lg:left-[7.5px] lg:mt-[-6.4px] lg:text-[14.44px]" aria-hidden="true">。</span></span>
+                        <span class="col-start-2 row-start-1 vw-ml-[39.7] block whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.06em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[1076.3px]" lang="en" data-about-reveal="up">/ Brown Sugar /</span>
+                    </h3>
+                    <!-- 手機與平板：不照桌機的斷行，整段置中自然換行 -->
+                    <p class="col-start-2 row-start-2 vw-ml-[78.02] vw-mt-[33.56] vw-max-w-[504.09] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.28em] text-green-600 [font-feature-settings:&#039;halt&#039;] [text-wrap:pretty] lg:absolute lg:m-0 lg:max-w-none lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[1131.3px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">於門市手工慢熬、細心拌炒，</span><span class="block floor:inline lg:inline">炒出恰到好處的焦糖香氣，甜香不膩口。</span>                    </p>
+                    </div>
+                </article>
+                                                <div class="vw-ml-[153.69] h-px vw-w-[1612.6] vw-mt-[206.56] bg-green/50 lg:top-[1316.4px] lg:absolute lg:m-0 lg:left-[38.2px] lg:h-[.5px] lg:w-[297px] lg:bg-green" aria-hidden="true"></div>
+                                <!-- data-about-anchor：網址帶 #ingredients-<key>（首頁嚴選原料的 MORE）時，開啟本分頁並捲到這個區塊 -->
+                <article class="flex items-start vw-mt-[209.73] vw-pl-[247.42] lg:contents" data-about-item data-about-anchor="ingredients-taro">
+                    <!-- 照片外圈的點狀虛線依使用者指示先拿掉（圖檔 images/about-outline-*.svg 仍保留，之後要加回來可再接上） -->
+                    <div class="flex-none vw-w-[676.14] aspect-[676.14/744.75] overflow-hidden [clip-path:url(#about-clip-taro)] lg:absolute lg:left-[70.15px] lg:top-[1386.6px] lg:h-[267.42px] lg:w-[242.78px] " data-about-reveal="photo">
+                        <!-- 手機稿的裁切範圍與桌機不同，觸控版改用手機稿裁切的圖 -->
+                        <picture>
+                            <source media="(max-width: 1024px)" srcset="./images/about-natural-taro-sp.jpg" width="607" height="669">
+                            <img src="./images/about-natural-taro.jpg" alt="搗製綿密的芋泥特寫" class="img-cover object-center" loading="lazy">
+                        </picture>
+                    </div>
+                    <!-- 文字組：直排標籤在左、英文標題與內文在右（兩欄 grid；標籤跨兩列） -->
+                    <div class="grid flex-none grid-cols-[auto_auto] grid-rows-[auto_1fr] items-start justify-start vw-ml-[119.24] vw-mt-[175.47] lg:contents">
+                    <h3 class="contents">
+                        <!-- 直排標籤：外層只負責放到版面上的位置；裡面是直排文字流，用 padding 推出文字與綠底邊緣的距離，高度跟著字數走。
+                             要調整：上下左右留白改 pt／pb／pl／pr，字距改 tracking，句點的位置改它的 mt（上下）與 left（左右） -->
+                        <span class="writing-vertical col-start-1 row-span-2 row-start-1  block whitespace-nowrap bg-green-900 font-ch font-medium text-white leading-none vw-pt-[11.2] vw-pb-[1.9] vw-pl-[5.4] vw-pr-[6.6] vw-text-[34] tracking-[calc(8.2/19.2*1vw)] lg:absolute lg:m-0 lg:left-[61.1px] lg:top-[1397.9px] lg:pb-[2.7px] lg:pl-[5.8px] lg:pr-[5.8px] lg:pt-[5.1px] lg:text-[18.6px] lg:tracking-[4.47px]" data-about-reveal="label"><span>綿密芋頭</span><span class="relative font-normal tracking-normal vw-text-[27] vw-mt-[-11.4] vw-left-[16.2] lg:left-[7.5px] lg:mt-[-6.4px] lg:text-[14.44px]" aria-hidden="true">。</span></span>
+                        <span class="col-start-2 row-start-1 vw-ml-[51.81] vw-mt-[0.21] block whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.06em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[1682.5px]" lang="en" data-about-reveal="up">/ Real Taro /</span>
+                    </h3>
+                    <!-- 手機與平板：不照桌機的斷行，整段置中自然換行 -->
+                    <p class="col-start-2 row-start-2 vw-ml-[84.11] vw-mt-[44.65] vw-max-w-[504.09] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.28em] text-green-600 [font-feature-settings:&#039;halt&#039;] [text-wrap:pretty] lg:absolute lg:m-0 lg:max-w-none lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[1739.6px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">嚴選台灣在地檳榔心芋頭中段最精華部位，</span><span class="block floor:inline lg:inline">不添加香精、色素，門市手工蒸煮壓拌，</span><span class="block floor:inline lg:inline">保留綿密口感與濃郁芋香。</span>                    </p>
+                    </div>
+                </article>
+                                                <div class="vw-ml-[153.69] h-px vw-w-[1612.6] vw-mt-[143.52] bg-green/50 lg:top-[1871.6px] lg:absolute lg:m-0 lg:left-[38.2px] lg:h-[.5px] lg:w-[297px] lg:bg-green" aria-hidden="true"></div>
+                                <!-- data-about-anchor：網址帶 #ingredients-<key>（首頁嚴選原料的 MORE）時，開啟本分頁並捲到這個區塊 -->
+                <article class="flex items-start vw-mt-[216.9] vw-pl-[257.19] lg:contents" data-about-item data-about-anchor="ingredients-boba">
+                    <!-- 照片外圈的點狀虛線依使用者指示先拿掉（圖檔 images/about-outline-*.svg 仍保留，之後要加回來可再接上） -->
+                    <div class="flex-none order-2 vw-w-[700.14] aspect-[700.14/713.24] overflow-hidden [clip-path:url(#about-clip-boba)] lg:absolute lg:left-[57.85px] lg:top-[1941.04px] lg:h-[256.7px] lg:w-[251.98px] " data-about-reveal="photo">
+                        <!-- 手機稿的裁切範圍與桌機不同，觸控版改用手機稿裁切的圖 -->
+                        <picture>
+                            <source media="(max-width: 1024px)" srcset="./images/about-natural-boba-sp.jpg" width="630" height="642">
+                            <img src="./images/about-natural-boba.jpg" alt="湯匙舀起晶瑩的白玉珍珠" class="img-cover object-center" loading="lazy">
+                        </picture>
+                    </div>
+                    <!-- 文字組：直排標籤在左、英文標題與內文在右（兩欄 grid；標籤跨兩列） -->
+                    <div class="grid flex-none grid-cols-[auto_auto] grid-rows-[auto_1fr] items-start justify-start order-1 w-full vw-max-w-[647.82] vw-mr-[97.82] vw-mt-[189.1] lg:contents">
+                    <h3 class="contents">
+                        <!-- 直排標籤：外層只負責放到版面上的位置；裡面是直排文字流，用 padding 推出文字與綠底邊緣的距離，高度跟著字數走。
+                             要調整：上下左右留白改 pt／pb／pl／pr，字距改 tracking，句點的位置改它的 mt（上下）與 left（左右） -->
+                        <span class="writing-vertical col-start-1 row-span-2 row-start-1 vw-mt-[5.8] block whitespace-nowrap bg-green-900 font-ch font-medium text-white leading-none vw-pt-[11.2] vw-pb-[1.9] vw-pl-[5.4] vw-pr-[6.6] vw-text-[34] tracking-[calc(8.2/19.2*1vw)] lg:absolute lg:m-0 lg:left-[64.4px] lg:top-[1939.4px] lg:pb-[2.7px] lg:pl-[5.8px] lg:pr-[5.8px] lg:pt-[5.1px] lg:text-[18.6px] lg:tracking-[4.47px]" data-about-reveal="label"><span>白玉珍珠</span><span class="relative font-normal tracking-normal vw-text-[27] vw-mt-[-11.4] vw-left-[16.2] lg:left-[7.5px] lg:mt-[-6.4px] lg:text-[14.44px]" aria-hidden="true">。</span></span>
+                        <span class="col-start-2 row-start-1 vw-ml-[46.31] block whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.06em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[2223px]" lang="en" data-about-reveal="up">/ Honey Boba /</span>
+                    </h3>
+                    <!-- 手機與平板：不照桌機的斷行，整段置中自然換行 -->
+                    <p class="col-start-2 row-start-2 vw-ml-[77.92] vw-mt-[41.45] vw-max-w-[523.92] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.28em] text-green-600 [font-feature-settings:&#039;halt&#039;] [text-wrap:pretty] lg:absolute lg:m-0 lg:max-w-none lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[2276.9px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">晶瑩透亮，蘊含溫甜的迷客夏靈魂。</span><span class="block floor:inline lg:inline">堅持無色素&amp;防腐劑，歷經冷熱交替的洗禮，</span><span class="block floor:inline lg:inline">成就粒粒分明、招牌Q彈的極致口感。</span>                    </p>
+                    </div>
+                </article>
+                                                <div class="vw-ml-[153.69] h-px vw-w-[1612.6] vw-mt-[171.66] bg-green/50 lg:top-[2489.3px] lg:absolute lg:m-0 lg:left-[38.2px] lg:h-[.5px] lg:w-[297px] lg:bg-green" aria-hidden="true"></div>
+                                <!-- data-about-anchor：網址帶 #ingredients-<key>（首頁嚴選原料的 MORE）時，開啟本分頁並捲到這個區塊 -->
+                <article class="flex items-start vw-mt-[181.85] vw-pl-[247.43] lg:contents" data-about-item data-about-anchor="ingredients-tea">
+                    <!-- 照片外圈的點狀虛線依使用者指示先拿掉（圖檔 images/about-outline-*.svg 仍保留，之後要加回來可再接上） -->
+                    <div class="flex-none vw-w-[676.13] aspect-[676.13/744.75] overflow-hidden [clip-path:url(#about-clip-tea)] lg:absolute lg:left-[56.61px] lg:top-[2560.87px] lg:h-[240.95px] lg:w-[262.49px] lg:[clip-path:url(#about-clip-tea-sp)]" data-about-reveal="photo">
+                        <!-- 手機稿的裁切範圍與桌機不同，觸控版改用手機稿裁切的圖 -->
+                        <picture>
+                            <source media="(max-width: 1024px)" srcset="./images/about-natural-tea-sp.jpg" width="656" height="602">
+                            <img src="./images/about-natural-tea.jpg" alt="茶葉在茶湯中舒展" class="img-cover object-center" loading="lazy">
+                        </picture>
+                    </div>
+                    <!-- 文字組：直排標籤在左、英文標題與內文在右（兩欄 grid；標籤跨兩列） -->
+                    <div class="grid flex-none grid-cols-[auto_auto] grid-rows-[auto_1fr] items-start justify-start vw-ml-[113.74] vw-mt-[175.65] lg:contents">
+                    <h3 class="contents">
+                        <!-- 直排標籤：外層只負責放到版面上的位置；裡面是直排文字流，用 padding 推出文字與綠底邊緣的距離，高度跟著字數走。
+                             要調整：上下左右留白改 pt／pb／pl／pr，字距改 tracking，句點的位置改它的 mt（上下）與 left（左右） -->
+                        <span class="writing-vertical col-start-1 row-span-2 row-start-1 vw-mt-[3.79] block whitespace-nowrap bg-green-900 font-ch font-medium text-white leading-none vw-pt-[11.2] vw-pb-[1.9] vw-pl-[5.4] vw-pr-[6.6] vw-text-[34] tracking-[calc(8.2/19.2*1vw)] lg:absolute lg:m-0 lg:left-[64.4px] lg:top-[2538.6px] lg:pb-[2.7px] lg:pl-[5.8px] lg:pr-[5.8px] lg:pt-[5.1px] lg:text-[18.6px] lg:tracking-[4.47px]" data-about-reveal="label"><span>嚴選茶葉</span><span class="relative font-normal tracking-normal vw-text-[27] vw-mt-[-11.4] vw-left-[16.2] lg:left-[7.5px] lg:mt-[-6.4px] lg:text-[14.44px]" aria-hidden="true">。</span></span>
+                        <span class="col-start-2 row-start-1 vw-ml-[54.61] block whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.06em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[2834px]" lang="en" data-about-reveal="up">/ Tea Leaves /</span>
+                    </h3>
+                    <!-- 手機與平板：不照桌機的斷行，整段置中自然換行 -->
+                    <p class="col-start-2 row-start-2 vw-ml-[85.11] vw-mt-[41.76] vw-max-w-[504.09] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.28em] text-green-600 [font-feature-settings:&#039;halt&#039;] [text-wrap:pretty] lg:absolute lg:m-0 lg:max-w-none lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[2888.9px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">依不同產區與茶種的香氣特色嚴選茶葉，</span><span class="block floor:inline lg:inline">搭配適合的萃取方式，</span><span class="block floor:inline lg:inline">完整呈現茶湯的香氣、厚度與尾韻。</span>                    </p>
+                    </div>
+                </article>
+                                </div>
+            </section>
+
+            <!-- ===== 綠光公益 ===== -->
+            <section class="relative hidden overflow-hidden bg-green-900 lg:h-[2407.1px]" aria-labelledby="about-green-title" data-about-panel="green-charity">
+                <h2 class="vw-nofloor absolute left-0 vw-top-[109.35] vw-w-[1920] whitespace-pre text-center font-en font-normal vw-text-[161] vw-leading-[193.2] tracking-[.018em] text-white-200 lg:top-[40.8px] lg:w-full lg:pl-[17.4px] lg:text-[38px] lg:leading-[45.6px]" id="about-green-title" lang="en" data-about-heading><span class="block">GREEN LIGHT</span><span class="block vw-pl-[8.8] lg:pl-0">PROJECT </span></h2>
+                <div class="absolute inset-x-0 bottom-0 vw-top-[705.7] bg-white-200 lg:top-[217.2px]"></div>
+                <!-- 內容層（桌機的依序排版、手機的置中欄位）會蓋住籤列，籤列需疊在上層才點得到 -->
+<!-- 手機（≤767）：整組以左下角為基準等比放大（--about-tabs-k = 螢幕寬 ÷ 375 × 1.12，由頁尾 script 設定），下緣仍接著白色面板 -->
+<div class="absolute left-0 vw-top-[565.7] lg:top-[157.2px] vw-h-[140] vw-w-[1920] z-10 lg:h-[60px] lg:w-full lg:origin-bottom-left lg:scale-[var(--about-tabs-k,1)]">
+    <img src="./images/about-tabs-3.svg" alt="" class="absolute inset-0 block h-full w-full lg:hidden" width="1920" height="140" aria-hidden="true">
+    <!-- 手機與平板：籤的形狀用手機稿（固定 350px 寬），面板上緣再往右延伸到螢幕邊緣 -->
+    <img src="./images/about-tabs-3-sp.svg" alt="" class="absolute left-0 top-0 hidden h-[60px] w-[350px] max-w-none lg:block" width="350" height="60" aria-hidden="true">
+    <span class="absolute bottom-0 left-[350px] right-0 hidden rounded-tr-[10px] border-0 border-t-[.5px] border-solid border-gray-600/60 bg-white-200 lg:block lg:top-[40px]" aria-hidden="true"></span>
+
+    <div role="tablist" aria-label="關於我們">
+                        <button type="button" role="tab" class="group absolute vw-left-[0] vw-w-[200] lg:left-0 lg:w-[95px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="false" data-about-tab="brand-history">
+            <span class="absolute vw-left-[98.22] vw-top-[33.96] lg:left-[19.2px] lg:top-[10.41px] lg:text-[11px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">品牌沿革</span>
+            <span class="absolute vw-left-[99.31] top-[calc(38.99/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[15px] lg:top-[23.69px] lg:text-[7px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">BRAND HISTORY</span>
+        </button>
+                        <button type="button" role="tab" class="group absolute vw-left-[215] vw-w-[225] lg:left-[95px] lg:w-[95px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="false" data-about-tab="ingredients">
+            <span class="absolute vw-left-[103.24] vw-top-[33.96] lg:left-[17.8px] lg:top-[13.52px] lg:text-[11px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">安心原料</span>
+            <span class="absolute vw-left-[108.41] top-[calc(38.99/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[26.1px] lg:top-[26.69px] lg:text-[7px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">NATURAL</span>
+        </button>
+                        <button type="button" role="tab" class="group absolute vw-left-[450] vw-w-[225] lg:left-[190px] lg:w-[100px] vw-top-[13] vw-h-[97] lg:top-[5px] lg:h-[50px] cursor-pointer border-0 bg-transparent p-0 text-left aria-selected:cursor-default" aria-selected="true" data-about-tab="green-charity">
+            <span class="absolute vw-left-[104.22] vw-top-[25.16] lg:left-[14.2px] lg:top-[14.18px] lg:text-[12px] -translate-x-1/2 whitespace-nowrap pl-[.135em] font-ch font-[350] vw-text-[21] leading-none tracking-[.135em] lg:translate-x-0 lg:pl-0 text-black-400 transition-opacity duration-300 group-hover:opacity-60 group-aria-selected:opacity-100">綠光公益</span>
+            <span class="absolute vw-left-[103.41] top-[calc(30.2/19.2*1vw+var(--fp,0.0520833vw)*21)] lg:left-[-3.2px] lg:top-[30.48px] lg:text-[7.6px] -translate-x-1/2 whitespace-nowrap pl-[.055em] font-en vw-text-[11] leading-none tracking-[.055em] text-gray-500 lg:translate-x-0 lg:pl-0" lang="en">GREEN LIGHT PROJECT</span>
+        </button>
+            </div>
+
+    <!-- 備註：會像跑馬燈的方式移動（手機稿的籤列沒有跑馬燈）。每句寬度＝字寬＋右側 25 的空隙（1920 寬時約 186；字變大時跟著變寬，不會互相重疊），緩慢移動 -->
+    <div class="absolute vw-left-[700] vw-top-[32.5] vw-h-[49.2] vw-w-[1149.5] overflow-hidden lg:hidden" aria-hidden="true">
+        <div class="flex w-max font-en vw-text-[15.4] vw-leading-[47] tracking-[.02em] text-white-200" lang="en" data-about-marquee>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                        <span class="block shrink-0 vw-pr-[25] whitespace-nowrap">Only The Best For You</span>
+                    </div>
+    </div>
+</div>
+    
+                <!-- 桌機：三段「左文右圖」依序排列（flex 列＋margin，不用絕對定位），1920 寬時位置與設計稿相同；
+                     文字欄以 vw-max-w 固定寬度、右側以 vw 的 margin 留出與圖片的間距；字變大（字級最小 80%）放不下時在欄內換行。
+                     手機與平板：此層改為以 375px 手機稿為基準置中的定位層，各元素依手機稿絕對定位（lg:） -->
+                <div class="relative vw-pb-[69.23] vw-pt-[810.27] lg:absolute lg:inset-x-0 lg:inset-y-0 lg:mx-auto lg:block lg:w-[375px] lg:p-0">
+                <!-- 願景 -->
+                <!-- 整列（文字欄＋圖片）以 vw-max-w 限制寬度（設計稿約 1300），文字欄同樣以 vw-max-w 固定、右側 vw margin 為與圖片的間距 -->
+                <article class="flex w-full vw-max-w-[1296.64] items-start vw-ml-[305.8] lg:contents" data-about-item>
+                    <div class="w-full flex-none vw-max-w-[493.22] vw-mr-[72.59] vw-mt-[29.03] [text-wrap:pretty] lg:contents">
+                    <p class="vw-ml-[-34.82] whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.054em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[254.5px]" lang="en" data-about-reveal="up">/ VISION <span class="lg:hidden"> </span>/</p>
+                    <p class="lap-plus flex lg:absolute lg:m-0 h-[2.0014em] w-[4.0543em] justify-center rounded-full bg-green font-ch font-light vw-text-[14] leading-none tracking-[.21em] pl-[.21em] text-white lg:h-[23.2px] lg:w-[50.9px] lg:text-[12px] vw-mt-[120] lg:left-[162.2px] lg:top-[598.9px]" data-about-reveal="up"><span class="relative top-[.4286em] lg:top-[4.4px]">願景</span></p>
+                    <h3 class="vw-mt-[31.73] lg:whitespace-nowrap font-ch font-medium vw-text-[34] vw-leading-[46.9] tracking-[.241em] text-green-900 [font-feature-settings:'halt'] lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[16px] lg:top-[637.8px] lg:leading-[21.9px]" data-about-reveal="up">
+                        <span class="block floor:inline">以關懷兒少教育為主題，</span><span class="block floor:inline">成為孩子路上的光為初衷。</span>
+                    </h3>
+                    <p class="vw-mt-[37.19] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.273em] text-green-600 [font-feature-settings:&#039;halt&#039;] lg:absolute lg:m-0 lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[711.2px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">自2016年起透過單筆消費滿6杯即捐出6元給</span><span class="block floor:inline lg:inline">公益團體，「買6杯捐6元」已連續11年不間斷，</span><span class="block floor:inline lg:inline">累計捐款金額超過新台幣5,000萬元，幫助全台</span><span class="block floor:inline lg:inline">37家公益團體，累積捐款杯數足以環繞台灣50圈。</span>
+                    </p>
+                    </div>
+                    <!-- 照片與外圈虛線框：照片以 margin 放在外框內，虛線框疊在外層 -->
+                    <div class="relative flex-none vw-h-[574.14] vw-w-[730.83] lg:contents">
+                        <img src="./images/about-outline-squircle.svg" alt="" class="pointer-events-none absolute inset-0 block h-full w-full lg:hidden" width="731" height="574" aria-hidden="true" data-about-reveal="fade">
+                        <img src="./images/about-outline-squircle-sp.svg" alt="" class="pointer-events-none absolute left-[28.7px] top-[315px] hidden h-[249.9px] w-[317.7px] lg:block" width="298" height="234" loading="lazy" aria-hidden="true" data-about-reveal="fade">
+                        <div class="relative vw-ml-[22] vw-mt-[22] vw-h-[530.14] vw-w-[686.82] overflow-hidden [clip-path:url(#about-clip-squircle)] lg:absolute lg:m-0 lg:left-[38.8px] lg:top-[325.2px] lg:h-[229.5px] lg:w-[297.3px]" data-about-reveal="photo">
+                            <img src="./images/about-green-vision.jpg" alt="媽媽與孩子坐在草地上開心擊掌" class="img-cover object-center" width="687" height="530" loading="lazy">
+                        </div>
+                    </div>
+                </article>
+
+                <div class="vw-ml-[159.09] vw-mt-[184.49] h-px vw-w-[1612.6] bg-green/50 lg:absolute lg:m-0 lg:left-[39px] lg:top-[895.1px] lg:h-[.5px] lg:w-[297px] lg:bg-green" aria-hidden="true"></div>
+
+                <!-- 足跡 -->
+                <article class="vw-mt-[155.11] flex w-full vw-max-w-[1308.11] items-start vw-ml-[303.89] lg:contents" data-about-item>
+                    <div class="w-full flex-none vw-max-w-[501.28] vw-mr-[169.83] vw-mt-[26.48] [text-wrap:pretty] lg:contents">
+                    <p class="vw-ml-[-34.7] whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.054em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[951.8px]" lang="en" data-about-reveal="up">/ FOOTPRINTS <span class="lg:hidden"> </span>/</p>
+                    <p class="lap-plus flex lg:absolute lg:m-0 h-[2.0014em] w-[4.0543em] justify-center rounded-full bg-green font-ch font-light vw-text-[14] leading-none tracking-[.21em] pl-[.21em] text-white lg:h-[23.2px] lg:w-[50.9px] lg:text-[12px] vw-mt-[117.82] lg:left-[162px] lg:top-[1262.2px]" data-about-reveal="up"><span class="relative top-[.4286em] lg:top-[4.4px]">足跡</span></p>
+                    <h3 class="vw-ml-[-19.7] vw-mt-[41.48] lg:whitespace-nowrap font-ch font-medium vw-text-[34] leading-none tracking-[.205em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[16px] lg:top-[1303.9px]" data-about-reveal="up">「買6杯捐6元」</h3>
+                    <p class="vw-mt-[43.54] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.273em] text-green-600 [font-feature-settings:&#039;halt&#039;] lg:absolute lg:m-0 lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[1353.9px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">迷客夏期望以簡單、可持續的方式，讓公益行動融入喝手搖</span><span class="block floor:inline lg:inline">飲料的日常，共同傳遞善意，希望這份從一杯飲料開始的力</span><span class="block floor:inline lg:inline">量，能在下一個十年依然持續，把善意帶往更多角落。</span>
+                    </p>
+                    </div>
+                    <!-- 插圖上的「杯」「元」是插圖的一部分，跟著插圖等比縮放（vw-nofloor：不套字級最小 80%） -->
+                    <div class="vw-nofloor relative flex-none vw-h-[455] vw-w-[637] lg:absolute lg:left-[33.4px] lg:top-[1013.2px] lg:h-[214.6px] lg:w-[300.1px]" data-about-reveal="up">
+                        <img src="./images/about-green-footprints.png" alt="頂著六杯飲料的人，與投入六元的捐款箱插畫" class="block h-full w-full lg:hidden" width="637" height="455" loading="lazy">
+                        <!-- 手機稿的插圖排列與桌機不同（6 元的位置較靠右），另用手機版 -->
+                        <img src="./images/about-green-footprints-sp.png" alt="頂著六杯飲料的人，與投入六元的捐款箱插畫" class="hidden h-full w-full lg:block" width="300" height="215" loading="lazy">
+                    </div>
+                </article>
+
+                <div class="vw-ml-[153.69] vw-mt-[179.3] h-px vw-w-[1612.6] bg-green/50 lg:absolute lg:m-0 lg:left-[39px] lg:top-[1498.5px] lg:h-[.5px] lg:w-[297px] lg:bg-green" aria-hidden="true"></div>
+
+                <!-- 累積 -->
+                <article class="vw-mt-[60.18] flex w-full vw-max-w-[1497.9] items-start vw-ml-[305.8] lg:contents" data-about-item>
+                    <div class="w-full flex-none vw-max-w-[578.98] vw-mr-[97.52] vw-mt-[121.91] [text-wrap:pretty] lg:contents">
+                    <p class="vw-ml-[-34.11] whitespace-pre font-en font-normal vw-text-[40] leading-none tracking-[.054em] text-green-900 lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[26px] lg:top-[1569.5px]" lang="en" data-about-reveal="up">/ ACCUMULATION <span class="lg:hidden"> </span>/</p>
+                    <p class="lap-plus flex lg:absolute lg:m-0 h-[2.0014em] w-[4.0543em] justify-center rounded-full bg-green font-ch font-light vw-text-[14] leading-none tracking-[.21em] pl-[.21em] text-white lg:h-[23.2px] lg:w-[50.9px] lg:text-[12px] vw-mt-[121] lg:left-[161.9px] lg:top-[2019.3px]" data-about-reveal="up"><span class="relative top-[.4286em] lg:top-[4.4px]">累積</span></p>
+                    <h3 class="vw-ml-[1.39] vw-mt-[32.93] lg:whitespace-nowrap font-ch font-medium vw-text-[34] vw-leading-[46.9] tracking-[.241em] text-green-900 [font-feature-settings:'halt'] lg:absolute lg:m-0 lg:left-0 lg:w-full lg:text-center lg:text-[16px] lg:top-[2057.4px] lg:leading-[21.9px]" data-about-reveal="up">
+                        <span class="block floor:inline">從一杯飲料開始的力量，</span><span class="block floor:inline">希望能在下一個十年依然持續。</span>
+                    </h3>
+                    <p class="vw-ml-[-0.21] vw-mt-[37.4] lap-plus whitespace-normal font-ch font-normal vw-text-[15.5] vw-leading-[32] tracking-[.273em] text-green-600 [font-feature-settings:&#039;halt&#039;] lg:absolute lg:m-0 lg:left-[32px] lg:w-[311px] lg:whitespace-normal lg:text-center lg:text-[13.5px] lg:leading-[26px] lg:tracking-[.208em] lg:top-[2132.6px]" data-about-reveal="up">
+                        <span class="block floor:inline lg:inline">本年度資助「大米缸永續關懷協會」提供弱勢兒少健康糧食</span><span class="block floor:inline lg:inline">與食農教育；「ihope愛希望全人關懷協會」以陪讀、照顧</span><span class="block floor:inline lg:inline">及體育守護兒少；「介惠基金會」培力婦女照顧偏鄉弱勢；「</span><span class="block floor:inline lg:inline">陽光社會福利基金會」關懷顏損及燒傷孩子。</span>
+                    </p>
+                    </div>
+
+                    <!-- 備註：數字滑到該頁面會跳轉；箭頭可切換，未操作時自動輪播 -->
+                    <!-- 輪播（插畫、數字、說明為一組，跟著外框等比縮放：vw-nofloor） -->
+                    <div class="vw-nofloor relative flex-none vw-h-[898.6] vw-w-[821.4] lg:absolute lg:left-0 lg:top-[1620px] lg:h-[380px] lg:w-[375px]" data-accumulation>
+                        <img src="./images/about-outline-oval.svg" alt="" class="pointer-events-none absolute vw-left-[154.7] vw-top-[138.9] block vw-h-[613.13] vw-w-[475.19] lg:hidden" width="475" height="613" loading="lazy" aria-hidden="true">
+                        <img src="./images/about-outline-oval-sp.svg" alt="" class="pointer-events-none absolute left-[61.8px] top-[23px] hidden h-[323.3px] w-[251px] lg:block" width="251" height="323" loading="lazy" aria-hidden="true">
+
+                        <div class="splide absolute inset-0" aria-label="綠光公益累積成果" data-accumulation-splide>
+                            <div class="splide__track h-full">
+                                <ul class="splide__list h-full">
+                                                                        <li class="splide__slide relative h-full">
+                                        <h4 class="absolute vw-left-[288.28] vw-top-[115.1] block vw-h-[60.15] vw-w-[208.03] rounded-full bg-green-800 text-center font-ch font-medium vw-text-[28] leading-none tracking-[.18em] text-white-200 lg:left-[133px] lg:top-[11.5px] lg:h-[31.5px] lg:w-[109.1px] lg:text-[14px]" data-accumulation-label><span class="relative vw-top-[12.2] block lg:top-[7px]">公益團體</span></h4>
+                                        <img src="./images/about-green-house.png" alt="住著許多家庭的房子插畫" class="absolute block lg:left-[102.5px] lg:top-[89px] lg:h-[165.3px] lg:w-[165.3px] vw-left-[230.3] vw-top-[262.3] vw-h-[315.57] vw-w-[315.57]" width="316" height="316" loading="lazy" data-accumulation-art>
+                                        <p class="absolute vw-left-[42.3] vw-top-[632.9] flex vw-w-[700] items-baseline justify-center vw-gap-[2.5] whitespace-nowrap font-ch font-medium text-green-800 lg:hidden" aria-hidden="true">
+                                            <span class="block vw-text-[123.75] leading-none tracking-[.01em]" data-count-to="37">37</span>
+                                                                                        <span class="block vw-text-[60.4] leading-none">家</span>
+                                                                                    </p>
+                                        <!-- 手機與平板：數字與單位和桌機相同，只換成手機稿的字級（第 2 張同樣以數字 50,000,000 呈現，不用中文數字；位數多所以字級縮小、基線不變） -->
+                                        <p class="absolute left-0 top-[285.8px] text-[65px] hidden w-full items-baseline justify-center gap-[1.2px] whitespace-nowrap font-ch font-medium text-green-800 lg:flex" aria-hidden="true">
+                                            <span class="block leading-none tracking-[.01em]" data-count-to="37">37</span>
+                                                                                        <span class="block text-[31px] leading-none">家</span>
+                                                                                    </p>
+                                        <p class="absolute vw-left-[92.3] vw-top-[768.4] lg:top-[355px] lap-plus vw-w-[600] whitespace-nowrap text-center font-ch font-normal vw-text-[17] leading-none tracking-[.258em] text-green lg:left-0 lg:w-full lg:pl-[.258em] lg:text-[13px]">累計幫助全台<span class="mr-[.18em] tracking-[.06em]">37</span>家公益團體</p>
+                                    </li>
+                                                                        <li class="splide__slide relative h-full">
+                                        <h4 class="absolute vw-left-[288.28] vw-top-[115.1] block vw-h-[60.15] vw-w-[208.03] rounded-full bg-green-800 text-center font-ch font-medium vw-text-[28] leading-none tracking-[.18em] text-white-200 lg:left-[133px] lg:top-[11.5px] lg:h-[31.5px] lg:w-[109.1px] lg:text-[14px]" data-accumulation-label><span class="relative vw-top-[12.2] block lg:top-[7px]">捐款金額</span></h4>
+                                        <img src="./images/about-green-donation.png" alt="把硬幣疊上錢幣堆的手插畫" class="absolute block lg:left-[63.2px] lg:top-[105.8px] lg:h-[154.4px] lg:w-[200.2px] vw-left-[155.2] vw-top-[294.4] vw-h-[294.77] vw-w-[382.36]" width="382" height="295" loading="lazy" data-accumulation-art>
+                                        <p class="absolute vw-left-[42.3] vw-top-[632.9] flex vw-w-[700] items-baseline justify-center vw-gap-[2.5] whitespace-nowrap font-ch font-medium text-green-800 lg:hidden" aria-hidden="true">
+                                            <span class="block vw-text-[123.75] leading-none tracking-[.01em]" data-count-to="50000000">50,000,000</span>
+                                                                                    </p>
+                                        <!-- 手機與平板：數字與單位和桌機相同，只換成手機稿的字級（第 2 張同樣以數字 50,000,000 呈現，不用中文數字；位數多所以字級縮小、基線不變） -->
+                                        <p class="absolute left-0 top-[301.7px] text-[48px] hidden w-full items-baseline justify-center gap-[1.2px] whitespace-nowrap font-ch font-medium text-green-800 lg:flex" aria-hidden="true">
+                                            <span class="block leading-none tracking-[.01em]" data-count-to="50000000">50,000,000</span>
+                                                                                    </p>
+                                        <p class="absolute vw-left-[92.3] vw-top-[789] lg:top-[364px] lap-plus vw-w-[600] whitespace-nowrap text-center font-ch font-normal vw-text-[17] leading-none tracking-[.258em] text-green lg:left-0 lg:w-full lg:pl-[.258em] lg:text-[13px]">累計捐款金額超過新台幣<span class="mr-[.18em] tracking-[.06em]">5,000</span>萬元</p>
+                                    </li>
+                                                                        <li class="splide__slide relative h-full">
+                                        <h4 class="absolute vw-left-[288.28] vw-top-[115.1] block vw-h-[60.15] vw-w-[208.03] rounded-full bg-green-800 text-center font-ch font-medium vw-text-[28] leading-none tracking-[.18em] text-white-200 lg:left-[133px] lg:top-[11.5px] lg:h-[31.5px] lg:w-[109.1px] lg:text-[14px]" data-accumulation-label><span class="relative vw-top-[12.2] block lg:top-[7px]">捐款杯數</span></h4>
+                                        <img src="./images/about-green-taiwan.png" alt="飲料杯環繞台灣一圈的插畫" class="absolute block lg:left-[124.4px] lg:top-[107.4px] lg:h-[160.9px] lg:w-[133.7px] vw-left-[272.1] vw-top-[297.4] vw-h-[307.31] vw-w-[255.21]" width="255" height="307" loading="lazy" data-accumulation-art>
+                                        <p class="absolute vw-left-[42.3] vw-top-[632.9] flex vw-w-[700] items-baseline justify-center vw-gap-[2.5] whitespace-nowrap font-ch font-medium text-green-800 lg:hidden" aria-hidden="true">
+                                            <span class="block vw-text-[123.75] leading-none tracking-[.01em]" data-count-to="50">50</span>
+                                                                                        <span class="block vw-text-[60.4] leading-none">圈</span>
+                                                                                    </p>
+                                        <!-- 手機與平板：數字與單位和桌機相同，只換成手機稿的字級（第 2 張同樣以數字 50,000,000 呈現，不用中文數字；位數多所以字級縮小、基線不變） -->
+                                        <p class="absolute left-0 top-[285.8px] text-[65px] hidden w-full items-baseline justify-center gap-[1.2px] whitespace-nowrap font-ch font-medium text-green-800 lg:flex" aria-hidden="true">
+                                            <span class="block leading-none tracking-[.01em]" data-count-to="50">50</span>
+                                                                                        <span class="block text-[31px] leading-none">圈</span>
+                                                                                    </p>
+                                        <p class="absolute vw-left-[92.3] vw-top-[768.4] lg:top-[355px] lap-plus vw-w-[600] whitespace-nowrap text-center font-ch font-normal vw-text-[17] leading-none tracking-[.258em] text-green lg:left-0 lg:w-full lg:pl-[.258em] lg:text-[13px]">累積捐款杯數足以環繞台灣<span class="mr-[.18em] tracking-[.06em]">50</span>圈。</p>
+                                    </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+
+                        <button type="button" class="absolute vw-left-[63.01] vw-top-[441.89] block vw-h-[23.62] vw-w-[17.2] cursor-pointer border-0 bg-transparent p-0 text-green-900 transition-transform duration-300 before:absolute before:-inset-[calc(14/19.2*1vw)] hover:-translate-x-[calc(4/19.2*1vw)] lg:left-[27px] lg:top-[166.2px] lg:h-[20.1px] lg:w-[14.7px] lg:before:-inset-[14px]" aria-label="上一則" data-accumulation-prev>
+                            <svg class="block h-full w-full" viewBox="0 0 17.2 23.62" fill="currentColor" aria-hidden="true"><path d="M7.37 11.81C11.77 10.28 15.94 5.62 17.2 0L10.39 0C10.42 0.32 10.43 0.64 10.43 0.95C10.43 6.44 5.9 10.41 0 11.81C5.9 13.21 10.43 17.18 10.43 22.66C10.43 22.98 10.42 23.3 10.39 23.62L17.2 23.62C15.94 18 11.77 13.33 7.37 11.81"/></svg>
+                        </button>
+                        <button type="button" class="absolute vw-left-[704.38] vw-top-[441.89] block vw-h-[23.62] vw-w-[17.2] cursor-pointer border-0 bg-transparent p-0 text-green-900 transition-transform duration-300 before:absolute before:-inset-[calc(14/19.2*1vw)] hover:translate-x-[calc(4/19.2*1vw)] lg:left-[333.3px] lg:top-[166.2px] lg:h-[20.1px] lg:w-[14.7px] lg:before:-inset-[14px]" aria-label="下一則" data-accumulation-next>
+                            <svg class="block h-full w-full" viewBox="0 0 17.2 23.62" fill="currentColor" aria-hidden="true"><path d="M9.83 11.81C5.44 10.28 1.27 5.62 0 0L6.81 0C6.79 0.32 6.77 0.64 6.77 0.95C6.77 6.44 11.3 10.41 17.2 11.81C11.3 13.21 6.77 17.18 6.77 22.66C6.77 22.98 6.79 23.3 6.81 23.62L0 23.62C1.27 18 5.44 13.33 9.83 11.81"/></svg>
+                        </button>
+                    </div>
+                </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="relative vw-h-[724] bg-green text-white-100 lg:h-[598px]">
+    <!-- 選單：每欄最小寬度為設計稿的 vw 寬，字變大放不下時依字寬撐開（右側 vw padding 保留欄距、不換行） -->
+    <ul class="absolute vw-left-[207.9] vw-top-[115.1] grid grid-cols-[minmax(calc(175.7/19.2*1vw),max-content)_minmax(calc(178.9/19.2*1vw),max-content)_auto] auto-rows-[minmax(calc(66.1/19.2*1vw),auto)] font-ch font-light vw-text-[25] vw-leading-[66.1] tracking-[.18em] lg:left-[42px] lg:top-[158px] lg:grid-flow-col lg:grid-cols-[118px_auto] lg:grid-rows-[repeat(4,35.9px)] lg:font-[350] lg:text-[15px] lg:leading-[35.9px] lg:tracking-[.135em]" aria-label="網站導覽">
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="about.php" class="link-underline" aria-current="page">關於我們</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="video.php" class="link-underline">媒體報導</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="news.php" class="link-underline">迷客消息</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="products.php" class="link-underline">飲品介紹</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="store.php" class="link-underline">全球據點</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="join.php" class="link-underline">加盟專區</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="contact.php" class="link-underline">聯絡我們</a></li>
+                <li class="whitespace-nowrap vw-pr-[57.7] lg:pr-0"><a href="recruit.php" class="link-underline">人才招募</a></li>
+            </ul>
+
+    <a href="index.php" class="absolute vw-left-[1438.9] vw-top-[139.1] block vw-w-[276.7] lg:left-[40px] lg:top-[49.4px] lg:w-[115.8px]" aria-label="milksha 迷客夏">
+        <svg class="block h-auto w-full overflow-visible" viewBox="0 0 276.71 155.11" fill="currentColor" aria-hidden="true"><path d="M 46.92 52.84L 34.71 52.84C 32.6 52.84 31.34 51.6 31.34 49.74C 31.34 48.29 31.97 47.26 33.87 45.4L 54.49 25.8C 57.44 22.91 61.02 21.26 64.17 20.64C 66.91 20.02 67.75 19.19 69.64 14.86C 72.38 9.49 73.22 8.25 74.27 8.25C 74.7 8.25 75.33 8.67 75.33 9.49L 75.33 21.26C 75.33 28.27 79.96 32.82 87.11 32.82L 178.87 32.82C 175.92 34.67 171.29 38.8 169.61 45.2C 167.29 54.9 172.55 69.14 182.24 74.1C 191.29 78.84 199.07 75.13 202.44 68.93C 205.39 63.57 205.39 60.68 206.44 57.79C 207.49 54.69 209.6 52.01 212.33 49.74C 214.65 47.68 216.12 44.78 216.12 41.89L 216.12 39.83C 221.59 44.58 224.75 51.39 224.75 62.12L 224.75 93.79L 232.88 91.27L 233.17 91.27L 233.17 60.47C 233.17 39.63 217.8 24.56 196.55 24.56L 87.95 24.56C 84.8 24.56 83.74 23.53 83.74 20.43L 83.74 9.49C 83.74 3.51 79.75 0 74.48 0C 70.91 0 67.12 1.44 63.75 8.05C 61.65 12.38 61.02 12.79 59.54 13.21C 55.96 14.03 52.6 15.89 49.02 19.4L 27.97 39.63C 24.4 43.13 22.71 46.23 22.71 50.36C 22.71 56.55 27.55 61.09 34.29 61.09L 46.49 61.09C 62.5 61.09 74.41 71.81 75.27 86.79L 83.47 84.21C 81.3 66.07 66.18 52.84 46.92 52.84"/><path d="M 79.63 93.85C 76.82 93.85 74.59 96.04 74.59 98.7C 74.59 101.46 76.82 103.65 79.63 103.65C 82.35 103.65 84.58 101.46 84.58 98.7C 84.58 96.04 82.35 93.85 79.63 93.85 M 49.85 109.83C 43.35 109.83 38.21 114.11 35.79 119.53C 33.46 113.26 28.71 109.83 22.21 109.83C 15.81 109.83 10.09 114.3 8.44 119.06L 8.44 110.69L 8.24 110.69L 0 113.16L 0 153.97L 8.44 153.97L 8.44 125.72C 9.7 120.39 13.29 116.3 18.24 116.3C 23.08 116.3 27.84 119.35 27.84 127.24L 27.84 153.97L 36.37 153.97L 36.37 125.72C 38.02 120.29 41.22 116.3 46.36 116.3C 51.4 116.3 55.77 119.35 55.77 127.24L 55.77 153.97L 64.3 153.97L 64.3 125.53C 64.3 115.44 58 109.83 49.85 109.83 M 95.15 91.09L 95.15 153.97L 103.68 153.97L 103.68 88.62L 103.1 88.62Z M 75.27 113.16L 75.27 153.97L 83.7 153.97L 83.7 110.69L 83.51 110.69Z M 150.53 110.69L 144.23 110.69L 123.37 130.66L 123.37 88.62L 122.89 88.62L 114.93 91.1L 114.93 153.97L 123.37 153.97L 123.37 132.85L 141.41 153.97L 152.37 153.97L 130.71 129.35Z M 260.42 109.83C 250.72 109.83 242.57 116.01 243.64 125.72L 251.11 123.43C 250.14 118.2 253.63 113.64 259.45 113.64C 264.98 113.64 268.28 117.63 268.28 124.86L 268.28 126.67L 257.99 130C 248.49 132.85 241.99 136.28 241.99 144.36C 241.99 150.64 247.23 155.11 253.92 155.11C 259.93 155.11 265.27 152.16 268.28 147.59L 268.28 153.97L 276.71 153.97L 276.71 126.1C 276.71 115.25 269.92 109.83 260.42 109.83M 268.28 142.55C 265.95 146.36 262.26 150.07 257.31 150.07C 252.76 150.07 250.14 147.21 250.14 143.12C 250.14 137.51 253.44 135.13 260.61 132.95L 268.28 130.38Z M 217.55 109.83C 211.05 109.83 205.72 114.3 203.78 119.06L 203.78 88.62L 203.49 88.62L 195.34 91.09L 195.34 153.97L 203.78 153.97L 203.78 125.53C 204.75 121.34 208.43 116.3 214.06 116.3C 219.88 116.3 224.63 119.35 224.63 127.81L 224.63 153.97L 233.17 153.97L 233.17 126.1C 233.17 114.97 226.18 109.83 217.55 109.83 M 172.26 128.38C 165.66 126.19 163.43 123.91 163.43 120.1C 163.43 115.82 166.63 113.26 171 113.26C 175.46 113.26 177.98 116.87 178.75 122.1L 186.12 119.72C 184.19 113.73 179.14 109.83 171.67 109.83C 162.46 109.83 156.06 115.16 156.06 121.91C 156.06 128.86 160.52 133.42 169.54 136.46C 176.72 138.84 179.82 140.17 179.82 144.84C 179.82 149.02 176.33 151.59 171.87 151.59C 166.44 151.59 162.85 147.4 161.98 141.6L 154.6 143.88C 156.35 150.35 161.78 155.11 171.48 155.11C 180.11 155.11 187.19 149.78 187.19 142.46C 187.19 133.61 181.18 131.33 172.26 128.38"/></svg>
+    </a>
+
+    <button type="button" class="group absolute vw-left-[1797] vw-top-[130] flex vw-w-[60] cursor-pointer flex-col items-center vw-gap-[7] border-0 bg-transparent vw-py-[8] text-white-100 lg:left-auto lg:right-[10px] lg:top-[41.4px] lg:w-[40px] lg:gap-[4px] lg:py-[8px]" aria-label="回到頁面頂端" data-pagetop>
+        <svg class="block vw-w-[46.4] lg:w-[29.8px] transition-transform duration-[400ms] ease-[cubic-bezier(.3,1.6,.5,1)] group-hover:-translate-y-[calc(10/19.2*1vw)]" viewBox="0 0 46.39 25.76" fill="currentColor" aria-hidden="true"><path d="M 29.16 1.47L 41.47 25.76L 46.39 25.76L 33.5 0L 33.39 0Z M 17.23 1.47L 4.93 25.76L 0 25.76L 12.89 0L 13.01 0Z"/></svg>
+        <span class="writing-vertical font-en vw-text-[18] leading-none tracking-[.14em] vw-ml-[2] lg:ml-[1px] lg:text-[12px]">pagetop</span>
+    </button>
+
+    <div class="absolute vw-left-[207.9] vw-top-[433.4] h-px vw-w-[1506.6] bg-white/55 lg:left-[39px] lg:right-[39px] lg:top-[437.5px] lg:w-auto" aria-hidden="true"></div>
+
+    <!-- 中英兩段一組：英文段以 margin-top 接在中文段下（字變大時跟著往下，不會疊到）；手機與平板此層不產生排版 -->
+    <div class="absolute vw-left-[207.9] vw-top-[464.6] lg:contents">
+    <p class="font-ch font-light lg:absolute vw-text-[18] vw-leading-[35.4] tracking-[.26em] lg:left-[40.8px] lg:top-[469.8px] lg:text-[13.5px] lg:leading-[22px] lg:tracking-[.22em]">
+        <span class="block">懂品味的你<span class="-ml-[.25em]">，</span>值得最好的款待<span class="-ml-[.25em]">。</span></span>
+        <span class="block">迷客夏始終堅持<span class="-ml-[.25em]">：</span>為了你嚴選每一杯</span>
+    </p>
+    <p class="vw-mt-[21.6] font-en text-white-200 lg:absolute lg:mt-0 vw-text-[14.45] vw-leading-[20.3] tracking-[.02em] lg:left-[40.8px] lg:top-[519.9px] lg:text-[11px] lg:leading-[14.7px]" lang="en">
+        <span class="block">Crafted for those who appreciate quality.</span>
+        <span class="block">Only the best for you .</span>
+    </p>
+    </div>
+
+    <!-- 社群圖示、版權文字的右緣對齊分隔線的終點（設計稿 x=1714.5）。以左邊為基準計算（right = 100% − 1714.5 vw），與分隔線、Logo 一致；
+         若用 vw-right，瀏覽器有捲軸時 100vw 含捲軸寬度，會比左邊定位的元素往內縮約一個捲軸寬 -->
+    <div class="absolute right-[calc(100%-1714.5/19.2*1vw)] vw-top-[508.9] lg:left-[40.2px] lg:right-auto lg:top-[344px]">
+        <ul class="flex vw-gap-[30.7] lg:gap-[18.3px]">
+            <li>
+        <a href="https://www.facebook.com/share/1C4kLkfAcw/?mibextid=wwXIfr" class="block vw-w-[33.2] lg:w-[20.8px] text-white transition-transform duration-[350ms] ease-[cubic-bezier(.3,1.6,.5,1)] hover:-translate-y-[calc(5/19.2*1vw)] hover:-rotate-6" aria-label="Facebook" target="_blank" rel="noopener">
+                        <svg class="block h-auto w-full" viewBox="0 0 33.07 33.07" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 26.49 0L 6.58 0C 2.96 0 0 2.96 0 6.58L 0 26.49C 0 30.11 2.96 33.07 6.58 33.07L 16.57 33.07C 15.7 33.07 14.85 33 14.02 32.87C 14.02 31.06 14.02 23.64 14.02 21.75C 13.03 21.75 11.25 21.76 9.97 21.75C 9.97 20.81 9.96 18.77 9.97 17.16C 10.69 17.14 13.19 17.16 14.03 17.13C 14.03 16.09 14.02 15.09 14.02 13.77C 14.01 9.13 17.04 6.47 23.6 7.78C 23.6 8.88 23.6 10.88 23.6 11.69C 18 11.35 19.05 13.58 18.99 17.16C 20.16 17.16 22.71 17.17 23.41 17.17C 23.13 18.98 22.76 21.36 22.7 21.75C 21.37 21.76 20.15 21.76 19 21.77C 19 24.03 19.01 31.6 18.99 32.89C 18.2 33.01 17.4 33.07 16.59 33.07L 26.49 33.07C 30.11 33.07 33.07 30.11 33.07 26.49L 33.07 6.58C 33.07 2.96 30.11 0 26.49 0"/></svg>
+                    </a>
+    </li>
+            <li>
+        <a href="https://www.instagram.com/milksha_tw?vrfl=MW00MHpueTd4dzc1dA==" class="block vw-w-[33.2] lg:w-[20.8px] text-white transition-transform duration-[350ms] ease-[cubic-bezier(.3,1.6,.5,1)] hover:-translate-y-[calc(5/19.2*1vw)] hover:-rotate-6" aria-label="Instagram" target="_blank" rel="noopener">
+                        <svg class="block h-auto w-full" viewBox="0 0 33.48 33.23" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 25.38 5.8C 24.79 5.87 24.3 6.18 24.08 6.5C 23.78 6.92 23.54 7.32 23.63 8.02C 23.76 9.04 24.67 9.9 25.86 9.74C 26.89 9.61 27.74 8.72 27.58 7.52C 27.45 6.52 26.55 5.64 25.38 5.8M 16.27 8.12C 14.29 8.24 12.39 9.02 11.01 10.32C 10.55 10.75 10.37 10.93 9.98 11.42C 8.75 13 8.1 15.05 8.22 17.13C 8.33 18.99 8.94 20.41 9.95 21.78C 11.58 24.01 14.45 25.3 17.26 25.12C 18.93 25.02 20.68 24.37 21.92 23.4L 22.48 22.91C 24.34 21.24 25.41 18.77 25.26 16.12C 25.17 14.59 24.69 13.29 23.97 12.1C 23.62 11.53 23.45 11.35 23.02 10.92C 22.85 10.73 22.7 10.54 22.52 10.35L 21.94 9.88C 20.26 8.67 18.5 7.99 16.27 8.12M 16.47 11.11C 18.04 10.99 19.37 11.6 20.5 12.57C 21.5 13.44 22.17 14.9 22.27 16.32C 22.34 17.43 22.01 18.72 21.4 19.6C 20.4 21.09 18.96 22.03 17.07 22.14C 14.82 22.27 12.8 21.07 11.79 19.11C 10.09 15.83 12.14 11.41 16.47 11.11M 12.38 0.06C 8.95 0.13 6.22 0.17 3.64 2.17C 3.33 2.4 3.05 2.63 2.8 2.92C 2.71 3.02 2.65 3.09 2.57 3.19C 2.14 3.69 2.28 3.53 1.88 4.06C 1.59 4.44 1.34 4.92 1.13 5.41C 0.17 7.63 0.17 10.1 0.14 12.72C 0.11 15.5 0 22.24 0.34 24.89C 0.75 28.09 2.45 30.9 5.5 32.2C 7.74 33.16 10.16 33.17 12.81 33.2C 14.19 33.22 15.58 33.22 16.96 33.21C 18.35 33.2 19.74 33.23 21.12 33.2C 24.61 33.13 27.57 33.04 30.13 30.84C 30.32 30.68 30.53 30.5 30.68 30.33C 33.26 27.52 33.3 24.45 33.35 20.55C 33.38 17.82 33.48 10.95 33.13 8.33C 32.92 6.84 32.33 4.96 31.43 3.82C 30.43 2.54 29.47 1.74 27.96 1.05C 25.9 0.1 23.09 0.08 20.62 0.05C 17.9 0.01 15.1 0 12.38 0.06M 20.82 30.21C 17.47 30.21 14.15 30.27 10.78 30.15C 8.96 30.08 7.06 29.86 5.81 28.97C 3.52 27.33 3.27 25.1 3.17 22.41C 3.07 19.54 3.13 16.12 3.12 13.21C 3.11 11.05 3.07 7.93 4.14 6.09C 4.58 5.33 5.04 4.87 5.7 4.35C 6.04 4.08 6.57 3.83 7 3.67C 7.67 3.41 8.41 3.26 9.18 3.18C 11.42 2.95 15.86 3.03 18.49 3.03C 20.69 3.03 24.55 2.9 26.53 3.69C 26.89 3.83 27.2 3.98 27.51 4.18C 27.66 4.27 27.83 4.38 27.94 4.48C 28.1 4.61 28.18 4.72 28.31 4.84C 28.82 5.31 29.18 5.69 29.54 6.5C 30.52 8.66 30.35 12.12 30.36 14.51C 30.37 17.24 30.42 21.77 30.22 23.96C 30.05 25.91 29.49 27.37 28.24 28.49C 27.48 29.17 26.72 29.55 25.66 29.82C 24.35 30.16 22.25 30.21 20.82 30.21"/></svg>
+                    </a>
+    </li>
+            <li>
+        <a href="https://page.line.me/377nuvye?openQrModal=true" class="block vw-w-[33.2] lg:w-[20.8px] text-white transition-transform duration-[350ms] ease-[cubic-bezier(.3,1.6,.5,1)] hover:-translate-y-[calc(5/19.2*1vw)] hover:-rotate-6" aria-label="LINE" target="_blank" rel="noopener">
+                        <svg class="block h-auto w-full" viewBox="0 0 33.07 33.07" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 25 18.78L 28 18.78C 28.34 18.78 28.44 18.89 28.45 19.23C 28.45 19.58 28.45 19.94 28.44 20.29C 28.44 20.58 28.33 20.7 28.04 20.7C 26.44 20.7 24.85 20.7 23.25 20.7C 22.97 20.7 22.84 20.57 22.84 20.29C 22.84 17.79 22.84 15.29 22.84 12.79C 22.84 12.49 22.96 12.37 23.27 12.37C 24.85 12.37 26.43 12.37 28.01 12.37C 28.33 12.37 28.44 12.48 28.45 12.81C 28.45 13.16 28.45 13.52 28.44 13.87C 28.44 14.18 28.33 14.29 28.02 14.29C 27.01 14.29 26.01 14.29 25.01 14.29L 24.78 14.29L 24.78 15.57L 25.01 15.57C 26 15.57 26.98 15.57 27.97 15.57C 28.35 15.57 28.44 15.68 28.45 16.05C 28.45 16.38 28.45 16.72 28.45 17.06C 28.44 17.38 28.33 17.49 28.01 17.49C 27.01 17.49 26.01 17.49 25.01 17.49L 24.78 17.49L 24.78 18.78ZM 21.22 20.7C 20.87 20.7 20.52 20.69 20.17 20.7C 19.98 20.71 19.85 20.63 19.74 20.48C 18.64 18.99 17.55 17.51 16.45 16.03C 16.41 15.98 16.37 15.94 16.33 15.89C 16.32 15.89 16.31 15.9 16.3 15.91L 16.3 16.67C 16.3 17.88 16.3 19.09 16.3 20.3C 16.3 20.57 16.17 20.7 15.9 20.7C 15.53 20.7 15.16 20.7 14.78 20.7C 14.51 20.7 14.38 20.57 14.38 20.31C 14.38 17.79 14.38 15.27 14.38 12.76C 14.38 12.5 14.51 12.37 14.77 12.37C 15.13 12.37 15.49 12.38 15.85 12.37C 16.05 12.36 16.18 12.44 16.3 12.6C 17.38 14.06 18.46 15.51 19.54 16.97C 19.59 17.04 19.64 17.11 19.74 17.17L 19.74 16.96L 19.74 12.84C 19.74 12.47 19.84 12.37 20.2 12.37C 20.54 12.37 20.88 12.37 21.23 12.37C 21.54 12.37 21.65 12.49 21.65 12.79C 21.65 15.28 21.65 17.78 21.65 20.27C 21.65 20.59 21.54 20.7 21.22 20.7M 13.19 20.19C 13.19 20.61 13.1 20.7 12.68 20.7C 12.36 20.7 12.04 20.7 11.73 20.7C 11.38 20.7 11.27 20.59 11.27 20.25C 11.27 19.01 11.27 17.78 11.27 16.54C 11.27 15.3 11.27 14.06 11.27 12.82C 11.27 12.48 11.38 12.37 11.72 12.37C 12.05 12.37 12.39 12.37 12.72 12.37C 13.09 12.37 13.19 12.48 13.19 12.85C 13.19 13.34 13.19 13.83 13.19 14.31C 13.19 16.27 13.19 18.23 13.19 20.19M 10.23 20.3C 10.22 20.57 10.1 20.7 9.83 20.7C 8.22 20.7 6.62 20.7 5.01 20.7C 4.75 20.7 4.62 20.57 4.62 20.3C 4.62 17.79 4.62 15.29 4.62 12.78C 4.62 12.49 4.75 12.37 5.05 12.37C 5.39 12.37 5.74 12.37 6.09 12.37C 6.43 12.37 6.55 12.48 6.55 12.83C 6.55 14.73 6.55 16.63 6.55 18.53L 6.55 18.78L 8.63 18.78C 9.03 18.78 9.42 18.78 9.81 18.78C 10.1 18.78 10.22 18.9 10.23 19.18C 10.23 19.56 10.23 19.93 10.23 20.3M 16.53 0C 7.4 0 0 7.4 0 16.53C 0 25.67 7.4 33.07 16.53 33.07C 25.66 33.07 33.07 25.67 33.07 16.53C 33.07 7.4 25.66 0 16.53 0"/></svg>
+                    </a>
+    </li>
+    </ul>
+    </div>
+
+    <div class="absolute right-[calc(100%-1714.5/19.2*1vw)] vw-top-[564.5] text-right font-en text-white lg:left-[40.2px] lg:right-auto lg:top-[376px] lg:text-left" lang="en">
+        <p class="vw-text-[12] leading-[1.5] lg:text-[10px] lg:leading-[13px]">© milksha ALL RIGHTS RESERVED</p>
+        <p class="vw-mt-[3] vw-text-[10] leading-[1.5] opacity-[.85] lg:mt-[2px] lg:text-[8px] lg:leading-[10px]">SITE BY <small class="font-ch text-[1em]">很好設計</small> GOODS DESIGN</p>
+    </div>
+</footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha384-d+vyQ0dYcymoP8ndq2hW7FGC50nqGdXUEgoOUGxbbkAJwZqL7h+jKN0GGgn9hFDS" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" integrity="sha384-poC0r6usQOX2Ayt/VGA+t81H6V3iN9L+Irz9iO8o+s0X20tLpzc9DOOtnKxhaQSE" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.umd.js" integrity="sha384-7FDvyuXrTr+jwbt46mEnWu6Z5Is3WfouHw3a5bFoBgde3kXPKEzFkrz74O6jNf4u" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/splidejs/4.1.4/js/splide.min.js" crossorigin="anonymous"></script>
+<script type="module" src="./dist/common.min.js?v=1793093516"></script>
+
+    <script>
+    // 關於我們專屬的互動（其他頁面不使用）
+
+    // 手機（≤767）：分頁籤與品牌沿革年份切換依螢幕寬等比放大（以 375 手機稿為 1，再分別放大 1.12、1.3 倍）；平板以上維持原尺寸
+    const fitAboutPhone = () => {
+        const phone = window.innerWidth <= 767;
+        const k = window.innerWidth / 375;
+        document.documentElement.style.setProperty('--about-tabs-k', phone ? (k * 1.12).toFixed(4) : 1);
+        document.documentElement.style.setProperty('--about-years-k', phone ? (k * 1.3).toFixed(4) : 1);
+    };
+    fitAboutPhone();
+    $(window).on('resize', fitAboutPhone);
+
+    // 分頁：品牌沿革／安心原料／綠光公益。三個面板各自含標題色帶與籤列，切換時整塊交換。
+    // 錨點可以是分頁（#ingredients），或分頁裡的某個區塊（#ingredients-milk，見 data-about-anchor）：後者會開啟該分頁並捲到那個區塊
+    class AboutTabs {
+        constructor($root) {
+            this.$root = $root;
+            this.$panels = $root.find('[data-about-panel]');
+            this.$tabs = $root.find('[data-about-tab]');
+            this.reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            this.current = this.$panels.not('.hidden').data('about-panel');
+        }
+
+        init() {
+            this.$tabs.on('click', (event) => this.show($(event.currentTarget).data('about-tab'), { scroll: true }));
+            $(window).on('hashchange', () => this.fromHash());
+            // 選單同頁連結（/about#xxx）在已開啟本頁時也要切換
+            $(document).on('click', 'a[href*="#"]', (event) => {
+                const link = this.resolve(event.currentTarget.hash.slice(1));
+                if (event.currentTarget.pathname !== window.location.pathname || !link) return;
+                event.preventDefault();
+                this.show(link.key, { scroll: true, target: link.target });
+            });
+            // 帶錨點進站（頁面此時是藏起來的）：先換好分頁、立刻定位到分頁區（或分頁裡的區塊），再顯示頁面。
+            // 整頁載入完（圖片、字型）後，若使用者還沒自己捲動，再依最終版面校正一次
+            const link = this.resolve(window.location.hash.slice(1));
+            if (!link) {
+                this.reveal();
+                return;
+            }
+            window.history.scrollRestoration = 'manual';
+            this.show(link.key, { target: link.target });
+            const jump = () => (link.target ? this.scrollToItem(link.target, true) : this.scrollToTop(true));
+            const landed = jump();
+            this.reveal();
+            $(window).on('load', () => {
+                if (Math.abs(window.scrollY - landed) < 2) jump();
+            });
+        }
+
+        // 顯示帶錨點進站時先藏起來的頁面（淡入）
+        reveal() {
+            const root = document.documentElement;
+            if (!root.classList.contains('about-jump')) return;
+            if (window.gsap && !this.reduceMotion) {
+                gsap.fromTo(document.body, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.45, ease: 'power1.out', clearProps: 'opacity,visibility' });
+            }
+            root.classList.remove('about-jump');
+        }
+
+        has(key) {
+            return this.$panels.filter(`[data-about-panel="${key}"]`).length > 0;
+        }
+
+        // 錨點 → { key: 分頁, target: 區塊（只有區塊錨點才有） }；不是本頁的錨點回傳 null
+        resolve(hash) {
+            if (!hash) return null;
+            if (this.has(hash)) return { key: hash, target: null };
+            const target = this.$root.find('[data-about-anchor]').get().find((el) => el.dataset.aboutAnchor === hash);
+            return target ? { key: $(target).closest('[data-about-panel]').data('about-panel'), target } : null;
+        }
+
+        fromHash() {
+            const link = this.resolve(window.location.hash.slice(1));
+            if (link) this.show(link.key, { scroll: true, target: link.target });
+        }
+
+        show(key, { scroll = false, target = null } = {}) {
+            if (!this.has(key)) return;
+            const changed = key !== this.current;
+            const $panel = this.$panels.filter(`[data-about-panel="${key}"]`);
+            if (changed) {
+                this.current = key;
+                this.$panels.addClass('hidden');
+                $panel.removeClass('hidden');
+                // 區塊錨點保留在網址上（重新整理、分享時仍定位到同一個區塊）
+                window.history.replaceState(null, '', `#${target ? target.dataset.aboutAnchor : key}`);
+                this.$root.trigger('about:change', [key, $panel]);
+                this.enter($panel);
+                // 面板高度不同，重新計算捲動與觸發位置
+                window.lenis?.resize();
+                window.ScrollTrigger?.refresh();
+            }
+            if (scroll) {
+                if (target) this.scrollToItem(target);
+                else this.scrollToTop();
+            }
+        }
+
+        // 新面板進場：大標由下浮現、內容淡入
+        enter($panel) {
+            if (this.reduceMotion || !window.gsap) return;
+            gsap.fromTo($panel.get(0), { autoAlpha: 0.4 }, { autoAlpha: 1, duration: 0.6, ease: 'power1.out', clearProps: 'opacity,visibility' });
+            gsap.fromTo($panel.find('[data-about-heading]').get(0), { y: 40, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: 'power3.out', clearProps: 'transform,opacity,visibility' });
+        }
+
+        scrollToTop(immediate = this.reduceMotion) {
+            return this.scrollTo(this.$root.offset().top, immediate);
+        }
+
+        // 捲到分頁裡的某個區塊：區塊的元素都是絕對定位，以照片、標籤、標題、內文合起來的範圍為準；
+        // 整塊放得進畫面就置中，放不下就讓上緣留在畫面上方一點的位置
+        scrollToItem(target, immediate = this.reduceMotion) {
+            const rects = $(target).find('[data-about-reveal]').get().map((el) => el.getBoundingClientRect());
+            if (!rects.length) return this.scrollToTop(immediate);
+            const top = Math.min(...rects.map((rect) => rect.top)) + window.scrollY;
+            const bottom = Math.max(...rects.map((rect) => rect.bottom)) + window.scrollY;
+            const view = window.innerHeight;
+            return this.scrollTo(bottom - top <= view * 0.9 ? (top + bottom - view) / 2 : top - view * 0.08, immediate);
+        }
+
+        // 回傳實際捲到的位置（不會超過頁面可捲動的範圍）
+        scrollTo(top, immediate) {
+            const y = Math.max(0, Math.min(Math.round(top), document.documentElement.scrollHeight - window.innerHeight));
+            if (window.lenis) window.lenis.scrollTo(y, { immediate });
+            else window.scrollTo({ top: y, behavior: immediate ? 'instant' : 'smooth' });
+            return y;
+        }
+    }
+
+    // 自動輪播共用行為：離開可視範圍、分頁隱藏或使用者已自行操作後就不再自動播放
+    class AutoSlider {
+        constructor($root, splideEl, options) {
+            this.$root = $root;
+            this.reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            this.inView = false;
+            this.userControlled = false;
+            this.splide = !window.Splide ? null : new Splide(splideEl, Object.assign({
+                type: 'fade',
+                rewind: true,
+                speed: 900,
+                arrows: false,
+                pagination: false,
+                drag: window.innerWidth <= 1024,
+                autoplay: true,
+                interval: 5000,
+                pauseOnHover: true,
+                pauseOnFocus: true,
+                resetProgress: false,
+            }, options));
+        }
+
+        mount() {
+            this.splide.mount();
+            this.autoplay = this.splide.Components.Autoplay;
+            this.autoplay.pause();
+            new IntersectionObserver((entries) => {
+                this.inView = entries[0].isIntersecting;
+                this.updateAutoplay();
+            }, { threshold: 0.35 }).observe(this.$root.get(0));
+            $(document).on('visibilitychange', () => this.updateAutoplay());
+        }
+
+        updateAutoplay() {
+            if (this.inView && !document.hidden && !this.userControlled && !this.reduceMotion) {
+                this.autoplay.play();
+                return;
+            }
+            this.autoplay.pause();
+        }
+
+        // 使用者點按後改由使用者控制，停止自動輪播
+        go(target) {
+            this.userControlled = true;
+            this.updateAutoplay();
+            this.splide.go(target);
+        }
+    }
+
+    // 品牌沿革：年份輪播（Splide fade）
+    // 備註：點按年份可切換，使用者尚未控制時以輪播形式轉化；目前年份為深綠、其餘年份為淡綠
+    class HistorySlider extends AutoSlider {
+        constructor($root) {
+            super($root, $root.find('[data-history-splide]').get(0), { interval: 4500, pauseOnHover: false });
+            this.$slides = $root.find('.splide__slide');
+            this.$years = $root.find('[data-history-go]');
+            this.$cols = $root.find('[data-history-col]');
+            this.years = this.$slides.map((i, el) => $(el).find('[data-history-year]').text().trim()).get();
+        }
+
+        init() {
+            if (!this.splide) return;
+            this.splide.on('move', (index) => this.onMove(index));
+            this.mount();
+            this.measureDigits();
+            $(window).on('resize', () => { this.measureDigits(); this.rollYear(this.splide.index, false); });
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { this.measureDigits(); this.rollYear(this.splide.index, false); });
+            this.rollYear(this.splide.index, false);
+            // 從其他分頁切回品牌沿革時重新量字寬（隱藏時量不到）
+            $('[data-about]').on('about:change', (event, key) => {
+                if (key !== 'brand-history') return;
+                this.measureDigits();
+                this.rollYear(this.splide.index, false);
+            });
+            this.$root.find('[data-history-prev]').on('click', () => this.go('<'));
+            this.$root.find('[data-history-next]').on('click', () => this.go('>'));
+            this.$years.on('click', (event) => this.go(Number($(event.currentTarget).data('history-go'))));
+        }
+
+        // 量出 0–9 各自的字寬（字型的數字不等寬），捲動時欄寬跟著目前的數字走，排出來才和一般文字一樣
+        // 分頁隱藏中（display: none）量到的寬度都是 0，不採用，沿用上一次的結果（否則欄寬變 0，年份大字整個消失）
+        measureDigits() {
+            const $probe = $('<span>').css({ position: 'absolute', visibility: 'hidden', whiteSpace: 'nowrap' }).appendTo(this.$cols.first().parent());
+            const widths = [...'0123456789'].map((digit) => $probe.text(digit).get(0).getBoundingClientRect().width);
+            $probe.remove();
+            if (widths.every((width) => width > 0)) this.digitWidths = widths;
+        }
+
+        // 年份大字滾到指定年份：每一位數的直排數字位移到該數字（0–9 共十格，每格 10%）
+        rollYear(index, animate = true) {
+            const digits = [...(this.years[index] || '')].map(Number);
+            this.$cols.each((i, col) => {
+                const digit = digits[i] ?? 0;
+                const strip = col.firstElementChild;
+                const to = { yPercent: -digit * 10 };
+                // 還沒量到字寬時欄寬自動（不設成 0）
+                const width = { width: this.digitWidths ? this.digitWidths[digit] : 'auto' };
+                if (!animate || this.reduceMotion || !window.gsap) {
+                    if (window.gsap) { gsap.set(strip, to); gsap.set(col, width); } else { strip.style.transform = `translateY(${-digit * 10}%)`; }
+                    return;
+                }
+                // 一切換就立刻開始捲（不延遲、起步就快），再慢慢停到定位
+                gsap.to(strip, { ...to, duration: 0.9, ease: 'power3.out', overwrite: true });
+                gsap.to(col, { ...width, duration: 0.9, ease: 'power3.out', overwrite: true });
+            });
+        }
+
+        // 年份導覽：目前年份置中，前後各露出一個，其餘收到上下兩端
+        setYears(index) {
+            const count = this.$years.length;
+            this.$years.each((i, el) => {
+                const offset = (i - index + count) % count;
+                let state = offset <= count / 2 ? 'below' : 'above';
+                if (offset === 0) state = 'current';
+                else if (offset === 1) state = 'next';
+                else if (offset === count - 1) state = 'prev';
+                $(el).attr('data-state', state).attr('aria-current', offset === 0 ? 'true' : null);
+            });
+        }
+
+        onMove(index) {
+            this.setYears(index);
+            this.rollYear(index);
+            if (this.reduceMotion || !window.gsap) return;
+            const $slide = this.$slides.eq(index);
+            gsap.fromTo($slide.find('[data-history-text]').get(), { y: 20, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.8, ease: 'power2.out', stagger: 0.1, delay: 0.35 });
+            const photo = $slide.find('[data-history-photo]').get(0);
+            if (photo) gsap.fromTo(photo, { scale: 1.12 }, { scale: 1, duration: 1.6, ease: 'power2.out' });
+        }
+    }
+
+    // 綠光公益：累積成果輪播（Splide fade），切換後該張的數字重新跳動
+    class AccumulationSlider extends AutoSlider {
+        constructor($root) {
+            super($root, $root.find('[data-accumulation-splide]').get(0), { interval: 5500 });
+            this.$slides = $root.find('.splide__slide');
+        }
+
+        init() {
+            if (!this.splide) return;
+            this.splide.on('move', (index) => this.onMove(index));
+            this.mount();
+            this.$root.find('[data-accumulation-prev]').on('click', () => this.go('<'));
+            this.$root.find('[data-accumulation-next]').on('click', () => this.go('>'));
+        }
+
+        onMove(index) {
+            const $slide = this.$slides.eq(index);
+            $slide.find('[data-count-to]').each((i, el) => $(el).data('countUp')?.play());
+            if (this.reduceMotion || !window.gsap) return;
+            gsap.fromTo($slide.find('[data-accumulation-no], [data-accumulation-label]').get(), { y: 16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.7, ease: 'power2.out', stagger: 0.08, delay: 0.1 });
+            const art = $slide.find('[data-accumulation-art]').get(0);
+            if (art) gsap.fromTo(art, { scale: 0.92, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.9, ease: 'power3.out', delay: 0.2 });
+        }
+    }
+
+    // 內容進場：各區塊捲到畫面時，外框淡入、照片由放大收回、文字依序上浮；
+    // 直排綠色標籤（data-about-reveal="label"）先由上往下刷出綠底，刷完文字才淡入
+    class AboutReveal {
+        constructor($item) {
+            this.$item = $item;
+            this.fade = $item.find('[data-about-reveal="fade"]').get();
+            this.photo = $item.find('[data-about-reveal="photo"]').get();
+            this.up = $item.find('[data-about-reveal="up"]').get();
+            this.label = $item.find('[data-about-reveal="label"]').get(0);
+        }
+
+        init() {
+            if (!window.gsap || !window.ScrollTrigger || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            gsap.set([...this.fade, ...this.up], { autoAlpha: 0 });
+            if (this.photo.length) gsap.set(this.photo, { autoAlpha: 0, scale: 0.94 });
+            if (this.label) {
+                // 綠底以裁切方式收在上緣（整塊看不到），裡面的文字先透明
+                gsap.set(this.label, { autoAlpha: 1, clipPath: 'inset(0% 0% 100% 0%)' });
+                gsap.set(this.label.children, { autoAlpha: 0 });
+            }
+            this.ready = true;
+            if (!this.$item.closest('[data-about-panel]').hasClass('hidden')) this.arm();
+        }
+
+        // 隱藏中的面板量不到位置，等面板顯示後才建立捲動觸發
+        arm() {
+            if (!this.ready || this.armed) return;
+            this.armed = true;
+            ScrollTrigger.create({
+                trigger: this.photo[0] || this.up[0],
+                start: 'top 80%',
+                once: true,
+                onEnter: () => this.play(),
+            });
+        }
+
+        play() {
+            const timeline = gsap.timeline();
+            if (this.label) {
+                timeline
+                    .to(this.label, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.55, ease: 'power3.inOut', clearProps: 'clipPath' }, 0.15)
+                    .to(this.label.children, { autoAlpha: 1, duration: 0.45, ease: 'power1.out' }, 0.62);
+            }
+            // 有標籤時，其餘文字等標籤的字出現後再接著上浮
+            timeline.fromTo(this.up, { y: 24 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: 'power2.out', stagger: 0.1 }, this.label ? 0.8 : 0.15);
+            if (this.photo.length) timeline.to(this.photo, { autoAlpha: 1, scale: 1, duration: 1.2, ease: 'power3.out' }, 0);
+            if (this.fade.length) timeline.to(this.fade, { autoAlpha: 1, duration: 1, ease: 'power1.out' }, 0.3);
+        }
+    }
+
+    // 3D simplex noise（Stefan Gustavson 的公開實作改寫），回傳約 -1～1。外框律動用它取得平滑、不重複的起伏
+    const simplex3 = (() => {
+        const grad = [[1, 1, 0], [-1, 1, 0], [1, -1, 0], [-1, -1, 0], [1, 0, 1], [-1, 0, 1], [1, 0, -1], [-1, 0, -1], [0, 1, 1], [0, -1, 1], [0, 1, -1], [0, -1, -1]];
+        const perm = new Uint8Array(512);
+        let seed = 20261013;
+        const source = Array.from({ length: 256 }, (v, i) => i);
+        for (let i = 255; i > 0; i--) {
+            seed = (seed * 1664525 + 1013904223) >>> 0;
+            const j = seed % (i + 1);
+            [source[i], source[j]] = [source[j], source[i]];
+        }
+        for (let i = 0; i < 512; i++) perm[i] = source[i & 255];
+        const F = 1 / 3, G = 1 / 6;
+        return (x, y, z) => {
+            const s = (x + y + z) * F;
+            const i = Math.floor(x + s), j = Math.floor(y + s), k = Math.floor(z + s);
+            const u = (i + j + k) * G;
+            const x0 = x - i + u, y0 = y - j + u, z0 = z - k + u;
+            let i1, j1, k1, i2, j2, k2;
+            if (x0 >= y0) {
+                if (y0 >= z0) { i1 = 1; j1 = 0; k1 = 0; i2 = 1; j2 = 1; k2 = 0; } else if (x0 >= z0) { i1 = 1; j1 = 0; k1 = 0; i2 = 1; j2 = 0; k2 = 1; } else { i1 = 0; j1 = 0; k1 = 1; i2 = 1; j2 = 0; k2 = 1; }
+            } else if (y0 < z0) { i1 = 0; j1 = 0; k1 = 1; i2 = 0; j2 = 1; k2 = 1; } else if (x0 < z0) { i1 = 0; j1 = 1; k1 = 0; i2 = 0; j2 = 1; k2 = 1; } else { i1 = 0; j1 = 1; k1 = 0; i2 = 1; j2 = 1; k2 = 0; }
+            const corners = [[x0, y0, z0, 0, 0, 0], [x0 - i1 + G, y0 - j1 + G, z0 - k1 + G, i1, j1, k1], [x0 - i2 + 2 * G, y0 - j2 + 2 * G, z0 - k2 + 2 * G, i2, j2, k2], [x0 - 1 + 3 * G, y0 - 1 + 3 * G, z0 - 1 + 3 * G, 1, 1, 1]];
+            let total = 0;
+            for (const [cx, cy, cz, di, dj, dk] of corners) {
+                let falloff = 0.6 - cx * cx - cy * cy - cz * cz;
+                if (falloff < 0) continue;
+                const g = grad[perm[(i + di & 255) + perm[(j + dj & 255) + perm[k + dk & 255]]] % 12];
+                falloff *= falloff;
+                total += falloff * falloff * (g[0] * cx + g[1] * cy + g[2] * cz);
+            }
+            return 32 * total;
+        };
+    })();
+
+    // 安心原料：照片外框的輪廓律動，算法比照參考網站 biotope.co.jp 的 .g-webgl：
+    // 輪廓上每個點沿「中心 → 該點」的方向位移，位移量 = 3D simplex noise（取樣位置 = 點的位置 × 0.5、時間軸每秒 0.3）× 幅度。
+    // 參考網站用 WebGL 直接推動圓形網格的頂點（圖片會跟著拉伸）；這裡改成只改 SVG 裁切路徑，
+    // 照片本身不動、不變形，只有裁切照片的形狀在起伏。
+    // 起伏範圍是設計稿外框的 90%–100%（形狀不會超出設計稿的外框，因為框外沒有照片可以露出）。
+    class BlobFrame {
+        constructor(item, index) {
+            this.item = item;
+            this.photo = item.querySelector('[data-about-reveal="photo"]');
+            this.phase = index * 1.7;
+            this.visible = false;
+            this.clips = {};
+        }
+
+        // 外框形狀（M／C／Z 組成的路徑，座標 0–1）→ 沿著輪廓等距取樣的一圈點
+        static sample(d, count = 72) {
+            const nums = d.replace(/([MCZ])/g, ' $1 ').trim().split(/[\s,]+/);
+            const poly = [];
+            let cur = null;
+            for (let i = 0; i < nums.length;) {
+                const cmd = nums[i++];
+                if (cmd === 'M') { cur = [Number(nums[i++]), Number(nums[i++])]; poly.push(cur); }
+                else if (cmd === 'C') {
+                    const p = [cur, [Number(nums[i++]), Number(nums[i++])], [Number(nums[i++]), Number(nums[i++])], [Number(nums[i++]), Number(nums[i++])]];
+                    for (let s = 1; s <= 12; s++) {
+                        const u = s / 12, v = 1 - u;
+                        poly.push([0, 1].map((k) => v * v * v * p[0][k] + 3 * v * v * u * p[1][k] + 3 * v * u * u * p[2][k] + u * u * u * p[3][k]));
+                    }
+                    cur = p[3];
+                } else if (cmd !== 'Z') { i -= 1; nums.splice(i, 0, 'C'); }
+            }
+            const lengths = [0];
+            for (let i = 1; i < poly.length; i++) lengths.push(lengths[i - 1] + Math.hypot(poly[i][0] - poly[i - 1][0], poly[i][1] - poly[i - 1][1]));
+            const total = lengths[lengths.length - 1];
+            const points = [];
+            for (let n = 0, j = 1; n < count; n++) {
+                const target = total * n / count;
+                while (j < lengths.length - 1 && lengths[j] < target) j++;
+                const span = lengths[j] - lengths[j - 1] || 1;
+                const u = (target - lengths[j - 1]) / span;
+                points.push([poly[j - 1][0] + (poly[j][0] - poly[j - 1][0]) * u, poly[j - 1][1] + (poly[j][1] - poly[j - 1][1]) * u]);
+            }
+            return points;
+        }
+
+        // 一圈點 → 平滑的封閉曲線
+        static path(points, digits) {
+            const n = points.length;
+            const f = (v) => v.toFixed(digits);
+            let d = `M${f(points[0][0])} ${f(points[0][1])}`;
+            for (let i = 0; i < n; i++) {
+                const p0 = points[(i - 1 + n) % n], p1 = points[i], p2 = points[(i + 1) % n], p3 = points[(i + 2) % n];
+                d += `C${f(p1[0] + (p2[0] - p0[0]) / 6)} ${f(p1[1] + (p2[1] - p0[1]) / 6)} ${f(p2[0] - (p3[0] - p1[0]) / 6)} ${f(p2[1] - (p3[1] - p1[1]) / 6)} ${f(p2[0])} ${f(p2[1])}`;
+            }
+            return d + 'Z';
+        }
+
+        init() {
+            if (!this.photo) return false;
+            new IntersectionObserver((entries) => { this.visible = entries[0].isIntersecting; }, { rootMargin: '15% 0px' }).observe(this.photo);
+            return true;
+        }
+
+        // 目前套用的裁切形狀（桌機與觸控版可能不同），第一次用到時取樣並記住
+        clip() {
+            const match = /#([\w-]+)/.exec(getComputedStyle(this.photo).clipPath);
+            if (!match) return null;
+            if (!this.clips[match[1]]) {
+                const path = document.querySelector(`#${match[1]} path`);
+                if (!path) return null;
+                const base = BlobFrame.sample(path.getAttribute('d'));
+                const center = base.reduce((sum, p) => [sum[0] + p[0] / base.length, sum[1] + p[1] / base.length], [0, 0]);
+                this.clips[match[1]] = { path, base, center };
+            }
+            return this.clips[match[1]];
+        }
+
+        update(time) {
+            if (!this.visible || !this.photo.offsetWidth) return;
+            const clip = this.clip();
+            if (!clip) return;
+            const { base, center } = clip;
+            const points = base.map((p) => {
+                // 以中心為原點、外框約為單位圓的座標；noise 的取樣頻率 0.5 與時間速度 0.3 和參考網站相同
+                const x = (p[0] - center[0]) * 2, y = (p[1] - center[1]) * 2;
+                const noise = Math.max(-1, Math.min(1, simplex3(x * 0.5, y * 0.5 + this.phase * 10, time * 0.3)));
+                // 參考網站是 ±7.5%；這裡以 95% 為中心 ±5%，最大剛好等於設計稿的外框
+                const scale = 0.95 + 0.05 * noise;
+                return [center[0] + (p[0] - center[0]) * scale, center[1] + (p[1] - center[1]) * scale];
+            });
+            clip.path.setAttribute('d', BlobFrame.path(points, 4));
+
+        }
+    }
+
+    // 使用者設定「減少動態」時不做律動，維持原本的靜態外框
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const blobFrames = $('[data-about-panel="ingredients"] [data-about-item]').get().map((el, i) => new BlobFrame(el, i)).filter((frame) => frame.init());
+        if (blobFrames.length) {
+            const tick = (now) => {
+                blobFrames.forEach((frame) => frame.update(now / 1000));
+                requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+        }
+    }
+
+    // 首屏照片輪播（與首頁相同）：淡入淡出，每 5 秒換一張；純背景，不提供箭頭與拖曳
+    $('[data-hero-slider]').each((i, el) => {
+        if (!window.Splide) return;
+        new Splide(el, {
+            type: 'fade',
+            rewind: true,
+            speed: 1600,
+            arrows: false,
+            pagination: false,
+            drag: false,
+            autoplay: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+            interval: 5000,
+            pauseOnHover: false,
+            pauseOnFocus: false,
+        }).mount();
+    });
+    $('[data-history]').each((i, el) => new HistorySlider($(el)).init());
+    $('[data-accumulation]').each((i, el) => new AccumulationSlider($(el)).init());
+    const aboutReveals = $('[data-about-item]').get().map((el) => new AboutReveal($(el)));
+    aboutReveals.forEach((reveal) => reveal.init());
+    $('[data-about]').on('about:change', (event, key, $panel) => {
+        aboutReveals.filter((reveal) => $panel.has(reveal.$item).length).forEach((reveal) => reveal.arm());
+    });
+    $('[data-about]').each((i, el) => new AboutTabs($(el)).init());
+
+    // 跑馬燈使用 common.js 的 marqueeHandler（模組載入後才可用）
+    $(window).on('load', () => {
+        $('[data-about-marquee]').each((i, el) => window.marqueeHandler(el, { step: 0.4 }));
+    });
+    </script>
+</body>
+</html>

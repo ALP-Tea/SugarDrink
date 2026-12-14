@@ -1,0 +1,19 @@
+{
+ "slug": "chingshin",
+ "brand_name": "清心福全",
+ "homepage": "https://www.chingshin.tw/",
+ "menu_items": 100,
+ "stores": 873,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.chingshin.tw/product.php"
+ ],
+ "store_sources": [
+  "https://www.chingshin.tw/store.php"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 96
+ },
+ "ran_at": "2026-12-13T01:31:45+08:00"
+}

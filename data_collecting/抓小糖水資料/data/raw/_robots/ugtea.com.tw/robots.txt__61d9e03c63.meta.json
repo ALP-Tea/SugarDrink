@@ -1,0 +1,15 @@
+{
+ "url": "https://ugtea.com.tw/robots.txt",
+ "final_url": "https://ugtea.com.tw/robots.txt",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 0,
+ "content_type": "",
+ "bytes": 0,
+ "body_file": "",
+ "error": "ConnectionError: HTTPSConnectionPool(host='ugtea.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002117DC187D0>: Failed to resolve 'ugtea.com.tw' ([Errno 11001] getaddrinfo failed)\"))",
+ "elapsed_s": 0.02,
+ "fetched_at": "2026-12-13T00:52:08+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

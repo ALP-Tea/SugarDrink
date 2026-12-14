@@ -1,0 +1,15 @@
+{
+ "url": "https://www.chatime.com.tw/zh/%e7%b6%93%e5%85%b8%e9%a3%b2%e5%93%81/",
+ "final_url": "https://www.chatime.com.tw/zh/%E7%B6%93%E5%85%B8%E9%A3%B2%E5%93%81/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 83630,
+ "body_file": "zh_e7_b6_93_e5_85_b8_e9_a3_b2_e5_93_81__5c69e77319.html",
+ "error": "",
+ "elapsed_s": 1.02,
+ "fetched_at": "2026-12-13T00:46:05+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,93 @@
+[crawl] GET http://www.50lan.com.tw/robots.txt -> 0 (0 B, 21.1s) ERR ConnectTimeout: HTTPConnectionPool(host='www.50lan.com.tw', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002117DB22CF0>, 'Connection to www.50lan.com.tw timed out. (connect timeout=25)'))
+[crawl] GET http://www.50lan.com.tw/ -> 0 (0 B, 21.0s) ERR ConnectTimeout: HTTPConnectionPool(host='www.50lan.com.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002117DC18910>, 'Connection to www.50lan.com.tw timed out. (connect timeout=25)'))
+50嵐: home=FAIL menu_links=0 store_links=0
+[crawl] GET https://oolongteaproject.com.tw/robots.txt -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='oolongteaproject.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DB23770>: Failed to resolve 'oolongteaproject.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://oolongteaproject.com.tw/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='oolongteaproject.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC196D0>: Failed to resolve 'oolongteaproject.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.dejeng.com.tw/robots.txt -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.dejeng.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC19BD0>: Failed to resolve 'www.dejeng.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.dejeng.com.tw/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.dejeng.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1A0D0>: Failed to resolve 'www.dejeng.com.tw' ([Errno 11001] getaddrinfo failed)"))
+得正: home=FAIL menu_links=0 store_links=0
+[crawl] GET https://www.aniceholiday.com.tw/robots.txt -> 200 (140 B, 1.4s)
+[crawl] GET https://www.aniceholiday.com.tw/ -> 200 (30494 B, 0.3s)
+[crawl] GET https://www.aniceholiday.com.tw/beverages-menu -> 200 (28554 B, 0.1s)
+[crawl] GET https://www.aniceholiday.com.tw/store -> 200 (51968 B, 0.1s)
+一沐日: home=OK https://www.aniceholiday.com.tw/ menu_links=1 store_links=1
+[crawl] GET https://www.hechaloutea.com.tw/robots.txt -> 200 (119 B, 1.2s)
+[crawl] GET https://www.hechaloutea.com.tw/ -> 200 (125666 B, 0.4s)
+[crawl] GET https://hechaloutea.com.tw/robots.txt -> 200 (119 B, 0.1s)
+[crawl] GET https://hechaloutea.com.tw/ -> 200 (125666 B, 0.2s)
+[crawl] GET https://hechaloutea.com.tw/drinks/ -> 200 (58314 B, 0.2s)
+[crawl] GET https://hechaloutea.com.tw/about-us/ -> 200 (64794 B, 0.2s)
+[crawl] GET https://hechaloutea.com.tw/shops/ -> 200 (99822 B, 0.2s)
+[crawl] GET https://hechaloutea.com.tw/new_hcl_2_05/ -> 200 (65562 B, 0.2s)
+鶴茶樓: home=OK https://hechaloutea.com.tw/ menu_links=12 store_links=2
+[crawl] GET https://www.unocha.com.tw/robots.txt -> 200 (119 B, 0.5s)
+[crawl] GET https://www.unocha.com.tw/ -> 200 (55831 B, 0.1s)
+[crawl] GET https://unocha.com.tw/robots.txt -> 200 (119 B, 0.0s)
+[crawl] GET https://unocha.com.tw/drinks.php -> 200 (70398 B, 0.2s)
+烏弄: home=OK https://unocha.com.tw/ menu_links=1 store_links=0
+[crawl] GET https://www.taotaotea.com.tw/robots.txt -> 200 (10933 B, 0.6s)
+[crawl] GET https://www.taotaotea.com.tw/ -> 200 (537647 B, 0.3s)
+[crawl] GET https://www.taotaotea.com.tw/pages/news -> 200 (405931 B, 0.4s)
+[crawl] GET https://www.taotaotea.com.tw/blog/posts/strawberry-milk -> 200 (244362 B, 0.3s)
+[crawl] GET https://www.taotaotea.com.tw/pages/green-plum-taiwan-spring-oolong -> 200 (449462 B, 0.6s)
+[crawl] GET https://www.taotaotea.com.tw/pages/%E5%8C%97%E9%83%A8%E9%96%80%E5%B8%82 -> 200 (521113 B, 0.7s)
+[crawl] GET https://www.taotaotea.com.tw/pages/北部門市 -> 200 (521118 B, 0.5s)
+[crawl] GET https://www.taotaotea.com.tw/pages/中部門市 -> 200 (519331 B, 0.8s)
+先喝道: home=OK https://www.taotaotea.com.tw/ menu_links=12 store_links=6
+TEA TOP第一味: home=OK https://www.teatop.com.tw/ menu_links=12 store_links=5
+[crawl] GET https://www.johnteacompany.com/robots.txt -> 0 (0 B, 0.1s) ERR ConnectionError: HTTPSConnectionPool(host='www.johnteacompany.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1BED0>: Failed to resolve 'www.johnteacompany.com' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.johnteacompany.com/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.johnteacompany.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1BB10>: Failed to resolve 'www.johnteacompany.com' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://johnteacompany.com/robots.txt -> 0 (0 B, 0.1s) ERR ConnectionError: HTTPSConnectionPool(host='johnteacompany.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1B610>: Failed to resolve 'johnteacompany.com' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://johnteacompany.com/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='johnteacompany.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000211003D0410>: Failed to resolve 'johnteacompany.com' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.johntea.com/robots.txt -> 200 (26 B, 1.9s)
+[crawl] GET https://www.johntea.com/ -> 403 (6096 B, 0.5s)
+約翰紅茶公司: home=FAIL menu_links=0 store_links=0
+茶之魔手: home=OK https://www.teamagichand.com.tw/ menu_links=12 store_links=1
+[crawl] GET https://www.liketea.com.tw/robots.txt -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.liketea.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1A350>: Failed to resolve 'www.liketea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.liketea.com.tw/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.liketea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1A0D0>: Failed to resolve 'www.liketea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://liketea.com.tw/robots.txt -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='liketea.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DAD3ED0>: Failed to resolve 'liketea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://liketea.com.tw/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='liketea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1B390>: Failed to resolve 'liketea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.liketea.com/robots.txt -> 0 (0 B, 0.9s) ERR ConnectionError: HTTPSConnectionPool(host='www.liketea.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DAD39D0>: Failed to resolve 'www.liketea.com' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.liketea.com/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.liketea.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC19090>: Failed to resolve 'www.liketea.com' ([Errno 11001] getaddrinfo failed)"))
+老賴茶棧: home=FAIL menu_links=0 store_links=0
+[crawl] GET https://www.napteazzz.com/robots.txt -> 200 (544 B, 0.3s)
+[crawl] GET https://www.napteazzz.com/ -> 200 (713066 B, 0.1s)
+[crawl] GET https://www.napteazzz.com/recommendations -> 200 (936877 B, 0.0s)
+[crawl] GET https://www.napteazzz.com/recommendations/菜單menu -> 200 (791172 B, 0.0s)
+[crawl] GET https://www.napteazzz.com -> 200 (713066 B, 0.1s)
+[crawl] GET https://www.napteazzz.com/門市據點 -> 200 (1246335 B, 0.0s)
+再睡5分鐘: home=OK https://www.napteazzz.com/ menu_links=12 store_links=1
+[crawl] GET https://www.peak-tea.com/robots.txt -> 200 (170 B, 3.0s)
+[crawl] GET https://www.peak-tea.com/ -> 200 (426086 B, 0.6s)
+[crawl] GET https://peak-tea.com/robots.txt -> 200 (170 B, 0.1s)
+[crawl] GET https://peak-tea.com/tea-menu/ -> 200 (408265 B, 0.4s)
+[crawl] GET https://peak-tea.com/ -> 200 (426086 B, 0.4s)
+[crawl] GET https://peak-tea.com/brand-story/ -> 200 (409974 B, 0.4s)
+[crawl] GET https://peak-tea.com/store-concept/ -> 200 (409880 B, 0.4s)
+[crawl] GET https://peak-tea.com/all-stores/ -> 200 (459797 B, 0.4s)
+青山: home=OK https://peak-tea.com/ menu_links=12 store_links=2
+[crawl] GET https://www.ugtea.com.tw/robots.txt -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.ugtea.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1A0D0>: Failed to resolve 'www.ugtea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.ugtea.com.tw/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.ugtea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1B110>: Failed to resolve 'www.ugtea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://ugtea.com.tw/robots.txt -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='ugtea.com.tw', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC187D0>: Failed to resolve 'ugtea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://ugtea.com.tw/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='ugtea.com.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC18910>: Failed to resolve 'ugtea.com.tw' ([Errno 11001] getaddrinfo failed)"))
+[crawl] GET https://www.ug-tea.com/robots.txt -> 0 (0 B, 1.2s) ERR ConnectionError: HTTPSConnectionPool(host='www.ug-tea.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC191D0>: Failed to resolve 'www.ug-tea.com' ([Errno 11002] getaddrinfo failed)"))
+[crawl] GET https://www.ug-tea.com/ -> 0 (0 B, 0.0s) ERR ConnectionError: HTTPSConnectionPool(host='www.ug-tea.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002117DC1BC50>: Failed to resolve 'www.ug-tea.com' ([Errno 11002] getaddrinfo failed)"))
+UG: home=FAIL menu_links=0 store_links=0
+[crawl] GET https://www.19teahouse.com/robots.txt -> 200 (50 B, 1.3s)
+[crawl] GET https://www.19teahouse.com/ -> 200 (74424 B, 0.6s)
+[crawl] GET https://www.19teahouse.com/products -> 200 (135242 B, 0.5s)
+[crawl] GET https://www.19teahouse.com/products/menu -> 200 (38207 B, 0.3s)
+[crawl] GET https://www.19teahouse.com/locations -> 200 (64426 B, 0.5s)
+拾汣茶屋: home=OK https://www.19teahouse.com/ menu_links=12 store_links=1
+[crawl] GET https://www.woocha.com.tw/robots.txt -> 200 (117 B, 1.8s)
+[crawl] GET https://www.woocha.com.tw/ -> 200 (327773 B, 1.3s)
+[crawl] GET https://woocha.com.tw/robots.txt -> 200 (117 B, 0.1s)
+[crawl] GET https://woocha.com.tw/menu/ -> 200 (224185 B, 0.2s)
+[crawl] GET https://woocha.com.tw/menu -> 200 (224185 B, 1.1s)
+[crawl] GET https://woocha.com.tw/stores/ -> 200 (231058 B, 0.2s)
+[crawl] GET https://woocha.com.tw/store -> 200 (231058 B, 0.8s)
+金茶伍: home=OK https://woocha.com.tw/ menu_links=2 store_links=2
+[crawl] GET http://www.chunyangtea.com/robots.txt -> 200 (136 B, 0.7s)
+[crawl] GET http://www.chunyangtea.com/ -> 200 (1010 B, 0.4s)
+春陽茶事: home=OK http://www.chunyangtea.com/ menu_links=0 store_links=0
+done; network=76 cache_hit=14

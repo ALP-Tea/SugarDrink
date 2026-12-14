@@ -1,0 +1,28 @@
+{
+ "slug": "macutea",
+ "brand_name": "麻古茶坊",
+ "homepage": "https://www.macutea.com.tw/",
+ "menu_items": 45,
+ "stores": 366,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.macutea.com.tw/drink.php",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=13",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=12",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=11",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=10",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=9",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=8",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=7",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=6",
+  "https://www.macutea.com.tw/drink.php?area=5&cat=389"
+ ],
+ "store_sources": [
+  "https://www.macutea.com.tw/shop.php"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 11
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

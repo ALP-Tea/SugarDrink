@@ -1,0 +1,544 @@
+{
+ "row_counts": {
+  "01_cities": 22,
+  "02_districts": 368,
+  "03_brands": 19,
+  "04_categories": 5,
+  "05_users": 10198,
+  "06_stores": 3102,
+  "07_products": 814,
+  "08_product_categories": 1056,
+  "09_store_products": 176283,
+  "10_store_monthly_views": 3102,
+  "11_user_favorites": 40186,
+  "12_product_ratings": 98915,
+  "13_ip_rate_limits": 300
+ },
+ "export_scope": {
+  "source": {
+   "brands": 24,
+   "stores": 3235,
+   "products": 997
+  },
+  "exported": {
+   "brands": 19,
+   "stores": 3102,
+   "products": 814
+  },
+  "excluded_brands": {
+   "可不可熟成紅茶": "40 drinks but no stores",
+   "大苑子": "82 drinks but no stores",
+   "茶湯會": "133 stores but no drinks",
+   "八曜和茶": "9 drinks but no stores",
+   "日出茶太": "52 drinks but no stores"
+  }
+ },
+ "stores": {
+  "total": 3102,
+  "per_brand": {
+   "清心福全": {
+    "stores": 873,
+    "products": 100
+   },
+   "迷客夏": {
+    "stores": 336,
+    "products": 48
+   },
+   "麻古茶坊": {
+    "stores": 365,
+    "products": 45
+   },
+   "一沐日": {
+    "stores": 114,
+    "products": 53
+   },
+   "鶴茶樓": {
+    "stores": 69,
+    "products": 12
+   },
+   "龜記茗品": {
+    "stores": 131,
+    "products": 45
+   },
+   "五桐號": {
+    "stores": 87,
+    "products": 48
+   },
+   "珍煮丹": {
+    "stores": 65,
+    "products": 17
+   },
+   "COMEBUY": {
+    "stores": 185,
+    "products": 75
+   },
+   "烏弄": {
+    "stores": 107,
+    "products": 44
+   },
+   "先喝道": {
+    "stores": 76,
+    "products": 54
+   },
+   "TEA TOP第一味": {
+    "stores": 184,
+    "products": 55
+   },
+   "茶之魔手": {
+    "stores": 188,
+    "products": 51
+   },
+   "再睡5分鐘": {
+    "stores": 21,
+    "products": 21
+   },
+   "青山": {
+    "stores": 92,
+    "products": 42
+   },
+   "拾汣茶屋": {
+    "stores": 49,
+    "products": 41
+   },
+   "金茶伍": {
+    "stores": 31,
+    "products": 5
+   },
+   "大茗本位製茶堂": {
+    "stores": 81,
+    "products": 39
+   },
+   "上宇林": {
+    "stores": 48,
+    "products": 19
+   }
+  },
+  "closed": 202,
+  "closed_from_page_notice": 2,
+  "by_city": {
+   "台中市": 478,
+   "台南市": 440,
+   "新北市": 406,
+   "高雄市": 391,
+   "台北市": 328,
+   "桃園市": 291,
+   "彰化縣": 158,
+   "屏東縣": 81,
+   "新竹市": 76,
+   "新竹縣": 72,
+   "宜蘭縣": 72,
+   "苗栗縣": 62,
+   "雲林縣": 55,
+   "南投縣": 49,
+   "基隆市": 35,
+   "嘉義市": 29,
+   "嘉義縣": 25,
+   "花蓮縣": 22,
+   "台東縣": 14,
+   "金門縣": 9,
+   "澎湖縣": 9
+  },
+  "owners": 2048,
+  "stores_per_owner": {
+   "1": 1229,
+   "2": 584,
+   "3": 235
+  }
+ },
+ "users": {
+  "total": 10198,
+  "store_owner": 2048,
+  "normal_user": 8150,
+  "demo_accounts": [
+   "demo_user_1",
+   "demo_user_2",
+   "demo_user_3",
+   "demo_owner_1",
+   "demo_owner_2"
+  ],
+  "email_share": 0.8432,
+  "locked": 204,
+  "bcrypt_pool": 50
+ },
+ "store_products": {
+  "rows": 176283,
+  "listing_share_min": 0.85,
+  "listing_share_mean": 0.9247,
+  "store_price_offsets": {
+   "-5": 536,
+   "0": 2358,
+   "5": 208
+  },
+  "available_share": 0.8661,
+  "region_limited_or_off_season": [
+   [
+    "烏弄",
+    "蔗是冬片",
+    "['北部', '南部']",
+    "False"
+   ],
+   [
+    "烏弄",
+    "蔗是檸檬綠",
+    "['北部', '南部']",
+    "False"
+   ],
+   [
+    "烏弄",
+    "蜜魯",
+    "['北部', '南部']",
+    "False"
+   ],
+   [
+    "烏弄",
+    "蜜桃果粒紅玉",
+    "['北部', '南部']",
+    "False"
+   ],
+   [
+    "烏弄",
+    "桑莓紅玉",
+    "['中部', '北部']",
+    "False"
+   ],
+   [
+    "烏弄",
+    "黃金菊花茶",
+    "all",
+    "True"
+   ],
+   [
+    "烏弄",
+    "菊花冬露",
+    "all",
+    "True"
+   ],
+   [
+    "烏弄",
+    "桑莓鮮奶",
+    "['中部', '北部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "芒果綠茶",
+    "['中部', '南部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "翡翠檸檬",
+    "['中部', '南部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "鮮萃百香綠",
+    "['中部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "8冰綠",
+    "['中部', '南部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "芒果冰沙",
+    "['中部', '南部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "奶蓋鐵觀音",
+    "['北部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "奶蓋青茶",
+    "['北部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "奶蓋日月紅",
+    "['北部']",
+    "False"
+   ],
+   [
+    "TEA TOP第一味",
+    "奶蓋茉綠",
+    "['北部']",
+    "False"
+   ]
+  ]
+ },
+ "views": {
+  "median": 277,
+  "p90": 1380,
+  "max": 47766,
+  "closed_median": 21,
+  "total": 2490430
+ },
+ "ratings": {
+  "rows": 98915,
+  "score_hist": {
+   "1": 73,
+   "2": 231,
+   "3": 675,
+   "4": 1951,
+   "5": 5638,
+   "6": 12849,
+   "7": 21529,
+   "8": 24187,
+   "9": 18560,
+   "10": 13222
+  },
+  "mean": 7.674,
+  "comment_share": 0.45,
+  "edited_share": 0.12,
+  "deleted_share": 0.03,
+  "lunch_or_afternoon_share": 0.8619,
+  "top10pct_stores_share": 0.5725,
+  "duds": 48
+ },
+ "favorites": {
+  "rows": 40186,
+  "from_own_high_ratings": 11513,
+  "top10pct_products_share": 0.6128
+ },
+ "ip_rate_limits": {
+  "rows": 300,
+  "banned": 90
+ },
+ "config": {
+  "_note": "Parameters for src/simulate_data.py (stage 2). Every simulated value derives from these numbers and the seed, so reruns give byte-identical CSVs. Targets follow docx/SPEC.md section 二.2; hard constraints follow the live DB exports docx/message.txt and docx/FK.txt.",
+  "seed": 20261213,
+  "snapshot": "2026-12-13T23:59:59+08:00",
+  "platform_launch": "2025-01-01T00:00:00+08:00",
+  "year_month": "2026-12",
+  "regions": {
+   "北部": [
+    "台北市",
+    "新北市",
+    "基隆市",
+    "桃園市",
+    "新竹市",
+    "新竹縣",
+    "宜蘭縣"
+   ],
+   "中部": [
+    "苗栗縣",
+    "台中市",
+    "彰化縣",
+    "南投縣",
+    "雲林縣"
+   ],
+   "南部": [
+    "嘉義市",
+    "嘉義縣",
+    "台南市",
+    "高雄市",
+    "屏東縣"
+   ],
+   "東部": [
+    "花蓮縣",
+    "台東縣"
+   ],
+   "離島": [
+    "澎湖縣",
+    "金門縣",
+    "連江縣"
+   ]
+  },
+  "stores": {
+   "_note": "Every real store of the exported brands is kept (SPEC: no upper limit). Stores whose page said 整修/裝修 are CLOSED; more CLOSED stores are drawn at random up to closed_ratio.",
+   "closed_ratio": 0.065,
+   "owner_group_sizes": {
+    "1": 0.55,
+    "2": 0.3,
+    "3": 0.15
+   },
+   "onboarding_end": "2025-06-30T23:59:59+08:00",
+   "onboarding_share": 0.7,
+   "never_updated_share": 0.45,
+   "closed_within_days": 120
+  },
+  "users": {
+   "_note": "normal_users counts the normal_user accounts (demo ones included); store_owner accounts follow from the stores (1-3 stores each), so the users total is normal_users + owners.",
+   "normal_users": 8150,
+   "email_ratio": 0.85,
+   "email_domains": {
+    "example.com": 0.5,
+    "example.net": 0.25,
+    "example.org": 0.25
+   },
+   "locked_ratio": 0.02,
+   "bcrypt_rounds": 10,
+   "hash_pool_size": 50,
+   "signup_hour_mix": [
+    [
+     0.55,
+     18.0,
+     24.0
+    ],
+    [
+     0.35,
+     9.0,
+     18.0
+    ],
+    [
+     0.1,
+     0.0,
+     9.0
+    ]
+   ]
+  },
+  "store_products": {
+   "listing_range": [
+    0.85,
+    1.0
+   ],
+   "plus5_cities": [
+    "台北市",
+    "新北市"
+   ],
+   "plus5_share": 0.3,
+   "minus5_regions": [
+    "中部",
+    "南部"
+   ],
+   "minus5_share": 0.3,
+   "open_available_ratio": 0.93
+  },
+  "popularity": {
+   "_note": "Store latent heat = brand_heat x city_heat x lognormal noise (x closed factor); stores are ranked by heat and weighted 1/(rank+offset)^s (Zipf-Mandelbrot). Products are ranked inside their brand (signature notes, pearls, milk/fruit, menu position, noise) and weighted 1/rank^s.",
+   "store_zipf_s": 1.0,
+   "store_zipf_offset": 8,
+   "product_zipf_s": 0.9,
+   "brand_heat_exponent": 0.15,
+   "store_noise_sigma": 0.5,
+   "closed_heat_factor": 0.2,
+   "city_heat": {
+    "台北市": 1.8,
+    "新北市": 1.3,
+    "台中市": 1.25,
+    "高雄市": 1.15,
+    "新竹市": 1.15,
+    "桃園市": 1.1,
+    "台南市": 1.05,
+    "新竹縣": 1.0,
+    "基隆市": 0.9,
+    "彰化縣": 0.85
+   },
+   "region_heat": {
+    "北部": 0.9,
+    "中部": 0.8,
+    "南部": 0.8,
+    "東部": 0.65,
+    "離島": 0.6
+   }
+  },
+  "views": {
+   "mean_per_store": 800,
+   "noise_sigma": 0.25,
+   "closed_factor": 0.15
+  },
+  "activity": {
+   "sigma": 1.0,
+   "home_city_share": 0.75,
+   "max_ratings_per_user": 400,
+   "max_favorites_per_user": 150
+  },
+  "ratings": {
+   "target": 100000,
+   "window_start": "2026-01-01T00:00:00+08:00",
+   "comment_ratio": 0.45,
+   "edited_ratio": 0.12,
+   "deleted_ratio": 0.03,
+   "quality_base": 6.6,
+   "quality_span": 1.8,
+   "dud_share": 0.06,
+   "dud_mean": 4.2,
+   "store_sd": 0.45,
+   "user_sd": 0.75,
+   "noise_sd": 1.1,
+   "hour_mix": [
+    [
+     0.42,
+     11.5,
+     13.5
+    ],
+    [
+     0.38,
+     14.5,
+     17.0
+    ],
+    [
+     0.2,
+     8.0,
+     22.5
+    ]
+   ]
+  },
+  "favorites": {
+   "target": 40000,
+   "from_high_ratings_share": 0.3,
+   "hour_mix": [
+    [
+     0.25,
+     11.5,
+     13.5
+    ],
+    [
+     0.25,
+     14.5,
+     17.0
+    ],
+    [
+     0.5,
+     8.0,
+     23.5
+    ]
+   ]
+  },
+  "time_weights": {
+   "_note": "Day weights for simulated timestamps: month (drinks peak in summer) x weekend; sign-ups also x exp(day / signup_growth_days). Ratings / favourites get no growth term because the growing user base already makes them grow.",
+   "month": [
+    0.75,
+    0.75,
+    0.85,
+    0.95,
+    1.1,
+    1.25,
+    1.35,
+    1.35,
+    1.15,
+    1.0,
+    0.9,
+    0.85
+   ],
+   "weekend": 1.25,
+   "signup_growth_days": 400
+  },
+  "ip_rate_limits": {
+   "_note": "Addresses come only from ranges reserved for documentation / testing (RFC 5737 TEST-NET-1/2/3, RFC 2544 198.18.0.0/15), so no real user's IP can appear.",
+   "total": 300,
+   "banned_share": 0.3,
+   "ranges": {
+    "192.0.2.0/24": 0.2,
+    "198.51.100.0/24": 0.2,
+    "203.0.113.0/24": 0.2,
+    "198.18.0.0/15": 0.4
+   },
+   "window_days": 30,
+   "ban_minutes": {
+    "15": 0.45,
+    "60": 0.35,
+    "1440": 0.2
+   }
+  }
+ }
+}

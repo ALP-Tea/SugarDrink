@@ -1,0 +1,188 @@
+=== 載入 mongo_backup.json：7 筆 ===
+--- 依 event_type 計數
+click: 7
+--- 索引
+_id_: [('_id', 1)]
+created_at_1: [('created_at', 1)], expireAfterSeconds=7776000
+event_type_1_created_at_1: [('event_type', 1), ('created_at', 1)]
+
+=== N1 各店家 × 來源頁面的點擊數、登入比例與不重複 session ===
+--- N1 pipeline
+[
+  {
+    "$match": {
+      "event_type": "click",
+      "created_at": {
+        "$gte": {
+          "$date": "2026-11-12T18:54:16.921Z"
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "store_id": "$store_id",
+        "source_page": "$source_page"
+      },
+      "clicks": {
+        "$sum": 1
+      },
+      "logged_in": {
+        "$sum": {
+          "$cond": [
+            {
+              "$ne": [
+                {
+                  "$ifNull": [
+                    "$user_id",
+                    null
+                  ]
+                },
+                null
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "sessions": {
+        "$addToSet": "$session_id"
+      },
+      "first_click": {
+        "$min": "$created_at"
+      },
+      "last_click": {
+        "$max": "$created_at"
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "store_id": "$_id.store_id",
+      "source_page": "$_id.source_page",
+      "clicks": 1,
+      "logged_in": 1,
+      "anonymous": {
+        "$subtract": [
+          "$clicks",
+          "$logged_in"
+        ]
+      },
+      "unique_sessions": {
+        "$size": "$sessions"
+      },
+      "first_click": 1,
+      "last_click": 1
+    }
+  },
+  {
+    "$sort": {
+      "clicks": -1,
+      "store_id": 1
+    }
+  }
+]
+--- N1 結果
+store_id | store | source_page | clicks | logged_in | anonymous | unique_sessions | first_click(UTC) | last_click(UTC)
+4 | 鶴茶樓 鶴頂紅茶商店（新店七張店） | home_card | 4 | 2 | 2 | 1 | 2026-12-12 18:48:22 | 2026-12-12 18:54:12
+9 | 50嵐 公館店 | home_card | 2 | 0 | 2 | 1 | 2026-12-12 18:54:08 | 2026-12-12 18:54:16
+8 | 一沐日 公館羅斯福店 | home_card | 1 | 0 | 1 | 1 | 2026-12-12 18:54:01 | 2026-12-12 18:54:01
+--- N1 執行計畫（winning plan 的第一個 stage）
+{
+  "isCached": false,
+  "queryPlan": {
+    "stage": "GROUP",
+    "planNodeId": 4,
+    "inputStage": {
+      "stage": "FETCH",
+      "planNodeId": 2,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "planNodeId": 1,
+        "keyPattern": {
+          "event_type": 1,
+          "created_at": 1
+        },
+        "indexName": "event_type_1_created_at_1",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "event_type": [],
+          "created_at": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "event_type": [
+            "[\"click\", \"click\"]"
+          ],
+          "created_at": [
+            "[new Date(1794509656921), new Date(9223372036854775807)]"
+          ]
+        }
+      }
+    }
+  },
+  "slotBasedPlan": {
+    "slots": "$$RESULT=s31 env: { s1 = KS(3C636C69636B0078800001A1D11C53590104), s2 = KS(3C636C69636B0078FFFFFFFFFFFFFFFFFE04), s7 = {\"event_type\" : 1, \"created_at\" : 1} }",
+    "stages": "[4] project [s31 = newObj(\"_id\", s25, \"clicks\", s26, \"logged_in\", s27, \"sessions\", s28, \"first_click\", s29, \"last_click\", s30)] \n[4] project [s25 = newObj(\"store_id\", s13, \"source_page\", s12), s26 = (convert ( s20, int32) ?: s20), s27 = doubleDoubleSumFinalize(s21), s28 = getElement(s22, 0), s29 = (s23 ?: null), s30 = (s24 ?: null)] \n[4] group [s13, s12] [s20 = count(), s21 = aggDoubleDoubleSum(\n    
+nReturned=3 totalKeysExamined=7 totalDocsExamined=7
+
+=== N2 搜尋落空的關鍵字（result_count = 0） ===
+--- N2 pipeline
+[
+  {
+    "$match": {
+      "event_type": "search",
+      "created_at": {
+        "$gte": {
+          "$date": "2026-11-12T18:54:16.921Z"
+        }
+      },
+      "result_count": 0
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "$toLower": "$keyword"
+      },
+      "times": {
+        "$sum": 1
+      },
+      "users": {
+        "$addToSet": "$user_id"
+      },
+      "last_searched": {
+        "$max": "$created_at"
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "keyword": "$_id",
+      "times": 1,
+      "distinct_users": {
+        "$size": "$users"
+      },
+      "last_searched": 1
+    }
+  },
+  {
+    "$sort": {
+      "times": -1,
+      "keyword": 1
+    }
+  },
+  {
+    "$limit": 20
+  }
+]
+--- N2 結果：0 筆
+search 事件總數：0

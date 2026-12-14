@@ -1,0 +1,20 @@
+{
+ "slug": "nineteen",
+ "brand_name": "拾汣茶屋",
+ "homepage": "https://www.19teahouse.com/",
+ "menu_items": 41,
+ "stores": 51,
+ "menu_items_with_price": 41,
+ "menu_sources": [
+  "https://www.19teahouse.com/products"
+ ],
+ "store_sources": [
+  "https://www.19teahouse.com/locations",
+  "https://www.19teahouse.com/locations?qppCommodityID=109633&qppAccount=SUQM3B61&qppToken=28002A134415631294625503T471483558&lang=zh_TW&p=2"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 4
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

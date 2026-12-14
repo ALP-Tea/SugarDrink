@@ -1,0 +1,6 @@
+User-agent:*
+Sitemap:https://www.aniceholiday.com.tw/sitemap.xml
+Allow: /
+Disallow: /static/backup/
+Disallow: /html/
+Disallow: /static/html/

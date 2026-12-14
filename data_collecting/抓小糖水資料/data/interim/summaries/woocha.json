@@ -1,0 +1,21 @@
+{
+ "slug": "woocha",
+ "brand_name": "金茶伍",
+ "homepage": "https://www.woocha.com.tw/",
+ "menu_items": 5,
+ "stores": 31,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.woocha.com.tw/"
+ ],
+ "store_sources": [
+  "https://woocha.com.tw/stores/"
+ ],
+ "issues": [
+  "full menu not in text: /menu/ menus (中北部/南部) and 熱量表 are images; only the homepage TOP5 drink names are printed as text -> no prices"
+ ],
+ "requests": {
+  "cache_hit": 4
+ },
+ "ran_at": "2026-12-13T01:31:50+08:00"
+}

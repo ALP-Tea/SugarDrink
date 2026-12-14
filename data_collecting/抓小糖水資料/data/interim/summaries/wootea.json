@@ -1,0 +1,26 @@
+{
+ "slug": "wootea",
+ "brand_name": "五桐號",
+ "homepage": "https://www.wootea.com/",
+ "menu_items": 48,
+ "stores": 87,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.wootea.com/products/",
+  "https://www.wootea.com/products/traditional/",
+  "https://www.wootea.com/products/Pure-Tea__1/",
+  "https://www.wootea.com/products/Milk-Tea/",
+  "https://www.wootea.com/products/Pure-Milk/",
+  "https://www.wootea.com/products/Cheese-Tea/",
+  "https://www.wootea.com/products/Fruit-Tea/",
+  "https://www.wootea.com/products/newarrival/"
+ ],
+ "store_sources": [
+  "https://www.wootea.com/store/"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 9
+ },
+ "ran_at": "2026-12-13T01:31:51+08:00"
+}

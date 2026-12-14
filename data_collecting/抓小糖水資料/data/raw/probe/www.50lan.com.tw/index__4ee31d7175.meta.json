@@ -1,0 +1,15 @@
+{
+ "url": "http://www.50lan.com.tw/",
+ "final_url": "http://www.50lan.com.tw/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 0,
+ "content_type": "",
+ "bytes": 0,
+ "body_file": "",
+ "error": "ConnectTimeout: HTTPConnectionPool(host='www.50lan.com.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002117DC18910>, 'Connection to www.50lan.com.tw timed out. (connect timeout=25)'))",
+ "elapsed_s": 21.04,
+ "fetched_at": "2026-12-13T00:49:49+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

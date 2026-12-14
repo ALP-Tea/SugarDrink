@@ -1,0 +1,15 @@
+{
+ "url": "https://www.taotaotea.com.tw/pages/%E5%8C%97%E9%83%A8%E9%96%80%E5%B8%82",
+ "final_url": "https://www.taotaotea.com.tw/pages/%E5%8C%97%E9%83%A8%E9%96%80%E5%B8%82",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 521113,
+ "body_file": "pages_E5_8C_97_E9_83_A8_E9_96_80_E5_B8_82__1863b3155b.html",
+ "error": "",
+ "elapsed_s": 0.66,
+ "fetched_at": "2026-12-13T00:50:57+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

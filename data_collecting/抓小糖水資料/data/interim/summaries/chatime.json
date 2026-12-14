@@ -1,0 +1,20 @@
+{
+ "slug": "chatime",
+ "brand_name": "日出茶太",
+ "homepage": "https://www.chatime.com.tw/zh/",
+ "menu_items": 52,
+ "stores": 0,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.chatime.com.tw/zh/menu/"
+ ],
+ "store_sources": [],
+ "issues": [
+  "skipped non-drink desserts: 厚雪頂霜淇淋, 太極厚雪頂聖代, 莓好脆脆聖代, 黑糖厚雪頂聖代",
+  "stores not scraped: https://www.chatime.com.tw/zh/locations-zh/ returns HTTP 403 (Cloudflare JavaScript challenge) and /en/locations/ needs JavaScript; the challenge is not bypassed and not retried"
+ ],
+ "requests": {
+  "cache_hit": 2
+ },
+ "ran_at": "2026-12-13T01:31:41+08:00"
+}

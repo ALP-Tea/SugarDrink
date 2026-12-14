@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<townItems>
+  <townItem>
+    <towncode>W01</towncode>
+    <townname>金湖鎮</townname>
+  </townItem>
+  <townItem>
+    <towncode>W02</towncode>
+    <townname>金沙鎮</townname>
+  </townItem>
+  <townItem>
+    <towncode>W03</towncode>
+    <townname>金城鎮</townname>
+  </townItem>
+  <townItem>
+    <towncode>W04</towncode>
+    <townname>金寧鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>W05</towncode>
+    <townname>烈嶼鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>W06</towncode>
+    <townname>烏坵鄉</townname>
+  </townItem>
+</townItems>

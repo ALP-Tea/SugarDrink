@@ -1,0 +1,12 @@
+{
+  "_note": "Assumption used ONLY for brands whose sites print no text prices (their price lists are images, which this project does not download). Factor multiplies the category model fitted on printed L prices (mostly mid/premium brands). 'budget' = brands commonly known as 平價 chains; every other brand without printed prices uses 1.0. Logged per product in logs/menu_cleaning.log and products_detail.csv (price_source = estimated_model).",
+  "tiers": {"budget": 0.85, "standard": 1.0},
+  "brands": {
+    "清心福全": "budget",
+    "茶之魔手": "budget",
+    "TEA TOP第一味": "budget",
+    "鮮茶道": "budget",
+    "日出茶太": "budget",
+    "老賴茶棧": "budget"
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "url": "https://www.tenren.com.tw/Content/Distributors/distributors.aspx?SiteID=10&MmmID=654265734224637430",
+ "final_url": "https://www.tenren.com.tw/Content/Distributors/distributors.aspx?SiteID=10&MmmID=654265734224637430",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 91826,
+ "body_file": "Content_Distributors_distributors.aspx_SiteID_10_MmmID_65426__4f69ac7321.html",
+ "error": "",
+ "elapsed_s": 0.14,
+ "fetched_at": "2026-12-13T00:46:52+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

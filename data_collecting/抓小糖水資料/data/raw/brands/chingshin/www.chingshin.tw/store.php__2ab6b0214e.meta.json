@@ -1,0 +1,20 @@
+{
+ "url": "https://www.chingshin.tw/store.php",
+ "final_url": "https://www.chingshin.tw/store.php?city=18&area=&keyword=&page=5",
+ "method": "GET",
+ "params": {
+  "city": "18",
+  "area": "",
+  "keyword": "",
+  "page": "5"
+ },
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 57671,
+ "body_file": "store.php__2ab6b0214e.html",
+ "error": "",
+ "elapsed_s": 0.27,
+ "fetched_at": "2026-12-13T01:00:59+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

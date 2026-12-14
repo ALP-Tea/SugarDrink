@@ -1,0 +1,188 @@
+=== version ===
+                                 version                                  
+--------------------------------------------------------------------------
+ PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+
+=== database locale ===
+    datname     | encoding | datcollate | datctype 
+----------------+----------+------------+----------
+ sugardrink_big | UTF8     | zh-TW      | zh-TW
+
+=== show_trgm ===
+          two_chars           |                   four_chars                   
+------------------------------+------------------------------------------------
+ {0x8a5f36,0xa04d2f,0x2e78b0} | {0xa04d2f,0xf6dfbe,0x1e82e3,0x2e78b0,0x6372a5}
+
+=== exact row counts ===
+     table_name      | count  
+---------------------+--------
+ categories          |      5
+ brands              |     19
+ cities              |     22
+ ip_rate_limits      |    300
+ districts           |    368
+ products            |    814
+ product_categories  |   1056
+ store_monthly_views |   3102
+ stores              |   3102
+ users               |  10198
+ user_favorites      |  40186
+ product_ratings     |  98915
+ store_products      | 176283
+
+=== table sizes (pages) ===
+       relname       | relpages | total_size 
+---------------------+----------+------------
+ brands              |        1 | 56 kB
+ categories          |        1 | 56 kB
+ cities              |        1 | 56 kB
+ districts           |        3 | 96 kB
+ ip_rate_limits      |        3 | 88 kB
+ product_categories  |        6 | 192 kB
+ product_ratings     |     1240 | 27 MB
+ products            |        8 | 496 kB
+ store_monthly_views |       17 | 416 kB
+ store_products      |     1136 | 28 MB
+ stores              |       45 | 1248 kB
+ user_favorites      |      320 | 4872 kB
+ users               |      188 | 2488 kB
+
+=== indexes ===
+      tablename      |                        indexname                         |                                                                           indexdef                                                                           
+---------------------+----------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+ brands              | brands_pkey                                              | CREATE UNIQUE INDEX brands_pkey ON public.brands USING btree (brand_name)
+ categories          | categories_pkey                                          | CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (category_name)
+ cities              | cities_pkey                                              | CREATE UNIQUE INDEX cities_pkey ON public.cities USING btree (city_name)
+ districts           | districts_pkey                                           | CREATE UNIQUE INDEX districts_pkey ON public.districts USING btree (city_name, district_name)
+ ip_rate_limits      | ip_rate_limits_pkey                                      | CREATE UNIQUE INDEX ip_rate_limits_pkey ON public.ip_rate_limits USING btree (ip_address)
+ product_categories  | idx_product_categories_cat_prod                          | CREATE INDEX idx_product_categories_cat_prod ON public.product_categories USING btree (category_name, product_id)
+ product_categories  | product_categories_pkey                                  | CREATE UNIQUE INDEX product_categories_pkey ON public.product_categories USING btree (product_id, category_name)
+ product_ratings     | idx_ratings_store_prod_score                             | CREATE INDEX idx_ratings_store_prod_score ON public.product_ratings USING btree (store_id, product_id) INCLUDE (score)
+ product_ratings     | idx_ratings_updated_prod_score                           | CREATE INDEX idx_ratings_updated_prod_score ON public.product_ratings USING btree (updated_at DESC, product_id) INCLUDE (score)
+ product_ratings     | product_ratings_pkey                                     | CREATE UNIQUE INDEX product_ratings_pkey ON public.product_ratings USING btree (user_id, store_id, product_id)
+ products            | idx_products_brand                                       | CREATE INDEX idx_products_brand ON public.products USING btree (brand_name)
+ products            | idx_products_name_trgm                                   | CREATE INDEX idx_products_name_trgm ON public.products USING gin (product_name gin_trgm_ops)
+ products            | products_brand_name_product_name_key                     | CREATE UNIQUE INDEX products_brand_name_product_name_key ON public.products USING btree (brand_name, product_name)
+ products            | products_pkey                                            | CREATE UNIQUE INDEX products_pkey ON public.products USING btree (product_id)
+ store_monthly_views | idx_monthly_views_rank                                   | CREATE INDEX idx_monthly_views_rank ON public.store_monthly_views USING btree (year_month, view_count DESC) INCLUDE (store_id)
+ store_monthly_views | store_monthly_views_pkey                                 | CREATE UNIQUE INDEX store_monthly_views_pkey ON public.store_monthly_views USING btree (store_id, year_month)
+ store_products      | idx_store_products_prod_store                            | CREATE INDEX idx_store_products_prod_store ON public.store_products USING btree (product_id, store_id) WHERE (is_available = true)
+ store_products      | idx_store_products_store_cover                           | CREATE INDEX idx_store_products_store_cover ON public.store_products USING btree (store_id) INCLUDE (product_id, sell_price, is_available)
+ store_products      | store_products_pkey                                      | CREATE UNIQUE INDEX store_products_pkey ON public.store_products USING btree (store_id, product_id)
+ stores              | idx_stores_loc_cover                                     | CREATE INDEX idx_stores_loc_cover ON public.stores USING btree (city_name, district_name) INCLUDE (store_id, brand_name, store_name, operating_status)
+ stores              | idx_stores_owner                                         | CREATE INDEX idx_stores_owner ON public.stores USING btree (owner_id)
+ stores              | stores_brand_name_city_name_district_name_store_name_key | CREATE UNIQUE INDEX stores_brand_name_city_name_district_name_store_name_key ON public.stores USING btree (brand_name, city_name, district_name, store_name)
+ stores              | stores_pkey                                              | CREATE UNIQUE INDEX stores_pkey ON public.stores USING btree (store_id)
+ user_favorites      | user_favorites_pkey                                      | CREATE UNIQUE INDEX user_favorites_pkey ON public.user_favorites USING btree (user_id, store_id, product_id)
+ users               | users_bind_email_key                                     | CREATE UNIQUE INDEX users_bind_email_key ON public.users USING btree (bind_email)
+ users               | users_pkey                                               | CREATE UNIQUE INDEX users_pkey ON public.users USING btree (user_id)
+
+=== foreign keys and referential actions ===
+        child        |                 conname                  |                                                         definition                                                         
+---------------------+------------------------------------------+----------------------------------------------------------------------------------------------------------------------------
+ districts           | districts_city_name_fkey                 | FOREIGN KEY (city_name) REFERENCES cities(city_name) ON UPDATE CASCADE ON DELETE RESTRICT
+ product_categories  | product_categories_category_name_fkey    | FOREIGN KEY (category_name) REFERENCES categories(category_name) ON UPDATE CASCADE ON DELETE RESTRICT
+ product_categories  | product_categories_product_id_fkey       | FOREIGN KEY (product_id) REFERENCES products(product_id) ON DELETE CASCADE
+ product_ratings     | product_ratings_store_id_product_id_fkey | FOREIGN KEY (store_id, product_id) REFERENCES store_products(store_id, product_id) ON DELETE CASCADE
+ product_ratings     | product_ratings_user_id_fkey             | FOREIGN KEY (user_id) REFERENCES users(user_id) ON UPDATE CASCADE ON DELETE CASCADE
+ products            | products_brand_name_fkey                 | FOREIGN KEY (brand_name) REFERENCES brands(brand_name) ON UPDATE CASCADE ON DELETE CASCADE
+ store_monthly_views | store_monthly_views_store_id_fkey        | FOREIGN KEY (store_id) REFERENCES stores(store_id) ON DELETE CASCADE
+ store_products      | store_products_product_id_fkey           | FOREIGN KEY (product_id) REFERENCES products(product_id) ON DELETE CASCADE
+ store_products      | store_products_store_id_fkey             | FOREIGN KEY (store_id) REFERENCES stores(store_id) ON DELETE CASCADE
+ stores              | stores_brand_name_fkey                   | FOREIGN KEY (brand_name) REFERENCES brands(brand_name) ON UPDATE CASCADE ON DELETE RESTRICT
+ stores              | stores_city_name_district_name_fkey      | FOREIGN KEY (city_name, district_name) REFERENCES districts(city_name, district_name) ON UPDATE CASCADE ON DELETE RESTRICT
+ stores              | stores_owner_id_fkey                     | FOREIGN KEY (owner_id) REFERENCES users(user_id) ON UPDATE CASCADE ON DELETE CASCADE
+ user_favorites      | user_favorites_store_id_product_id_fkey  | FOREIGN KEY (store_id, product_id) REFERENCES store_products(store_id, product_id) ON DELETE CASCADE
+ user_favorites      | user_favorites_user_id_fkey              | FOREIGN KEY (user_id) REFERENCES users(user_id) ON UPDATE CASCADE ON DELETE CASCADE
+
+=== check constraints ===
+         tbl         |               conname                |                                                                                           definition                                                                                           
+---------------------+--------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ categories          | chk_fixed_categories                 | CHECK (((category_name)::text = ANY ((ARRAY['純茶'::character varying, '奶類'::character varying, '調飲'::character varying, '果茶'::character varying, '其他'::character varying])::text[])))
+ product_categories  | chk_product_fixed_categories         | CHECK (((category_name)::text = ANY ((ARRAY['純茶'::character varying, '奶類'::character varying, '調飲'::character varying, '果茶'::character varying, '其他'::character varying])::text[])))
+ product_ratings     | product_ratings_score_check          | CHECK (((score >= 1) AND (score <= 10)))
+ products            | products_default_price_check         | CHECK ((default_price >= 0))
+ store_monthly_views | store_monthly_views_view_count_check | CHECK ((view_count >= 0))
+ store_products      | store_products_sell_price_check      | CHECK ((sell_price >= 0))
+ stores              | stores_operating_status_check        | CHECK (((operating_status)::text = ANY ((ARRAY['OPEN'::character varying, 'CLOSED'::character varying, 'BREAK'::character varying])::text[])))
+ users               | users_role_check                     | CHECK (((role)::text = ANY ((ARRAY['normal_user'::character varying, 'store_owner'::character varying])::text[])))
+ users               | users_user_id_check                  | CHECK ((length(TRIM(BOTH FROM user_id)) >= 2))
+
+=== rls ===
+       relname       | relrowsecurity 
+---------------------+----------------
+ brands              | t
+ categories          | t
+ cities              | t
+ districts           | t
+ ip_rate_limits      | t
+ product_categories  | t
+ product_ratings     | t
+ products            | t
+ store_monthly_views | t
+ store_products      | t
+ stores              | t
+ user_favorites      | t
+ users               | t
+
+=== rating facts ===
+ ratings | deleted | edited | with_comment | raters | rated_items |        first_ts        |        last_ts         
+---------+---------+--------+--------------+--------+-------------+------------------------+------------------------
+   98915 |    2967 |  11870 |        44512 |   7342 |       41036 | 2026-01-01 08:13:33+08 | 2026-12-13 22:22:17+08
+
+=== stores by status / users by role ===
+ operating_status | count 
+------------------+-------
+ CLOSED           |   202
+ OPEN             |  2900
+
+    role     | count 
+-------------+-------
+ normal_user |  8150
+ store_owner |  2048
+
+=== menu size per store (store_products) ===
+ stores | avg_items | min_items | max_items | available_pct 
+--------+-----------+-----------+-----------+---------------
+   3102 |      56.8 |         5 |       100 |          86.6
+
+=== categories (a drink can have 1-2 categories) ===
+ category_name | count 
+---------------+-------
+ 奶類          |   288
+ 調飲          |   263
+ 果茶          |   260
+ 純茶          |   207
+ 其他          |    38
+
+ n_categories | products 
+--------------+----------
+            1 |      572
+            2 |      242
+
+=== default_price distribution (L size) ===
+ min | median | max 
+-----+--------+-----
+  25 |     60 | 120
+
+=== stores per brand share / ratings per brand share (top 3) ===
+ brand_name | stores | ratings | ratings_pct 
+------------+--------+---------+-------------
+ 清心福全   |    873 |   40086 |        40.5
+ 麻古茶坊   |    365 |   12560 |        12.7
+ 迷客夏     |    336 |   10987 |        11.1
+
+=== monthly views 2026-12 ===
+ stores | total_views | median_views | max_views 
+--------+-------------+--------------+-----------
+   3102 |     2490430 |          277 |     47766
+
+=== favorites / ip_rate_limits ===
+ favorites | users_with_favorites 
+-----------+----------------------
+     40186 |                 6291
+
+ ip_rows |  min_ip   |    max_ip    
+---------+-----------+--------------
+     300 | 192.0.2.1 | 203.0.113.99
+

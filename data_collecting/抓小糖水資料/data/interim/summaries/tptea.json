@@ -1,0 +1,21 @@
+{
+ "slug": "tptea",
+ "brand_name": "茶湯會",
+ "homepage": "https://tw.tp-tea.com/",
+ "menu_items": 0,
+ "stores": 133,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=293"
+ ],
+ "store_sources": [
+  "https://tw.tp-tea.com/store/"
+ ],
+ "issues": [
+  "menu: 北區門市 menu is only a JPG image (2026_11月小DM_價目_北區(N)); no text drink list on tw.tp-tea.com (飲品標示 page has no text table either) -> menu left empty"
+ ],
+ "requests": {
+  "cache_hit": 23
+ },
+ "ran_at": "2026-12-13T01:31:50+08:00"
+}

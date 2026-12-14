@@ -1,0 +1,79 @@
+{
+ "brands": 24,
+ "brands_with_products": 23,
+ "products": 997,
+ "product_category_rows": 1287,
+ "price_source": {
+  "estimated_model": 815,
+  "official_L": 128,
+  "estimated_from_M": 1,
+  "official_single_size": 53
+ },
+ "category_usage": {
+  "純茶": 241,
+  "奶類": 349,
+  "調飲": 315,
+  "果茶": 331,
+  "其他": 51
+ },
+ "price_model": {
+  "base_L": {
+   "tea": 40,
+   "milk": 57.5,
+   "fruit": 60,
+   "coffee": 65,
+   "herbal": 50
+  },
+  "base_source": {
+   "tea": "median of 29 printed plain drinks",
+   "milk": "median of 14 printed plain drinks",
+   "fruit": "median of 55 printed plain drinks",
+   "coffee": "default (too few printed samples)",
+   "herbal": "median of 13 printed plain drinks"
+  },
+  "addons": {
+   "fresh_milk": 15,
+   "foam": 10,
+   "chewy": 5,
+   "seasonal": 10,
+   "premium_fruit": 15
+  },
+  "addon_source": {
+   "fresh_milk": "median gap over 28 printed drinks having only this feature",
+   "foam": "median gap over 7 printed drinks having only this feature",
+   "chewy": "median gap over 16 printed drinks having only this feature",
+   "seasonal": "default (too few printed samples)",
+   "premium_fruit": "median gap over 3 printed drinks having only this feature"
+  },
+  "brand_factor": {
+   "可不可熟成紅茶": 1.0,
+   "一沐日": 1.0,
+   "烏弄": 1.083,
+   "拾汣茶屋": 0.917
+  },
+  "brand_factor_source": {
+   "可不可熟成紅茶": "printed prices (27 drinks)",
+   "一沐日": "printed prices (30 drinks)",
+   "烏弄": "printed prices (31 drinks)",
+   "拾汣茶屋": "printed prices (23 drinks)"
+  },
+  "tier_factor": {
+   "清心福全": 0.85,
+   "茶之魔手": 0.85,
+   "TEA TOP第一味": 0.85,
+   "鮮茶道": 0.85,
+   "日出茶太": 0.85,
+   "老賴茶棧": 0.85
+  },
+  "n_printed_L_prices": 181
+ },
+ "log_counts": {
+  "exclude_brand": 2,
+  "rename": 24,
+  "filter_non_drink": 7,
+  "price_anomaly": 6,
+  "estimated_model": 815,
+  "estimated_from_M": 1,
+  "single_size": 53
+ }
+}

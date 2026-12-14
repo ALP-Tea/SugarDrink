@@ -1,0 +1,15 @@
+{
+ "url": "https://www.taotaotea.com.tw/blog/posts/好事多多系列",
+ "final_url": "https://www.taotaotea.com.tw/blog/posts/%E5%A5%BD%E4%BA%8B%E5%A4%9A%E5%A4%9A%E7%B3%BB%E5%88%97",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 239432,
+ "body_file": "blog_posts_好事多多系列__f181e5e648.html",
+ "error": "",
+ "elapsed_s": 0.45,
+ "fetched_at": "2026-12-13T01:03:37+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

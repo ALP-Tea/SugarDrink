@@ -1,0 +1,23 @@
+{
+ "slug": "napteazzz",
+ "brand_name": "再睡5分鐘",
+ "homepage": "https://www.napteazzz.com/",
+ "menu_items": 21,
+ "stores": 21,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.napteazzz.com/recommendations"
+ ],
+ "store_sources": [
+  "https://www.napteazzz.com/門市據點"
+ ],
+ "issues": [
+  "only 21 of 39 drinks are in the static HTML (Wix slideshows render 3 slides; the rest load via Wix JS page data) -> remaining drinks not scraped",
+  "no prices in text: menu pages (/recommendations/菜單menu, /茶飲資訊與產地表) are images",
+  "skipped 16 overseas 香港 stores listed on the same page"
+ ],
+ "requests": {
+  "cache_hit": 3
+ },
+ "ran_at": "2026-12-13T01:31:48+08:00"
+}

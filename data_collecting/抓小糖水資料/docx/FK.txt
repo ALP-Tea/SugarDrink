@@ -1,0 +1,140 @@
+[
+  {
+    "table_name": "districts",
+    "column_name": "city_name",
+    "foreign_table_name": "cities",
+    "foreign_column_name": "city_name"
+  },
+  {
+    "table_name": "product_categories",
+    "column_name": "category_name",
+    "foreign_table_name": "categories",
+    "foreign_column_name": "category_name"
+  },
+  {
+    "table_name": "product_categories",
+    "column_name": "product_id",
+    "foreign_table_name": "products",
+    "foreign_column_name": "product_id"
+  },
+  {
+    "table_name": "product_ratings",
+    "column_name": "product_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "product_id"
+  },
+  {
+    "table_name": "product_ratings",
+    "column_name": "product_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "store_id"
+  },
+  {
+    "table_name": "product_ratings",
+    "column_name": "store_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "store_id"
+  },
+  {
+    "table_name": "product_ratings",
+    "column_name": "store_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "product_id"
+  },
+  {
+    "table_name": "product_ratings",
+    "column_name": "user_id",
+    "foreign_table_name": "users",
+    "foreign_column_name": "user_id"
+  },
+  {
+    "table_name": "products",
+    "column_name": "brand_name",
+    "foreign_table_name": "brands",
+    "foreign_column_name": "brand_name"
+  },
+  {
+    "table_name": "store_monthly_views",
+    "column_name": "store_id",
+    "foreign_table_name": "stores",
+    "foreign_column_name": "store_id"
+  },
+  {
+    "table_name": "store_products",
+    "column_name": "product_id",
+    "foreign_table_name": "products",
+    "foreign_column_name": "product_id"
+  },
+  {
+    "table_name": "store_products",
+    "column_name": "store_id",
+    "foreign_table_name": "stores",
+    "foreign_column_name": "store_id"
+  },
+  {
+    "table_name": "stores",
+    "column_name": "brand_name",
+    "foreign_table_name": "brands",
+    "foreign_column_name": "brand_name"
+  },
+  {
+    "table_name": "stores",
+    "column_name": "city_name",
+    "foreign_table_name": "districts",
+    "foreign_column_name": "city_name"
+  },
+  {
+    "table_name": "stores",
+    "column_name": "city_name",
+    "foreign_table_name": "districts",
+    "foreign_column_name": "district_name"
+  },
+  {
+    "table_name": "stores",
+    "column_name": "district_name",
+    "foreign_table_name": "districts",
+    "foreign_column_name": "city_name"
+  },
+  {
+    "table_name": "stores",
+    "column_name": "district_name",
+    "foreign_table_name": "districts",
+    "foreign_column_name": "district_name"
+  },
+  {
+    "table_name": "stores",
+    "column_name": "owner_id",
+    "foreign_table_name": "users",
+    "foreign_column_name": "user_id"
+  },
+  {
+    "table_name": "user_favorites",
+    "column_name": "product_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "product_id"
+  },
+  {
+    "table_name": "user_favorites",
+    "column_name": "product_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "store_id"
+  },
+  {
+    "table_name": "user_favorites",
+    "column_name": "store_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "product_id"
+  },
+  {
+    "table_name": "user_favorites",
+    "column_name": "store_id",
+    "foreign_table_name": "store_products",
+    "foreign_column_name": "store_id"
+  },
+  {
+    "table_name": "user_favorites",
+    "column_name": "user_id",
+    "foreign_table_name": "users",
+    "foreign_column_name": "user_id"
+  }
+]

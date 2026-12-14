@@ -1,0 +1,5 @@
+{
+  "_note": "Applied by src/common/sources.py when building data/processed/. include_ai_restricted=false leaves out brands whose source host's robots.txt explicitly disallows Anthropic AI agents (ClaudeBot / anthropic-ai / Claude-Web / Claude-User / Claude-SearchBot), even though our crawler's user agent passes the '*' group: the crawl is operated by an AI assistant. The cached pages are kept, so switching this to true rebuilds the tables without new requests. manual_exclude: brand_name -> reason.",
+  "include_ai_restricted": false,
+  "manual_exclude": {}
+}

@@ -1,0 +1,15 @@
+{
+ "url": "https://www.19teahouse.com/",
+ "final_url": "https://www.19teahouse.com/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 74424,
+ "body_file": "index__314f1f9fba.html",
+ "error": "",
+ "elapsed_s": 0.61,
+ "fetched_at": "2026-12-13T00:52:20+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,15 @@
+{
+ "url": "https://www.napteazzz.com/茶飲資訊與產地表",
+ "final_url": "https://www.napteazzz.com/%E8%8C%B6%E9%A3%B2%E8%B3%87%E8%A8%8A%E8%88%87%E7%94%A2%E5%9C%B0%E8%A1%A8",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 759140,
+ "body_file": "茶飲資訊與產地表__9ff0f1dd8d.html",
+ "error": "",
+ "elapsed_s": 0.36,
+ "fetched_at": "2026-12-13T01:10:11+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "teatop",
+ "brand_name": "TEA TOP第一味",
+ "homepage": "https://www.teatop.com.tw/",
+ "menu_items": 55,
+ "stores": 199,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.teatop.com.tw/tea/68/",
+  "https://www.teatop.com.tw/tea/67/",
+  "https://www.teatop.com.tw/tea/72/",
+  "https://www.teatop.com.tw/tea/69/",
+  "https://www.teatop.com.tw/tea/71/",
+  "https://www.teatop.com.tw/tea/70/",
+  "https://www.teatop.com.tw/tea/decaf/",
+  "https://www.teatop.com.tw/tea/milk_foam/"
+ ],
+ "store_sources": [
+  "https://www.teatop.com.tw/"
+ ],
+ "issues": [],
+ "requests": {
+  "cache_hit": 9
+ },
+ "ran_at": "2026-12-13T01:31:50+08:00"
+}

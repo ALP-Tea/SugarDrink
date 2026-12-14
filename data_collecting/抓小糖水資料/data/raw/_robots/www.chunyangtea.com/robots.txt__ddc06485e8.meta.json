@@ -1,0 +1,15 @@
+{
+ "url": "https://www.chunyangtea.com/robots.txt",
+ "final_url": "https://www.chunyangtea.com/robots.txt",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 0,
+ "content_type": "",
+ "bytes": 0,
+ "body_file": "",
+ "error": "SSLError: HTTPSConnectionPool(host='www.chunyangtea.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError('與目前的系統時鐘或簽署檔案的時間戳記核對時，所需的憑證不在有效日期內。')))",
+ "elapsed_s": 0.97,
+ "fetched_at": "2026-12-13T00:45:23+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

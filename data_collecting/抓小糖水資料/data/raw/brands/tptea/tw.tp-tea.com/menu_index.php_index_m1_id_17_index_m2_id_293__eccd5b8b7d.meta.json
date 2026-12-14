@@ -1,0 +1,15 @@
+{
+ "url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=293",
+ "final_url": "https://tw.tp-tea.com/menu/index.php?index_m1_id=17&index_m2_id=293",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 29628,
+ "body_file": "menu_index.php_index_m1_id_17_index_m2_id_293__eccd5b8b7d.html",
+ "error": "",
+ "elapsed_s": 0.37,
+ "fetched_at": "2026-12-13T01:14:51+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

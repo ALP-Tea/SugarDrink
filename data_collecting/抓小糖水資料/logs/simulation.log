@@ -1,0 +1,47 @@
+simulate_data.py  seed=20261213  snapshot=2026-12-13T23:59:59+08:00  launch=2025-01-01T00:00:00+08:00
+brand left out of the hand-off package: 可不可熟成紅茶 (40 drinks but no stores)
+brand left out of the hand-off package: 大苑子 (82 drinks but no stores)
+brand left out of the hand-off package: 茶湯會 (133 stores but no drinks)
+brand left out of the hand-off package: 八曜和茶 (9 drinks but no stores)
+brand left out of the hand-off package: 日出茶太 (52 drinks but no stores)
+export scope: 19 brands, 3102 stores, 814 drinks (data/processed/ has 24, 3235, 997)
+products: 814 real drinks; 17 region-limited / off-season in December
+    清心福全           stores  873   drinks  100
+    麻古茶坊           stores  365   drinks   45
+    迷客夏            stores  336   drinks   48
+    茶之魔手           stores  188   drinks   51
+    COMEBUY        stores  185   drinks   75
+    TEA TOP第一味     stores  184   drinks   55
+    龜記茗品           stores  131   drinks   45
+    一沐日            stores  114   drinks   53
+    烏弄             stores  107   drinks   44
+    青山             stores   92   drinks   42
+    五桐號            stores   87   drinks   48
+    大茗本位製茶堂        stores   81   drinks   39
+    先喝道            stores   76   drinks   54
+    鶴茶樓            stores   69   drinks   12
+    珍煮丹            stores   65   drinks   17
+    拾汣茶屋           stores   49   drinks   41
+    上宇林            stores   48   drinks   19
+    金茶伍            stores   31   drinks    5
+    再睡5分鐘          stores   21   drinks   21
+stores: 3102 kept, 202 CLOSED (6.5%; 2 from 整修/裝修 notices), 2048 owners (store counts {1: 1229, 2: 584, 3: 235})
+users: 10198 = 2048 store_owner + 8150 normal_user (5 demo accounts; expected normal 8150)
+store_products: 176283 rows; listing 85%-100% of the brand menu (mean 92.5%); store price offsets {-5: 536, 0: 2358, 5: 208}; available 86.6%
+store_monthly_views: median 277, p90 1380, max 47766, CLOSED median 21
+product_ratings: 98915 rows, mean score 7.67, 8-10 56.6%, 1-4 3.0%, comment 45.0%, edited 12.0%, deleted 3.0%
+user_favorites: 40186 rows (11513 from the user's own 8+ ratings)
+ip_rate_limits: 300 rows (90 banned) from 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24, 198.18.0.0/15
+wrote output/csv/01_cities.csv       22 rows
+wrote output/csv/02_districts.csv      368 rows
+wrote output/csv/03_brands.csv       19 rows
+wrote output/csv/04_categories.csv        5 rows
+wrote output/csv/05_users.csv   10,198 rows
+wrote output/csv/06_stores.csv    3,102 rows
+wrote output/csv/07_products.csv      814 rows
+wrote output/csv/08_product_categories.csv    1,056 rows
+wrote output/csv/09_store_products.csv  176,283 rows
+wrote output/csv/10_store_monthly_views.csv    3,102 rows
+wrote output/csv/11_user_favorites.csv   40,186 rows
+wrote output/csv/12_product_ratings.csv   98,915 rows
+wrote output/csv/13_ip_rate_limits.csv      300 rows

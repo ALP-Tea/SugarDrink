@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<!--手機解析度-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最新消息-茶之魔手</title>
+<meta name="description" content="茶之魔手">
+
+<!--open graph protocol-->
+<meta property="og:title" content="最新消息-茶之魔手">
+<meta property="og:image" content="">
+<meta property="og:site_name" content="茶之魔手">
+<meta property="og:url" content="https://www.teamagichand.com.tw/news/index.php?index_m_id=42">
+<meta property="og:type" content="website">
+
+<!--bread script-->
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+	  {
+		"@type": "ListItem",
+		"position": 1,
+		"item": {
+		  "@id": "https://www.teamagichand.com.tw/",
+		  "name": "首頁"
+			}
+	  },
+	  {
+		"@type": "ListItem",
+		"position": 2,
+		"item": {
+		  "@id": "https://www.teamagichand.com.tw/news/",
+		  "name": "最新消息"
+			}
+	  },
+	  {
+		"@type": "ListItem",
+		"position": 3,
+		"item": {
+		  "@id": "https://www.teamagichand.com.tw/news/index.php?index_m_id=42",
+		  "name": "飲品攻略"
+			}
+	  }
+	    ]
+}
+</script>
+<!--css-->
+<link rel="stylesheet" type="text/css" href="../css/master.css">
+<link rel="stylesheet" type="text/css" href="../css/news.css">
+<!--favor icon-->
+<link rel="shortcut icon" href="../images/touch-icon/touch-icon-iphone.png" />
+
+<!--touch_icon-->
+<link rel="apple-touch-icon" href="../images/touch-icon/touch-icon-iphone.png" /> 
+<link rel="apple-touch-icon" sizes="76x76" href="../images/touch-icon/touch-icon-ipad.png" /> 
+<link rel="apple-touch-icon" sizes="120x120" href="../images/touch-icon/touch-icon-iphone-retina.png" />
+<link rel="apple-touch-icon" sizes="152x152" href="../images/touch-icon/touch-icon-ipad-retina.png" />
+
+<!--ga-->
+<!-- Google tag (gtag.js) 240905 Luna UA-129901612-2-->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9DDK1NCKRL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9DDK1NCKRL');
+</script>
+
+<!-- Meta Pixel Code 240111 alan-->
+
+<script>
+
+!function(f,b,e,v,n,t,s)
+
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+
+n.queue=[];t=b.createElement(e);t.async=!0;
+
+t.src=v;s=b.getElementsByTagName(e)[0];
+
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '693465862927733');
+
+fbq('track', 'PageView');
+
+</script>
+
+<noscript><img height="1" width="1" style="display:none"
+
+src="https://www.facebook.com/tr?id=693465862927733&ev=PageView&noscript=1"
+
+/></noscript>
+
+<!-- End Meta Pixel Code -->
+
+<script src="../database/function/jquery-1.8.3.min.js"></script>
+<script async src="../database/function/ui/jquery.blockUI.js"></script>
+<script async src="../database/function/ui/jquery.form.js"></script> 
+<script src="../database/function/ajax_function.js"></script> 
+<script async src="../database/function/script.js"></script>
+<script>
+function open_layer_detail(div_name,width,height){
+	if(width==''){
+		width=0;
+	}
+	if(height==''){
+		height=0;
+	}
+	$.blockUI({
+	message:$('#'+div_name),
+		css:{ 
+		cursor:'default',
+		width: width + 'px',
+		height:height+ 'px',
+		padding:'0px',
+		top:($(window).height()-height)/2 + 'px',
+		left:($(window).width()-width)/2 + 'px'
+		}
+	});		
+}
+function open_loading_status(loading_name){
+	width=$('#'+loading_name).css('width').replace("px","");
+	height=$('#'+loading_name).css('height').replace("px","");
+	$.blockUI({
+	message:$('#'+loading_name),
+		css:{ 
+		cursor:'default',
+		border:'',
+		backgroundColor:'',
+		width: width + 'px',
+		height:height+ 'px',
+		padding:'0px',
+		top:($(window).height()-height)/2 + 'px',
+		left:($(window).width()-width)/2 + 'px'
+		}
+	});
+}
+function close_layer_detail(){
+	$.unblockUI();
+}
+function close_top_layer_detail(){
+	top.$.unblockUI();
+}
+//建立執行的div
+$(function(){
+	$('body').prepend("<span id='iframe_string'></span>");
+	$('body').prepend('<div id="waiting_action" style="display:none;text-align:center;position: absolute;z-index: 99998;color:#FFF;font-size:12px;border:0px;"><img src="../database/function/loading_type/loading_big.gif" hspace="2" align="absmiddle"/><br><img src="../database/function/loading_type/loading_text.png" hspace="2" align="absmiddle"/></div>');
+});
+//end
+</script><script type="text/javascript" src="../Scripts/jqueryui/jquery.ui.core.min.js"></script>
+
+<script>
+	var isMobile = false;
+	var isTablet =false;
+	var isAndroidOS =false;
+	var isiOS =false;
+	var isSafari =false;
+</script>
+
+<!-- IE Fix for HTML5 Tags -->
+<!--[if lt IE 9]>
+<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+<script>
+  (function(d) {
+    var config = {
+      kitId: 'wyo1mnm',
+      scriptTimeout: 3000,
+      async: true
+    },
+    h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,"")+" wf-inactive";},config.scriptTimeout),tk=d.createElement("script"),f=false,s=d.getElementsByTagName("script")[0],a;h.className+=" wf-loading";tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!="complete"&&a!="loaded")return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)
+  })(document);
+</script>
+</head>
+
+<body>
+
+<div class="outerWrap b-box"><!--outerWrap-->   
+	
+    <header><!--header-->
+        <div class="wrap b-box clearfix"><!--wrap-->  
+            <div class="logo"><a href="https://www.teamagichand.com.tw/" title="茶之魔手">茶之魔手</a></div>
+            <nav class="menuBox"><!--menuBox-->
+                <ul class="menu" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><!--menu-->
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="../about/">關於我們</a>
+                        <div class="subMenu">                	<a href="../about/ins.php?index_id=31"  title="茶道之說">茶道之說</a>
+                	<a href="../about/ins.php?index_id=30"  title="精深工序">精深工序</a>
+                	<a href="../about/ins.php?index_id=29"  title="嚴選品質">嚴選品質</a>
+                	<a href="../about/ins.php?index_id=32"  title="獨家自製">獨家自製</a>
+                	<a href="../about/ins.php?index_id=28"  title="安全認證">安全認證</a>
+                	<a href="../about/ins.php?index_id=27"  title="願景藍圖">願景藍圖</a>
+        </div>
+                    </li>
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="../news/">最新消息</a>
+                        <div class="subMenu"> 
+        <a href="../news/index.php?index_m_id=41"  id="class_current_41">新品上市</a>
+        <a href="../news/index.php?index_m_id=42"  class="current" id="class_current_42">飲品攻略</a>
+        <a href="../news/index.php?index_m_id=37"  id="class_current_37">公益事蹟</a>
+        <a href="../news/index.php?index_m_id=33"  id="class_current_33">最新優惠</a>
+        <a href="../news/index.php?index_m_id=36"  id="class_current_36">品牌形象</a>
+        <a href="../news/index.php?index_m_id=34"  id="class_current_34">媒體報導</a>
+        <a href="../news/index.php?index_m_id=35"  id="class_current_35">魔手公告</a>
+                <a href="../news/"  id="class_current_0">所有訊息</a>
+</div>
+                    </li>
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="../product/">飲品介紹</a>
+                        <div class="subMenu">
+                            <a href="../product/" title="飲品一覽">飲品一覽</a>
+                            <a href="../price/" title="價目表">價目表</a>
+                        </div>
+                    </li>
+                    <li itemprop="name"><a itemprop="url" href="../certified/">安全認證</a></li>
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="../column/">魔手專欄</a>
+                        <div class="subMenu"> 
+                <a href="../catalog/">形象手冊</a>
+        <a href="../column/"  id="class_current_0">所有訊息</a>
+</div>
+                    </li>
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="../log/">採茶日誌</a>
+                        <div class="subMenu"> 
+                <a href="../log/index.php?index_m_id=39"  id="class_current_39">製茶二廠</a>
+                <a href="../log/index.php?index_m_id=38"  id="class_current_38">製茶ㄧ廠</a>
+                <a href="../log/index.php?index_m_id=40"  id="class_current_40">雲深茶廠</a>
+                <a href="../log/"  id="class_current_0">所有茶廠</a>
+</div>
+                    </li>
+                    <li itemprop="name"><a itemprop="url" href="../store/">門市資訊</a></li>
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="../contact/">聯絡我們</a>
+                        <div class="subMenu"><a href="../reservation/">預約參觀</a>
+<a href="../franchisee/">加盟專區</a>
+<a href="../faq/">常見問題</a>
+<a href="../contact/">聯絡我們</a></div>
+                    </li>
+                    <li itemprop="name" class="dropDown">
+                        <a itemprop="url" href="javascript: void(0)">語系選擇</a>
+                        <div class="subMenu">
+                            <a href="https://www.teamagichand.com.tw/en/" title="English">English</a>
+                            <a href="https://www.teamagichand.com.tw/jp/" title="日本語">日本語</a>
+                        </div>
+                    </li>
+                </ul><!--menu end-->
+            </nav><!--menuBox end-->
+        </div><!--wrap end-->
+    </header><!--header end-->  
+    
+    <div class="headerTop"><!--headerTop-->
+        <div class="wrap b-box clearfix"><!--wrap-->
+            <div class="logo"><a href="https://www.teamagichand.com.tw/" title="茶之魔手">茶之魔手</a></div>
+            <div class="rightItem"><!-- rightItem -->
+                <span>Follow us</span>
+                                <a href="https://www.instagram.com/teamagichand00/" target="_blank"><img src="../images/icon_ig.png" alt=""></a>
+                                                <a href="https://www.facebook.com/Teamagichand00/" target="_blank"><img src="../images/icon_fb.png" alt=""></a>
+                            </div><!-- rightItem end -->
+        </div><!--wrap end-->
+    </div><!--headerTop end-->
+
+	    <!--banner-->
+    <div class="bannerArea ins scrollBanner b-box bannerScale"><!--bannnerArea-->
+       	<div class="wrap b-box"><!--wrap-->
+            <div class="bannerBox"><!--bannerBox-->
+                <div class="bannerInsList">
+                    <ul id="banner" class="swiper-wrapper">
+	<li class="swiper-slide"><img src="../upload/banner_ins_list/134dacb745cf72b60ecbf4f0423c9400.jpg" alt="banner01"></li>
+	    
+</ul>
+	                </div>
+                            </div><!--bannerBox end-->
+        </div><!--wrap end-->
+    </div><!--bannerArea end-->
+    	<script>
+        $(function(){
+            $('ul.menu').find('a[href="../news/"]').parents('li').addClass('current');
+        });
+    </script>
+    <!--main-->
+    <div class="mainArea"><!--mainArea-->
+        <div class="wrap b-box"><!--wrap-->
+            <div class="titleArea02"><!-- titleArea02 -->
+                <div class="titleBox02"><!--titleBox02-->
+                    <h2>最新消息</h2>
+                    <em>Magic Hand News</em>
+                    <div class="titleLeafBox">
+    <div class="leaf leaf01"><img src="../images/titleLeaf/leaf01.png" alt=""></div>
+    <div class="leaf leaf02"><img src="../images/titleLeaf/leaf02.png" alt=""></div>
+    <div class="leaf leaf03"><img src="../images/titleLeaf/leaf03.png" alt=""></div>
+    <div class="leaf leaf04"><img src="../images/titleLeaf/leaf04.png" alt=""></div>
+    <div class="leaf leaf05"><img src="../images/titleLeaf/leaf05.png" alt=""></div>
+    <div class="leaf leaf06"><img src="../images/titleLeaf/leaf06.png" alt=""></div>
+</div>                </div><!--titleBox02 end-->
+                <div class="classLinkArea">
+                     
+<div class="classBox"><!--classBox-->
+    <ul class="classLink"><!--classLink-->
+                <li><a href="index.php?index_m_id=35"  id="class_current_35">魔手公告</a></li>
+                <li><a href="index.php?index_m_id=34"  id="class_current_34">媒體報導</a></li>
+                <li><a href="index.php?index_m_id=36"  id="class_current_36">品牌形象</a></li>
+                <li><a href="index.php?index_m_id=33"  id="class_current_33">最新優惠</a></li>
+                <li><a href="index.php?index_m_id=37"  id="class_current_37">公益事蹟</a></li>
+                <li><a href="index.php?index_m_id=42"  class="current" id="class_current_42">飲品攻略</a></li>
+                <li><a href="index.php?index_m_id=41"  id="class_current_41">新品上市</a></li>
+                <li><a href="../news/"  id="class_current_0">所有訊息</a></li>
+    </ul><!--classLink end-->
+</div><!--classBox end-->
+                </div>
+            </div><!-- titleArea02 end -->
+            <div class="contentBox noBg clearfix"><!--contentBox-->
+                <ul class="newsList" id="grid"><!--newsList-->
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='275' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="喝金鑽挺小農 • 清涼夏夏叫">喝金鑽挺小農 • 清涼夏夏叫</a></h3>
+                <p class="ellipsis">火辣辣的夏天，正式報到啦！各位冰友們，迎接《陽光、沙灘、比基尼》的Party time來囉!!夏天戶外運動，清涼當然不能少~天氣這麼熱，喝《金鑽青茶》就對了！</p>
+                <div class="date">
+                						<!-- 發佈時間：2021-05-05 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="喝金鑽挺小農 • 清涼夏夏叫"><img src="../upload/news_list_pic/640e9e65ce4be570e5337b160086ffe0.jpg"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='260' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="下功夫.上好茶.純茶熱熱喝․才是真行家">下功夫.上好茶.純茶熱熱喝․才是真行家</a></h3>
+                <p class="ellipsis">內行的台灣茶控看過來!!誰說台灣茶總是貴珊珊喝不起，《茶の魔手》招牌台灣茗茶系列，歷經36小時， 24道製作工序， 按步就班才造就出，一杯最樸實精萃~卻只要銅板價的〈台灣茶〉!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-11-27 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="下功夫.上好茶.純茶熱熱喝․才是真行家"><img src="../upload/news_list_pic/c4b0c59fbc1935213bdfc1e01b89d385.jpg"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='245' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="滿滿回憶殺~學生時代必點．青春風味果汁!!">滿滿回憶殺~學生時代必點．青春風味果汁!!</a></h3>
+                <p class="ellipsis">逝去的青春也許回不來，但青春的記憶就靠魔手幫你找回來!!魔手【調和風味果汁】系列讓你一秒回到學生時代的美好歡聚時光!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-08-20 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="滿滿回憶殺~學生時代必點．青春風味果汁!!"><img src="../upload/news_list_pic/9188f9e24e53d475b29b27b3f74f5577.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='244' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="喝得到~純正優質鮮乳的【鮮奶茶】!!">喝得到~純正優質鮮乳的【鮮奶茶】!!</a></h3>
+                <p class="ellipsis">選用在地酪農所生產的「閤家鮮」鮮乳，再搭配招牌的自製茶飲，無論MIX哪一種基底茶，絕對都讓你喝到史無前例的「醇濃香」!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-08-15 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="喝得到~純正優質鮮乳的【鮮奶茶】!!"><img src="../upload/news_list_pic/ab3959f34455a708c2442747eb8eb6d9.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='239' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="大暑熱翻天!!金鑽青茶 • 為你消暑~解熱~好運旺旺來!!">大暑熱翻天!!金鑽青茶 • 為你消暑~解熱~好運旺旺來!!</a></h3>
+                <p class="ellipsis">清香回甘的台灣青茶，完美融合酸甜的金鑽鳳梨~酸V酸V的清爽口感，讓人忍不住一口接一口停不下來啦!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-07-22 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="大暑熱翻天!!金鑽青茶 • 為你消暑~解熱~好運旺旺來!!"><img src="../upload/news_list_pic/35bdddadbe17aa8151fe6a635005b3fc.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='242' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="超級青茶 • 好喝~好帶~好暢快!!">超級青茶 • 好喝~好帶~好暢快!!</a></h3>
+                <p class="ellipsis">你周末依然毫不畏懼被太陽曬爆的風險，還是想出門七逃嗎??乃舊補(沒關係)!!你只要準備好這瓶<好喝又好帶>，<喝了又讓你無敵暢快>的【超級青茶】!!包你上山下海攏免驚!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-07-10 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="超級青茶 • 好喝~好帶~好暢快!!"><img src="../upload/news_list_pic/5b51932ab3f36f4d1476256106487f1f.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='229' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="端午連假出遊必備聖品 • 野莓果茶">端午連假出遊必備聖品 • 野莓果茶</a></h3>
+                <p class="ellipsis">來到熱情如火的國境之南-墾丁，就來一瓶【野莓果茶】，那清涼又酸甜的口感，一秒鐘絕對讓你瞬間暑氣全消啦!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-06-27 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="端午連假出遊必備聖品 • 野莓果茶"><img src="../upload/news_list_pic/93ca5605f3777f83cfa8d9641b438c88.jpg"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='225' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="超級青茶 • 解你的渴，解你的熱，讓你清涼一夏!!">超級青茶 • 解你的渴，解你的熱，讓你清涼一夏!!</a></h3>
+                <p class="ellipsis">清透耀眼的艷黃色澤，就像是墾丁的夕陽，以低溫保存不冷凍、不加防腐劑的製作方式，用心封存每一滴茶湯的甘甜，讓你一開罐就能嚐到如同現泡茶般的鮮甜醇香!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-06-18 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="超級青茶 • 解你的渴，解你的熱，讓你清涼一夏!!"><img src="../upload/news_list_pic/4395749c810551b0ab2c9d575f0b1b2b.jpg"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='224' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="最有台灣味的古早味飲料 ． 冬瓜茶">最有台灣味的古早味飲料 ． 冬瓜茶</a></h3>
+                <p class="ellipsis">不論一年四季，台灣街頭巷尾都買得到，小孩到大人都喜愛的清涼退火首選，就是古早味冬瓜茶!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-06-10 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="最有台灣味的古早味飲料 ． 冬瓜茶"><img src="../upload/news_list_pic/566144369771ad66a0c579ec841f51a4.jpg"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='222' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="讓人欲罷不能的甜點級飲品 •  布丁奶茶">讓人欲罷不能的甜點級飲品 •  布丁奶茶</a></h3>
+                <p class="ellipsis">香甜Q彈的ㄉㄨㄞ ㄉㄨㄞ「布丁」，再配上絲滑順口的醇濃「奶茶」，哇塞~當布丁與奶茶撞在一起，簡直是女神級的飲料甜品啦!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-05-28 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="讓人欲罷不能的甜點級飲品 •  布丁奶茶"><img src="../upload/news_list_pic/32c11428f346350851645202bbd449e4.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='214' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="清爽嚼嚼新寵兒．「蜂蜜蘆薈」">清爽嚼嚼新寵兒．「蜂蜜蘆薈」</a></h3>
+                <p class="ellipsis">淡淡的蜂蜜香搭配微微脆口的蘆薈，喝起來清香又不膩，還有豐富的嚼感~不管是單喝或是搭配點心，都能清爽依舊!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-05-07 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="清爽嚼嚼新寵兒．「蜂蜜蘆薈」"><img src="../upload/news_list_pic/8146d8cc0a5aca0efe15c4047a589f2c.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='215' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="炎炎夏日推薦首選 • 酸甜青梅系列">炎炎夏日推薦首選 • 酸甜青梅系列</a></h3>
+                <p class="ellipsis">深受大家喜愛的「人氣青梅系列」，裡面那一顆顆酸甜脆口的「青梅」，都是來自與台南梅嶺產銷班，共同栽種契作的唷!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-04-04 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="炎炎夏日推薦首選 • 酸甜青梅系列"><img src="../upload/news_list_pic/e98594b27fbe3bc37660daace6ec3dd8.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='217' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="私藏玫瑰系飲品~讓你沉醉在幸福又浪漫的瑰麗世界!!">私藏玫瑰系飲品~讓你沉醉在幸福又浪漫的瑰麗世界!!</a></h3>
+                <p class="ellipsis">讓味蕾進入玫瑰花香的國度，享受那絕美的氣息與味道，為你療癒疲憊的身心，帶來幸福食感~</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-03-01 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="私藏玫瑰系飲品~讓你沉醉在幸福又浪漫的瑰麗世界!!"><img src="../upload/news_list_pic/d7e416f141066fd43987b069a395211a.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+<li class="clearfix">
+    	<div class="item imh_logo openModule " data-hash="#step01" data-itemid='218' data-item_m_id='42'><!-- item -->
+            <div class="Txt b-box">
+            	            	<div class="newIcon newIcon_blue">飲品攻略</div>
+            	                <h3><a href="javascript:;"  title="補足你一天的活力所需 • 紅豆奶茶">補足你一天的活力所需 • 紅豆奶茶</a></h3>
+                <p class="ellipsis">熟嫩帶點顆粒的紅豆泥，再搭配上微甜香醇的奶茶~口感豐厚濃郁、綿密順口，讓人一口接一口停不下來~輕鬆補足你一天的活力所需!!</p>
+                <div class="date">
+                						<!-- 發佈時間：2020-02-20 -->
+					                </div>
+            </div>
+			            <div class="Img"><a href="javascript:;"  title="補足你一天的活力所需 • 紅豆奶茶"><img src="../upload/news_list_pic/fe772a627c743e2b08e32bb7cf1a8013.png"></a></div>
+                    </div><!-- item end -->
+		</li>
+</ul><!--newsList end-->            </div><!--contentBox end-->
+    	</div><!--wrap end-->
+        <div class="sideImg sideImg01"><img src="../images/teaLeaf04.png" alt=""></div>
+        <div class="sideImg sideImg02">
+            <div class="Img01"><img src="../images/tea.png" alt=""></div>
+            <div class="Img02"><img src="../images/tea.png" alt=""></div>
+        </div>
+    </div><!--mainArea end-->
+    <div class="moduleArea" id="step01">
+        <div class="mask"></div>
+        <div class="mobuleInner news"></div>
+    </div>
+    <!--footer-->
+    <footer class="noScroll clearfix"><!--footer-->
+        <div class="wrap b-box clearfix"><!--wrap-->
+            <div class="downLogo"><a href="https://www.teamagichand.com.tw/" title="茶之魔手"><img src="../images/logo2.png" alt="茶之魔手"></a></div>
+            <div class="footerInfo">
+台南市北區成德里和緯路2段146號1樓  /  聯絡信箱：teamagichandservice@gmail.com</div>            <div class="copyright"><!-- copyright -->
+                TEA & Magic Hand 2017 © Copyright All Rights Reserved.
+                        <a href="../privacy/index.php?index_id=26"  class="current">隱私權政策</a>
+                <a href="../privacy/index.php?index_id=27" >個資保護聲明</a>
+                        <!--↓靜態-ibest-->
+                <div class="translateIbest"><!--translate&ibest-->
+                    <div class="design clearfix">
+                        <span>
+                            <style>.ibestlink{font-size:9pt;color:#666;text-decoration:none}ul.ibestTab{display:none;padding:0;margin:0;list-style:none}ul.ibestContent{padding:0;margin:0;list-style:none}ul.ibestContent li{display:none!important}ul.ibestContent li:first-child{display:block!important}</style>
+<div class="outerLink"><!--outerLink-->
+	
+	<!--tab-->
+	<ul class="ibestTab">
+		<li>網頁設計案例</li>
+		<li>愛貝斯</li>
+	</ul>
+	
+	<!--tabContent-->
+	<ul class="ibestContent">
+		<li>
+			<a href="https://www.ibest.tw" class="ibestlink" target="_blank" title="網站設計">網站設計</a>‧
+			<a href="https://www.ibest.com.tw" class="ibestlink" target="_blank" title="iBest">iBest</a>
+		</li>
+		
+			</ul>
+
+</div><!--outerLink end-->                        </span>
+                    </div>
+                </div><!--translate&ibest end-->
+            </div><!-- copyright end -->
+        </div><!--wrap end-->
+    </footer><!--footer end-->
+</div><!--outerWrap end-->
+<a href="javascript:;" class="goTop"></a>
+<div class="fMenu ">
+	<ul class="clearfix">
+		<li><a href="../store/">門市資訊</a></li>
+		<li><a href="../product/">飲品介紹</a></li>
+		<li><a href="../price/">價目表</a></li>
+		<li><a class="m_goTop">回頁首</a></li>
+	</ul>
+</div><!--mobile menu 手機板選單-->
+<div class="m_menu b-box clearfix"><!--m_menu-->
+
+    <div class="mask"></div>
+
+    <div class="controlBox clearfix"><!--controlBox-->
+        <a class="main">
+            <span></span>
+        </a>
+        <div class="m_logo"><a href="https://www.teamagichand.com.tw/"><img src="../images/logo.png"></a></div>
+    </div><!--controlBox end-->
+
+    <div class="hideBox"><!--hideBox-->
+
+        <p class="sp">CONTACT</p>
+        <div class="mfun"><!--mfun-->
+                        <a href="https://maps.google.com.tw/?q=23.012010, 120.207255" class="marker" target="_blank"><i class="fa fa-map-marker"></i></a>
+                                                <a href="../contact" class="contactLink" data-mail="teamagichandservice@gmail.com"><i class="fa fa-envelope"></i></a>
+                    </div><!--mfun end-->
+        <p class="sp sp_menu">MENU</p>
+    </div><!--hideBox end-->
+</div><!--m_menu end-->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" display="none">
+	<symbol id="icon-arrow" viewBox="0 0 53.183 100.125">
+		<rect x="24.385" y="38.134" transform="matrix(0.7071 0.7071 -0.7071 0.7071 59.7844 2.7346)" width="4.413" height="70.799"/>
+		<rect x="24.385" y="-8.808" transform="matrix(-0.7071 0.7071 -0.7071 -0.7071 64.1969 26.5909)" width="4.413" height="70.799"/>
+	</symbol>
+	<symbol id="icon-arrow02" viewBox="0 0 73.758 5.005">
+		<path d="M6.059,0c0.345,0.936,0.344,0.934-0.531,1.542
+			c-0.897,0.624-1.792,1.25-2.669,2.004c0.247,0,0.494,0,0.74,0c23.101,0,46.202,0,69.304,0c0.285,0,0.569,0.006,0.855,0.009
+			c0,0.352,0,0.702,0,1.054c-0.297,0.264-0.662,0.194-1.007,0.194C64.744,4.807,56.737,4.806,48.73,4.806c-15.619,0-31.237,0-46.856,0
+			c-0.416,0-0.837-0.032-1.216,0.198c-0.043,0-0.087,0-0.131,0C0.2,4.842,0.12,4.515,0,4.214C0,4.17,0,4.127,0,4.083
+			c0.12-0.395,0.303-0.709,0.781-0.744c0.196-0.014,0.344-0.18,0.506-0.29c1.21-0.823,2.406-1.668,3.603-2.511
+			C5.213,0.311,5.553,0.125,5.927,0C5.971,0,6.015,0,6.059,0z"/>
+	</symbol>
+	<symbol id="icon-line" viewBox="0 0 183.433 173.511">
+		<path d="M183.386,70.704c-0.289-7.491-1.932-14.663-4.937-21.514c-6.256-14.268-16.528-25.032-29.549-33.255
+			C131.479,4.932,112.285,0.115,89.979,0c-2.006,0.124-5.82,0.281-9.619,0.606C70.566,1.442,61.08,3.673,51.921,7.219
+			c-15.101,5.846-28.187,14.56-38.25,27.425C5.831,44.666,1.049,55.975,0.154,68.728C-0.775,82.01,2.507,94.3,9.613,105.544
+			c8.252,13.058,19.762,22.445,33.436,29.319c11.559,5.811,23.861,9.089,36.684,10.539c2.479,0.28,4.229,2.276,4.166,4.766
+			c-0.037,1.442-0.242,2.881-0.399,4.319c-0.479,4.4-0.935,8.804-1.468,13.199c-0.539,4.442,3.966,7.116,7.854,5.193
+			c13.784-6.816,27.194-14.253,39.832-23.035c8.887-6.174,17.255-12.979,24.989-20.56c6.584-6.455,12.108-13.753,17.366-21.295
+			C179.898,96.765,183.916,84.446,183.386,70.704z M59.079,95.217c-0.9,1.201-2.151,1.811-3.63,1.817
+			c-6.274,0.025-12.549,0.044-18.824-0.005c-2.623-0.021-4.506-2.028-4.512-4.663c-0.015-5.924-0.004-11.848-0.004-17.772
+			c0-5.88-0.015-11.76,0.008-17.639c0.008-2.359,1.678-4.124,4.154-4.498c1.938-0.292,4.149,1.142,4.756,3.166
+			c0.184,0.614,0.196,1.294,0.197,1.944c0.012,9.478,0.008,18.956,0.008,28.434c0,1.845,0.004,1.849,1.9,1.851
+			c4.081,0.005,8.162-0.001,12.242,0.008c1.941,0.004,3.421,0.871,4.203,2.629C60.296,92.103,60.178,93.75,59.079,95.217z
+			 M73.857,74.81c0,6.015,0.002,12.031-0.002,18.046c0,2.802-1.396,4.201-4.217,4.178c-0.867-0.007-1.768-0.024-2.594-0.253
+			c-1.339-0.371-2.143-1.354-2.297-2.748c-0.102-0.912-0.079-1.84-0.08-2.761c-0.004-11.372-0.004-22.744-0.002-34.116
+			c0.001-4.128,3.546-6.211,7.265-4.262c1.392,0.73,1.931,1.947,1.931,3.475C73.854,62.516,73.857,68.663,73.857,74.81z
+			 M117.352,91.996c0,2.34-1.193,4.135-3.168,4.791c-2.013,0.668-3.756,0.049-5.27-1.907c-5.829-7.529-11.651-15.063-17.477-22.595
+			c-0.285-0.367-0.586-0.72-1.146-1.408c-0.038,0.85-0.076,1.303-0.076,1.755c-0.005,6.629,0.01,13.257-0.012,19.885
+			c-0.008,2.318-1.668,4.138-4.004,4.502c-2.062,0.321-4.238-1.051-4.897-3.147c-0.166-0.529-0.205-1.117-0.206-1.678
+			c-0.011-11.589-0.012-23.178-0.005-34.766c0.002-2.299,1.197-4.104,3.077-4.724c2.045-0.674,3.902-0.018,5.4,1.931
+			c5.804,7.549,11.603,15.101,17.405,22.65c0.283,0.367,0.496,0.715,0.793,1.071c0.122-0.05,0.272-0.101,0.272-0.151V76.66
+			c0-6.496,0.082-12.993,0.105-19.49c0.01-2.453,1.391-4.067,3.733-4.601c2.692-0.614,5.415,1.475,5.44,4.266
+			c0.039,3.95,0.035,7.901,0.035,11.852C117.354,76.457,117.355,84.226,117.352,91.996z M133.699,63.151
+			c0.1,1.751,0.023,3.512,0.025,5.269c0.004,1.769,0.006,1.775,1.846,1.777c4.084,0.004,8.168-0.023,12.252,0.011
+			c3.113,0.025,5.027,2.303,4.594,5.376c-0.311,2.203-2.268,3.781-4.816,3.799c-4.128,0.027-8.257,0.061-12.384-0.024
+			c-1.282-0.027-1.562,0.435-1.511,1.585c0.076,1.754,0.091,3.517-0.004,5.268c-0.068,1.251,0.322,1.688,1.613,1.667
+			c4.127-0.07,8.256-0.054,12.383-0.014c3.187,0.03,5.098,2.204,4.729,5.276c-0.262,2.181-2.11,3.875-4.44,3.89
+			c-6.28,0.039-12.561,0.045-18.84-0.001c-2.621-0.02-4.531-2.022-4.539-4.65c-0.021-5.885-0.006-11.77-0.006-17.655
+			c-0.002-5.753-0.006-11.506,0-17.26c0.004-3.1,1.877-5.029,4.98-5.042c6.017-0.027,12.033-0.024,18.05,0
+			c2.351,0.01,4.292,1.463,4.741,3.438c0.499,2.192-0.364,4.318-2.303,5.237c-0.756,0.359-1.686,0.477-2.539,0.487
+			c-4.084,0.048-8.168,0.055-12.252,0.002C134.104,61.572,133.63,61.907,133.699,63.151z"/>
+	</symbol>
+</svg><!--general Js-->
+<!-- scroll -->
+<!-- <script src="../Scripts/jquery.easeScroll.js"></script>
+<script>
+    $(function() {
+        var system = {
+            mac: false
+        };
+        var dev = navigator.platform;
+        system.mac = dev.indexOf("Mac") == 0;
+        if (!system.mac && !isMobile) {
+            $("html").easeScroll();
+        }
+    });
+</script> -->
+
+<script type="text/javascript" src="../Scripts/jsManage.js"></script>
+
+<!-- Swiper -->
+<link rel="stylesheet" href="../Scripts/swiper/css/swiper.min.css">
+<script src="../Scripts/swiper/js/swiper.min.js"></script>
+<script>
+    $(function() {
+        var bannerInsList = new Swiper('.bannerInsList', {
+            slidesPerView: 1,
+            spaceBetween: 0,
+            speed: 2000,
+            watchOverflow: true,
+            autoplay: true,
+            effect : 'fade'
+        });
+    });
+</script>
+<!--fancyBox-->
+<link rel="stylesheet" href="../Scripts/fancybox/dist/jquery.fancybox.css">
+<script src="../Scripts/fancybox/dist/jquery.fancybox.min.js"></script>
+<script>
+    $(function() {
+        $('.titan-lb').fancybox({
+            thumbs : {
+                showOnStart : true
+            },
+            hash     : true,
+            afterClose: function() {
+                $('body').css('overflow-y','auto');
+            }
+        });
+    })
+</script>
+
+<!--footable-->
+<link rel="stylesheet" type="text/css" href="../Scripts/footable/css/footable.core.css">
+<script src="../Scripts/footable/footable.js"></script>
+<script>
+	$('table.responsive').footable();
+</script>
+
+<!--customBox-->
+<link rel="stylesheet" href="../Scripts/custombox/custombox.css" type="text/css">
+<script src="../Scripts/custombox/custombox.js"></script>
+<script src="../Scripts/custombox/legacy.js"></script>
+
+<!--fb-->
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/zh_TW/all.js#xfbml=1";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script><script>
+    $(function() {
+        // start
+        var aniDelay = 0.5;
+        // $('.newsList .item, .side_news .item').on('click',function(e){
+        $(document).on('click', '.newsList .item, .side_news .item', function(e) {
+            if(!$(this).hasClass('hasVideo') && !$(this).hasClass('hasAlbum') && !$(this).hasClass('hasLink')) {
+                e.preventDefault();
+                var pageid = $(this).data('itemid');
+                var page_m_id = $(this).data('item_m_id');
+                history.replaceState(null,null,'ins.php?index_id='+pageid+'&index_m_id='+page_m_id);
+                $('.mobuleInner').html('');
+                $.ajax({
+                    url:'act.php',
+                    type:'get',
+                    data:{'act':10, 'index_id':pageid, 'index_m_id':page_m_id},
+                    cache:false,
+                    // dataType:"html",
+                    success:function(data){
+                        $('.mobuleInner').html(data);
+                        $('.mobuleInner').append('<div class="btn04"><a class="close" href="javascript:;">關　閉</a></div>');
+                        $('.mobuleInner').children().addClass('animation');
+                        $('.mobuleInner').each(function() {
+                            $(this).find('.animation').each(function() {
+                                $(this).attr('style', 'transition-delay:' + aniDelay.toFixed(2) + 's');
+                                aniDelay += 0.2;
+                            });
+                            aniDelay = 0.5;
+                        });
+                        $('.side_news li').each(function () {
+                            var group = $(this).find('.titan-lb').attr('data-fancybox');
+                            $(this).find('.titan-lb').attr('data-fancybox', group + 'a');
+                        });
+                    }
+                });
+            }
+        });
+        $(document).on('click', '.moduleArea .mask, .moduleArea .close', function() {
+            var url = location.pathname;
+            // var splitUrl = url.substring(0, url.length-7);
+            history.replaceState(null,null,'https://www.teamagichand.com.tw/');
+        });
+        // end
+    });
+</script><!--customer Js-->
+
+
+<script>
+$(function(){
+
+    $('.m_classLink').addClass('show');
+
+	// $('.item').click(function(){
+	// 	if($(this).hasClass('hasVideo') && isMobile==true){
+	// 		var href= $(this).siblings().find('a').attr('href');
+	// 		window.open(href);
+	// 	}else if($(this).hasClass('hasVideo') && isMobile==false){
+	// 		$(this).siblings().find('a').eq(0).click();
+	// 	}else if($(this).hasClass('hasAlbum')){
+	// 		$(this).siblings().find('a').eq(0).click();
+	// 	}
+	// });
+
+    $('.outerWrap').on('click', '.item', function() {
+        if($(this).hasClass('hasVideo') && isMobile==true){
+            var href= $(this).siblings().find('a').attr('href');
+            window.open(href);
+        }else if($(this).hasClass('hasVideo') && isMobile==false){
+            $(this).siblings().find('a').eq(0).click();
+        }else if($(this).hasClass('hasAlbum')){
+            $(this).siblings().find('a').eq(0).click();
+        }
+    });
+});
+</script>
+<!--dotdot-->
+<script type="text/javascript" src="../Scripts/jquery.dotdotdot.min.js"></script>
+<script type="text/javascript">
+    $(document).ready(function() {
+        $('.ellipsis').dotdotdot({
+             wrap: 'letter',
+             remove: [ ' ', ',', ';', '.', '!', '?' ]
+        });
+    });
+</script>
+<!-- masonry -->
+<script src="../Scripts/masonry/modernizr.custom.js"></script>
+<script src="../Scripts/masonry/masonry.pkgd.min.js"></script>
+<script src="../Scripts/masonry/imagesloaded.js"></script>
+<script src="../Scripts/masonry/classie.js"></script>
+<script src="../Scripts/masonry/AnimOnScroll.js"></script>
+<script>
+    $(window).resize(function() {
+        if( window.innerWidth > 1230 ) {
+            new AnimOnScroll( document.getElementById( 'grid' ), {
+                minDuration : 1,
+                maxDuration : 2,
+                viewportFactor : 0.5
+            } );
+        } else {
+            $('.newsList').masonry({
+                itemSelector: 'li',
+                percentPosition: true
+            });
+        }
+    }).resize();
+</script>
+
+<script src="../Scripts/TweenLite.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/gsap/1.13.2/plugins/CSSPlugin.min.js"></script>
+<script>
+$(function() {
+    if(window.innerWidth>1230){
+        $(window).scroll(function() {
+            offsetTop = $(this).scrollTop();
+            TweenLite.to(".sideImg01", 1, {
+                y : offsetTop/10
+            });
+            TweenLite.to(".sideImg02", 1, {
+                y : -offsetTop/10
+            });
+        }).scroll();
+    }
+});
+</script>
+</body>
+</html>

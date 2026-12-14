@@ -1,0 +1,15 @@
+{
+ "url": "https://www.coco-tea.com/",
+ "final_url": "https://www.coco-tea.com/",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 39987,
+ "body_file": "index__6ff69c46e7.html",
+ "error": "",
+ "elapsed_s": 0.09,
+ "fetched_at": "2026-12-13T00:41:18+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

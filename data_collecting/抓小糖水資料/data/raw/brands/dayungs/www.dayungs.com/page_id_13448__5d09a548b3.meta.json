@@ -1,0 +1,15 @@
+{
+ "url": "https://www.dayungs.com/?page_id=13448",
+ "final_url": "https://www.dayungs.com/?page_id=13448",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 404,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 137106,
+ "body_file": "page_id_13448__5d09a548b3.html",
+ "error": "",
+ "elapsed_s": 2.6,
+ "fetched_at": "2026-12-13T01:13:34+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

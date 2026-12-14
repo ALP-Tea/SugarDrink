@@ -1,0 +1,916 @@
+# menu cleaning log -- 908 entries
+#   estimated_from_M: 1
+#   estimated_model: 815
+#   exclude_brand: 2
+#   filter_non_drink: 7
+#   price_anomaly: 6
+#   rename: 24
+#   single_size: 53
+[exclude_brand] Mr. Wish | www.mr-wish.com 的 robots.txt 明確禁止 Anthropic AI 代理（anthropic-ai, claude-web, claudebot）；本專案爬蟲雖符合 User-agent: * 規則，但由 AI 助理操作，預設不採用（可在 src/config/source_policy.json 開啟）
+[exclude_brand] 鮮茶道 | www.presotea.com 的 robots.txt 明確禁止 Anthropic AI 代理（anthropic-ai, claude-web, claudebot）；本專案爬蟲雖符合 User-agent: * 規則，但由 AI 助理操作，預設不採用（可在 src/config/source_policy.json 開啟）
+[rename] 清心福全 | '【紅茶三兄弟】珍珠冰淇淋布丁紅茶' -> '珍珠冰淇淋布丁紅茶'
+[filter_non_drink] 迷客夏 | '綠光純鮮奶家庭號' [醇濃綠光鮮奶]
+[rename] 可不可熟成紅茶 | '冬季烏龍茶作|極上焙茶烏龍奶' -> '極上焙茶烏龍奶'
+[rename] 可不可熟成紅茶 | '冬季烏龍茶作|白玉紅豆烏龍歐蕾' -> '白玉紅豆烏龍歐蕾'
+[rename] 可不可熟成紅茶 | '冬季烏龍茶作|黑葉荔枝烏龍' -> '黑葉荔枝烏龍'
+[rename] 鶴茶樓 | '功夫烏龍茶丸 黑鶴那堤' -> '功夫烏龍茶丸黑鶴那堤'
+[rename] 鶴茶樓 | '貴妃烏龍凍 紅鶴烏龍' -> '貴妃烏龍凍紅鶴烏龍'
+[rename] 鶴茶樓 | '貴妃烏龍奶蓋 白鶴烏龍' -> '貴妃烏龍奶蓋白鶴烏龍'
+[rename] COMEBUY | '【夏限】葡萄柚綠茶' -> '葡萄柚綠茶'
+[rename] COMEBUY | '【夏限】青檸香柚QQ' -> '青檸香柚QQ'
+[rename] COMEBUY | '【夏限】檸檬愛玉風味飲' -> '檸檬愛玉風味飲'
+[rename] COMEBUY | '【夏限】金芒果優酪' -> '金芒果優酪'
+[rename] COMEBUY | '【冬限】黑糖薑汁可可' -> '黑糖薑汁可可'
+[rename] COMEBUY | '【冬限】暖薑茶' -> '暖薑茶'
+[rename] COMEBUY | '【冬限】紫米奶茶' -> '紫米奶茶'
+[rename] COMEBUY | '【冬限】暖薑奶茶' -> '暖薑奶茶'
+[rename] COMEBUY | '【冬限】紫米可可' -> '紫米可可'
+[rename] COMEBUY | '【冬限】熱檸茶' -> '熱檸茶'
+[rename] COMEBUY | '【冬限】熱桔茶' -> '熱桔茶'
+[rename] COMEBUY | '【冬限】桂圓紅棗' -> '桂圓紅棗'
+[filter_non_drink] 茶之魔手 | '巧克力厚片' [點心厚片]
+[filter_non_drink] 茶之魔手 | '奶酥厚片' [點心厚片]
+[filter_non_drink] 茶之魔手 | '草莓厚片' [點心厚片]
+[filter_non_drink] 茶之魔手 | '花生厚片' [點心厚片]
+[filter_non_drink] 茶之魔手 | '奶油厚片' [點心厚片]
+[filter_non_drink] 茶之魔手 | '蜂蜜厚片' [點心厚片]
+[rename] 青山 | '海鹽奶蓋 紅茶' -> '海鹽奶蓋紅茶'
+[rename] 青山 | '海鹽奶蓋 輕蘋香茶' -> '海鹽奶蓋輕蘋香茶'
+[rename] 青山 | '蕎麥奶蓋 綠水' -> '蕎麥奶蓋綠水'
+[rename] 青山 | '蕎麥奶蓋 玄米茶' -> '蕎麥奶蓋玄米茶'
+[rename] 青山 | '海鹽奶蓋 春青' -> '海鹽奶蓋春青'
+[price_anomaly] 拾汣茶屋 | 冬片青茶 | price_m=19 outside 20-180; ignored
+[price_anomaly] 拾汣茶屋 | 拾汣紅茶 | price_m=19 outside 20-180; ignored
+[price_anomaly] 拾汣茶屋 | 純翠綠茶 | price_m=19 outside 20-180; ignored
+[price_anomaly] 拾汣茶屋 | 焙煎蕎麥 | price_m=19 outside 20-180; ignored
+[price_anomaly] 拾汣茶屋 | 焰香烏龍 | price_m=19 outside 20-180; ignored
+[price_anomaly] 拾汣茶屋 | 烏龍翠綠 | price_m=19 outside 20-180; ignored
+[estimated_model] 清心福全 | 烏龍綠茶(翡翠烏龍) | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 特級綠茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 錫蘭紅茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 極品菁茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 原鄉四季 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 特選普洱 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 嚴選高山茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 相思紅豆奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 琥珀黑糖奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 茶凍奶綠 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 珍珠奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 錫蘭奶紅 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 烏龍奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 特級奶綠 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 仙草凍奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 椰果奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 布丁奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 咖啡凍奶茶 | base[coffee]=65 +chewy5 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 粉圓奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 蜜香奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 芝麻奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 相思紅豆鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 珍珠琥珀黑糖鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 甘蔗鮮奶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 雙凍拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 茉綠茶凍拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 紅茶拿鐵 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 珍珠紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 清心隱藏版 - 珍珠蜜香鮮奶普洱 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 頂級可可拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 清心福全 | 鮮奶冬瓜 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 咖啡拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 清心福全 | 粉圓鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 珍珠芝麻紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 濃情巧克力拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 清心福全 | 妃嚐美荔(蘆薈荔枝紅茶) | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 荔枝紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | Red Bull巨峰葡萄能量果醋 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 清心福全 | Red Bull巨峰葡萄能量優多 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 清心福全 | Red Bull 紅牛能量藍莓蜜 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | Red Bull紅牛能量紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 梅子綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蜂蜜烏龍 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蜜香綠茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 頂級可可 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 濃情巧克力 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 蜜茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 情人茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 咖啡奶茶 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 紅柚茶凍綠 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 紅柚綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 紅心芭樂檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蜜桃凍紅茶 | base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85 -> 70
+[estimated_model] 清心福全 | 甘蔗金桔 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 甘蔗菁茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 甘蔗四季 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 柳橙綠 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 鳳梨紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蜜香檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蘆薈蜜香檸檬 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 金桔檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 檸檬紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 檸檬綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 檸檬汁 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 桔茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 雙Q百香果綠茶 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 百香果綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 冬瓜茶 | base[herbal]=50 x tier 0.85 -> 40
+[estimated_model] 清心福全 | 冬瓜菁茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 冬瓜檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 優多紅柚茶凍 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 紅心芭樂優多 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 優多百香果綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 優多綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蘆薈優多綠茶 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 優多檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 優多藍莓醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 冰淇淋紅茶 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 冰淇淋奶茶 | base[milk]=58 +foam10 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 珍珠冰淇淋布丁紅茶 | base[fruit]=60 +foam10 +chewy5 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 荔枝蘋果醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蘋果醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蘋果醋紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蜜香蘋果醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 藍莓醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蘆薈藍莓醋 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 蜜香藍莓醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 蘆薈蘋果醋 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 蜜香蘋果醋紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 藍莓醋紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 白韻杏仁頂級可可 | base[coffee]=65 +seasonal10 x tier 0.85 -> 65
+[estimated_model] 清心福全 | 白韻杏仁鮮奶 | base[milk]=58 +fresh_milk15 +seasonal10 x tier 0.85 -> 70
+[estimated_model] 清心福全 | 白韻杏仁奶 | base[milk]=58 +seasonal10 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 桂圓茶 | base[fruit]=60 +seasonal10 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 桂圓鮮奶茶 | base[milk]=58 +fresh_milk15 +seasonal10 x tier 0.85 -> 70
+[estimated_model] 清心福全 | 薑薑好茶 | base[fruit]=60 +seasonal10 x tier 0.85 -> 60
+[estimated_model] 清心福全 | 薑薑奶茶 | base[milk]=58 +seasonal10 x tier 0.85 -> 55
+[estimated_model] 清心福全 | 益生菌纖維奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 清心福全 | 益生菌纖維綠茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 清心福全 | 益生菌纖維紅茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 迷客夏 | 太妃伯爵布朗拿鐵 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 迷客夏 | 娜杯太妃QQ | base[fruit]=60 +chewy5 +seasonal10 -> 75
+[estimated_model] 迷客夏 | 太妃烏龍拿鐵 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 迷客夏 | 太妃焙焙拿鐵 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 迷客夏 | 伯爵可可拿鐵 | base[coffee]=65 +fresh_milk15 +seasonal10 -> 90
+[estimated_model] 迷客夏 | 法芙娜可可鮮奶 | base[coffee]=65 +fresh_milk15 +seasonal10 -> 90
+[estimated_model] 迷客夏 | 京都極選抹茶鮮奶 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 迷客夏 | 京都極選抹茶 | base[tea]=40 +seasonal10 -> 50
+[estimated_model] 迷客夏 | 靜岡焙焙烏龍拿鐵 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 迷客夏 | 靜岡焙焙鮮奶 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 迷客夏 | 娜杯紅茶 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 英倫伯爵紅茶 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 大正醇香紅茶 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 原片初露青茶 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 茉莉原淬綠茶 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 琥珀高峰烏龍 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 娜杯紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 伯爵紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 大正紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 琥珀烏龍拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 茉香綠茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 原片青茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 珍珠伯爵紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 迷客夏 | 珍珠大正紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 迷客夏 | 珍珠娜杯紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 迷客夏 | 輕纖蕎麥茶 | base[herbal]=50 -> 50
+[estimated_model] 迷客夏 | 桂香輕蕎麥 | base[herbal]=50 -> 50
+[estimated_model] 迷客夏 | 輕纖蕎麥拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 焙香決明大麥 | base[herbal]=50 -> 50
+[estimated_model] 迷客夏 | 焙香大麥拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 原鄉冬瓜茶 | base[herbal]=50 -> 50
+[estimated_model] 迷客夏 | 冬瓜檸檬 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 冬瓜麥茶 | base[herbal]=50 -> 50
+[estimated_model] 迷客夏 | 芋頭鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 迷客夏 | 珍珠鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 迷客夏 | 手炒黑糖鮮奶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 迷客夏 | 嫩仙草凍奶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 迷客夏 | 桂香原片青 | base[tea]=40 -> 40
+[estimated_model] 迷客夏 | 桂香青檸蜂蜜粉粿 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 迷客夏 | 白甘蔗青茶 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 冬瓜青茶 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 柳丁綠茶 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 柳丁青茶 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 青檸香茶 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 蜂蜜檸檬晶凍 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 迷客夏 | 香柚綠茶 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 養樂多綠 | base[fruit]=60 -> 60
+[estimated_model] 迷客夏 | 冰萃柳丁 | base[fruit]=60 -> 60
+[estimated_from_M] 可不可熟成紅茶 | 蘋果春芽厚乳 | M 69 + brand L-M gap 10 -> 80
+[estimated_model] 麻古茶坊 | 濃厚芋泥鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 +seasonal10 -> 90
+[estimated_model] 麻古茶坊 | 芋泥波波鮮奶2.0 | base[milk]=58 +fresh_milk15 +chewy5 +seasonal10 -> 90
+[estimated_model] 麻古茶坊 | 金絨芋泥鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 +seasonal10 -> 90
+[estimated_model] 麻古茶坊 | 葡萄果粒波波 | base[fruit]=60 +chewy5 +seasonal10 +premium_fruit15 -> 90
+[estimated_model] 麻古茶坊 | 芝芝葡萄果粒 | base[fruit]=60 +foam10 +chewy5 +seasonal10 +premium_fruit15 -> 100
+[estimated_model] 麻古茶坊 | 開心果椰水 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 麻古茶坊 | 開心果可可 | base[coffee]=65 +seasonal10 -> 75
+[estimated_model] 麻古茶坊 | 芝芝金萱 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 麻古茶坊 | 芝芝金萱雙Q | base[fruit]=60 +foam10 +chewy5 -> 75
+[estimated_model] 麻古茶坊 | 芝芝阿華田 | base[coffee]=65 +foam10 -> 75
+[estimated_model] 麻古茶坊 | 芝芝蜜桃紅茶 | base[fruit]=60 +foam10 +premium_fruit15 -> 85
+[estimated_model] 麻古茶坊 | 香橙果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 麻古茶坊 | 柳橙果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 麻古茶坊 | 葡萄柚果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 麻古茶坊 | 葡萄柚果粒蜜茶 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 麻古茶坊 | 柳橙芒果果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 麻古茶坊 | 橙香紅萱 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 柚香紅萱 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 百香雙Q果 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 麻古茶坊 | 百香綠茶 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 翡翠柳橙 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 蜂蜜檸檬 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 柚香翡翠 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 粉粿金萱 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 麻古茶坊 | 紅萱烏龍 | base[tea]=40 -> 40
+[estimated_model] 麻古茶坊 | 高山金萱茶 | base[tea]=40 -> 40
+[estimated_model] 麻古茶坊 | 翡翠綠茶 | base[tea]=40 -> 40
+[estimated_model] 麻古茶坊 | 錫蘭紅茶 | base[tea]=40 -> 40
+[estimated_model] 麻古茶坊 | 金萱雙Q | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 麻古茶坊 | 蜜桃紅茶 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 麻古茶坊 | 錫蘭奶茶 | base[milk]=58 -> 60
+[estimated_model] 麻古茶坊 | 蜜桃奶茶 | base[milk]=58 +premium_fruit15 -> 70
+[estimated_model] 麻古茶坊 | 波霸奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 麻古茶坊 | 仙草凍奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 麻古茶坊 | 玫瑰奶茶 | base[milk]=58 -> 60
+[estimated_model] 麻古茶坊 | 阿華田 | base[coffee]=65 -> 65
+[estimated_model] 麻古茶坊 | 粉粿紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 麻古茶坊 | 紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 麻古茶坊 | 波霸紅茶拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 麻古茶坊 | 阿華田拿鐵 | base[coffee]=65 +fresh_milk15 -> 80
+[estimated_model] 麻古茶坊 | 玫瑰紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 麻古茶坊 | 梅子冰茶 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 梅子綠茶 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 養樂多綠茶 | base[fruit]=60 -> 60
+[estimated_model] 麻古茶坊 | 蕎麥綠寶石 | base[fruit]=60 -> 60
+[single_size] 一沐日 | 輕香烏龍綠 | 45
+[single_size] 一沐日 | 糯米香茶 | 45
+[single_size] 一沐日 | 島韻紅茶 | 40
+[single_size] 一沐日 | 炭培烏龍 | 40
+[single_size] 一沐日 | 油切蕎麥茶 | 40
+[single_size] 一沐日 | 手採高山青 | 40
+[single_size] 一沐日 | 牡丹紅柚 | 70
+[single_size] 一沐日 | 粉粿牡丹紅柚 | 85
+[single_size] 一沐日 | 牡丹高山青 | 60
+[single_size] 一沐日 | 牡丹蕎麥茶 | 60
+[single_size] 一沐日 | 粉粿牡丹檸檬 | 70
+[single_size] 一沐日 | 酸梅湯烏龍綠 | 65
+[single_size] 一沐日 | 輕檸烏龍綠 | 65
+[single_size] 一沐日 | 糯香檸檬茶 | 65
+[single_size] 一沐日 | 粉粿桂花檸檬 | 70
+[single_size] 一沐日 | 粉粿黑糖檸檬 | 70
+[single_size] 一沐日 | 荔枝烏龍 | 60
+[single_size] 一沐日 | 荔枝蘆薈 | 65
+[single_size] 一沐日 | 檸檬紅茶 | 60
+[single_size] 一沐日 | 檸檬高山青 | 60
+[single_size] 一沐日 | 桂花蕎麥茶 | 60
+[single_size] 一沐日 | 虎米Q桃 | 90
+[single_size] 一沐日 | 虎蜜荔枝 | 90
+[single_size] 一沐日 | 烏龍綠奶茶 | 60
+[single_size] 一沐日 | 糯香奶茶 | 60
+[single_size] 一沐日 | 粉粿黑糖奶茶 | 70
+[single_size] 一沐日 | 黃金蕎麥奶茶 | 55
+[single_size] 一沐日 | 逮丸奶茶 | 75
+[single_size] 一沐日 | 極黑芝麻奶茶 | 70
+[single_size] 一沐日 | 島韻紅奶茶 | 55
+[single_size] 一沐日 | 烏龍奶茶 | 55
+[single_size] 一沐日 | 高山青奶茶 | 55
+[single_size] 一沐日 | 嫩仙草奶茶 | 65
+[single_size] 一沐日 | 奶蓋烏龍綠 | 75
+[single_size] 一沐日 | 奶蓋糯香茶 | 75
+[single_size] 一沐日 | 奶蓋島韻紅 | 70
+[single_size] 一沐日 | 奶蓋烏龍茶 | 70
+[single_size] 一沐日 | 奶蓋蕎麥茶 | 70
+[single_size] 一沐日 | 奶蓋高山青 | 70
+[single_size] 一沐日 | 烏龍綠鮮奶茶 | 80
+[single_size] 一沐日 | 糯香鮮奶茶 | 80
+[single_size] 一沐日 | 蕎麥鮮奶茶 | 75
+[single_size] 一沐日 | 烏龍鮮奶茶 | 75
+[single_size] 一沐日 | 島韻紅鮮奶茶 | 75
+[single_size] 一沐日 | 極黑芝麻鮮奶茶 | 85
+[single_size] 一沐日 | 粉粿黑糖鮮奶茶 | 85
+[single_size] 一沐日 | 高山青鮮奶茶 | 75
+[single_size] 一沐日 | 冬瓜紅茶 | 50
+[single_size] 一沐日 | 冬瓜青茶 | 50
+[single_size] 一沐日 | 冬瓜檸檬 | 55
+[single_size] 一沐日 | 冬瓜仙草蜜 | 55
+[single_size] 一沐日 | 冬瓜蕎麥茶 | 50
+[single_size] 一沐日 | 冬瓜烏龍茶 | 50
+[estimated_model] 鶴茶樓 | 黑鶴烏龍 | base[tea]=40 -> 40
+[estimated_model] 鶴茶樓 | 黑鶴烏龍奶茶 | base[milk]=58 -> 60
+[estimated_model] 鶴茶樓 | 功夫烏龍茶丸黑鶴那堤 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 鶴茶樓 | 黑鶴烏龍美式 | base[coffee]=65 -> 65
+[estimated_model] 鶴茶樓 | 紅鶴烏龍 | base[tea]=40 -> 40
+[estimated_model] 鶴茶樓 | 紅鶴那堤 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 鶴茶樓 | 貴妃烏龍凍紅鶴烏龍 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 鶴茶樓 | 白鶴烏龍 | base[tea]=40 -> 40
+[estimated_model] 鶴茶樓 | 白鶴那堤 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 鶴茶樓 | 蜜桃白鶴烏龍 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 鶴茶樓 | 荔枝白鶴烏龍 | base[fruit]=60 -> 60
+[estimated_model] 鶴茶樓 | 貴妃烏龍奶蓋白鶴烏龍 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 龜記茗品 | 極品紅茶 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 翡翠綠茶 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 三十三茶王 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 青四季春 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 三韻紅萱 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 碎銀普洱茶 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 花沫烏龍 | base[tea]=40 -> 40
+[estimated_model] 龜記茗品 | 紫葡三韻紅 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 紅柚紫葡凍飲 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 紫葡蘆薈春 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 龜記茗品 | 蜜桃烏龍 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 龜記茗品 | 蘋果紅萱 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 柳丁翡翠 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 翡翠雷夢 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 百香綠茶 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 百香紅茶 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 紅柚翡翠 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 梅好百香綠 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 梅好三韻紅凍飲 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 梅好翡翠綠 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 甘蔗四季春 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 楊桃雷夢 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 冬瓜雷夢 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 阿源楊桃綠茶 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 阿源楊桃紅茶 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 豆漿紅茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 冬瓜茶王 | base[herbal]=50 -> 50
+[estimated_model] 龜記茗品 | 珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 龜記茗品 | 碎銀普洱奶茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 茶王奶茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 翡翠奶茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 極品奶茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 碎銀普洱鮮乳 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 龜記茗品 | 巧克鮮乳茶 | base[coffee]=65 +fresh_milk15 -> 80
+[estimated_model] 龜記茗品 | 茶王鮮乳茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 龜記茗品 | 冬瓜鮮乳 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 龜記茗品 | 龜記濃乳茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 翡翠鮮乳茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 龜記茗品 | 極品鮮乳茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 龜記茗品 | 蜂蜜奶茶 | base[milk]=58 -> 60
+[estimated_model] 龜記茗品 | 雷夢蘆薈蜜 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 龜記茗品 | 蜂蜜雷夢 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 蜂蜜花沫烏龍 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 蜂蜜四季春 | base[fruit]=60 -> 60
+[estimated_model] 龜記茗品 | 蜂蜜綠茶 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 羽衣甘藍5蔬果汁 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 天天5蔬果汁 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 芭樂甘草 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 芭樂檸檬 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 芭樂梅 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 番茄梅 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 冰釀蜜朵朵 | base[herbal]=50 -> 50
+[estimated_model] 大苑子 | 鮮搾蘋果蜜朵朵 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 錫蘭紅茶蜜朵朵 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 繽紛雙Q茶 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 大苑子 | 大苑子水果茶 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 台灣檸檬春烏龍 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 鮮搾葡萄柚綠 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 埔里百香果綠 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 翡翠檸檬 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 許慶良布丁鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大苑子 | 許慶良鮮奶綠 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大苑子 | 許慶良鮮奶冬瓜 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大苑子 | 許慶良珍珠鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良觀音拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大苑子 | 許慶良珍珠鮮奶綠 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良珍珠鮮奶冬瓜 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良珍珠觀音拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良仙草凍鮮奶綠 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良仙草凍鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良仙草凍鮮奶冬瓜 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 許慶良仙草凍觀音拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大苑子 | 布丁奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大苑子 | 台灣春烏龍 | base[tea]=40 -> 40
+[estimated_model] 大苑子 | 古城錫蘭紅茶 | base[tea]=40 -> 40
+[estimated_model] 大苑子 | 文山青茶 | base[tea]=40 -> 40
+[estimated_model] 大苑子 | 纖活綠茶 | base[tea]=40 -> 40
+[estimated_model] 大苑子 | 百年仙草干茶 | base[herbal]=50 +chewy5 -> 55
+[estimated_model] 大苑子 | 奶茶 | base[milk]=58 -> 60
+[estimated_model] 大苑子 | 纖活奶綠 | base[milk]=58 -> 60
+[estimated_model] 大苑子 | 珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大苑子 | 百年仙草凍奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大苑子 | 珍珠纖活奶綠 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大苑子 | 百年仙草凍纖活奶綠 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大苑子 | 真蜜桂花凍飲 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 養樂多綠茶 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 蘋果醋冰茶 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 百年蜜仙草 | base[herbal]=50 +chewy5 -> 55
+[estimated_model] 大苑子 | 古早味冬瓜茶 | base[herbal]=50 -> 50
+[estimated_model] 大苑子 | 冬瓜檸檬 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 冬瓜檸檬奇亞籽 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 大苑子 | 蜂蜜檸檬 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 蜂蜜檸檬奇亞籽 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 大苑子 | 柚美粒 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 蘋果多輕飲 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 檸檬愛玉 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 大苑子 | 百香愛玉 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 大苑子 | Red Bull能量大吉利 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | Red Bull能量大巨峰 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 大苑子 | Red Bull能量小葡丁 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | Red Bull能量小巨峰 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 大苑子 | 窯燒桂圓茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 許慶良窯燒桂圓鮮奶茶 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 大苑子 | 窯燒桂圓蜜朵朵 | base[herbal]=50 +seasonal10 -> 60
+[estimated_model] 大苑子 | 許慶良紫米紅豆鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 +seasonal10 -> 90
+[estimated_model] 大苑子 | 紫米紅豆奶茶 | base[milk]=58 +chewy5 +seasonal10 -> 70
+[estimated_model] 大苑子 | 暖薑紅茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 暖薑鮮奶茶 | base[milk]=58 +fresh_milk15 +seasonal10 -> 80
+[estimated_model] 大苑子 | 暖薑奶茶 | base[milk]=58 +seasonal10 -> 70
+[estimated_model] 大苑子 | 柳丁茉莉凍飲 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 台灣鮮搾柳丁綠 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 刺波鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大苑子 | 刺波輕檸 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 刺波芭樂 | base[fruit]=60 -> 60
+[estimated_model] 大苑子 | 巨峰葡萄冰茶 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 大苑子 | 巨峰葡萄雪沙 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 大苑子 | 巨峰葡萄芭樂 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 大苑子 | 鳳梨冰茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 芭梨戀人 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 鳳梨艾波 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 愛文芒果冰沙 | base[fruit]=60 +seasonal10 +premium_fruit15 -> 85
+[estimated_model] 大苑子 | 愛文翡翠 | base[tea]=40 +seasonal10 -> 50
+[estimated_model] 大苑子 | 莓好時光 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 莓好花漾 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 大苑子 | 黑葉荔枝葡萄雪沙 | base[fruit]=60 +seasonal10 +premium_fruit15 -> 85
+[estimated_model] 大苑子 | 黑葉荔枝冰茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] 五桐號 | 老鹽梅子 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 粉粿青檸冬瓜 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 五桐號 | 農榨青檸冬瓜 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 青梅烏龍凍飲 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 經典五桐茶 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 杏仁凍五桐茶 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 五桐號 | 老實人紅茶 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 一把青茶 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 清香烏龍 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 茉莉香片 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 玄米蕎麥 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 綠茶凍濃煮奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 五桐號 | 玄米蕎麥奶茶 | base[milk]=58 -> 60
+[estimated_model] 五桐號 | 濃煮奶茶 | base[milk]=58 -> 60
+[estimated_model] 五桐號 | 鐵觀音奶茶 | base[milk]=58 -> 60
+[estimated_model] 五桐號 | 最完美手沖泰奶 | base[milk]=58 -> 60
+[estimated_model] 五桐號 | 珍珠手沖泰奶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 五桐號 | 茉莉奶綠 | base[milk]=58 -> 60
+[estimated_model] 五桐號 | 珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 五桐號 | 綠茶凍濃煮拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 五桐號 | 玄米蕎麥拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 五桐號 | 鐵觀音拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 五桐號 | 茉莉綠茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 五桐號 | 蕎麥奶霜 | base[herbal]=50 +foam10 -> 60
+[estimated_model] 五桐號 | 五桐奶霜 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 五桐號 | 老實人奶霜紅茶 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 五桐號 | 烏龍奶霜 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 五桐號 | 鹹梨青茶 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 桂花梨青 | base[tea]=40 -> 40
+[estimated_model] 五桐號 | 紅柚青茶凍飲 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 山形蜜桃凍飲 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 五桐號 | 柚香荔枝凍飲 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 青檸青茶 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 桂花烏龍凍飲 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 紅心芭樂烏龍 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 紅心芭樂綠茶 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 哈密瓜蕎麥拿鐵 | base[milk]=58 +fresh_milk15 +premium_fruit15 -> 90
+[estimated_model] 五桐號 | 哈密瓜烏龍凍飲 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 五桐號 | 金箔可可泰奶雪沙 | base[coffee]=65 -> 65
+[estimated_model] 五桐號 | 焦糖脆餅泰奶雪沙 | base[milk]=58 -> 60
+[estimated_model] 五桐號 | 杏仁凍泰奶雪沙 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 五桐號 | 柚見烏龍 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 島嶼鳳梨桂花青 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 島嶼鳳梨水梨青 | base[fruit]=60 -> 60
+[estimated_model] 五桐號 | 藍莓優格蜜桃雪泥 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 五桐號 | 藍莓茉莉厚奶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 五桐號 | 麝香葡萄柚子冰沙 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 五桐號 | 麝香葡萄粉粿烏龍 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 珍煮丹 | 黑糖珍珠鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 珍煮丹 | 黑糖粉粿鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 珍煮丹 | 黑糖珍珠厚鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 珍煮丹 | 手熬黑糖冬瓜茶 | base[herbal]=50 -> 50
+[estimated_model] 珍煮丹 | 波波粿粿鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 珍煮丹 | 珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 珍煮丹 | 姍姍紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 珍煮丹 | 泰泰鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 珍煮丹 | 煮母奶茶 | base[milk]=58 -> 60
+[estimated_model] 珍煮丹 | 青檸桂花釀粿粿 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 珍煮丹 | 西瓜烏龍 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 珍煮丹 | 多多春 | base[fruit]=60 -> 60
+[estimated_model] 珍煮丹 | 蜂蜜檸檬菊花茶 | base[fruit]=60 -> 60
+[estimated_model] 珍煮丹 | 雲霧烏龍 | base[tea]=40 -> 40
+[estimated_model] 珍煮丹 | 不知春 | base[tea]=40 -> 40
+[estimated_model] 珍煮丹 | 復刻紅茶 | base[tea]=40 -> 40
+[estimated_model] 珍煮丹 | 一包蕎麥 | base[herbal]=50 -> 50
+[estimated_model] COMEBUY | 嗨神 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 玩火 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 鮮萃大麥紅茶 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 玫瑰普洱 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 白桃蜜烏龍 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] COMEBUY | 熟滄觀音 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 東方美人 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 斯里蘭卡烏瓦紅茶 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 茉莉烏龍 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 桂花四季春 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 金萱茶 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 碧螺春 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 烏龍綠茶 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 四季春 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 文山包種 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 鮮萃大麥奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 嗨神奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 烏龍奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 茉莉烏龍奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 四季春奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 觀音奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 玩火奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 玫瑰普洱奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 烏瓦紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 四季春拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 茉莉烏龍拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 玫瑰普洱拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 烏龍拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 金萱拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 觀音拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 文山包種拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 蘋果冰茶 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 百香搖果樂 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 話梅冰綠 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 話梅檸檬綠 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 玉荷冰綠 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 鳳梨冰茶 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 芭樂檸檬綠 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 檸檬冰茶 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 蜂蜜紅/綠茶 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 養樂多綠茶 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 茉莉綠茶 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 錫蘭紅茶 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 沖繩黑糖奶綠 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 沖繩黑糖奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 雙Q奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] COMEBUY | 港式厚奶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 宇治抹茶 | base[tea]=40 -> 40
+[estimated_model] COMEBUY | 抹茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] COMEBUY | 粉條奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] COMEBUY | 桂花奶綠 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 仙草凍奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] COMEBUY | 經典可可 | base[coffee]=65 -> 65
+[estimated_model] COMEBUY | 黃金奶綠 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 招牌奶茶 | base[milk]=58 -> 60
+[estimated_model] COMEBUY | 珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] COMEBUY | 可可拿鐵 | base[coffee]=65 +fresh_milk15 -> 80
+[estimated_model] COMEBUY | 金桔檸檬 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 芭樂多多 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 纖美小紫蘇 | base[herbal]=50 +chewy5 -> 55
+[estimated_model] COMEBUY | 荔枝玉露 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 超桔霸氣飲 | base[fruit]=60 -> 60
+[estimated_model] COMEBUY | 蜂蜜蘆薈 | base[herbal]=50 +chewy5 -> 55
+[estimated_model] COMEBUY | 葡萄柚綠茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] COMEBUY | 青檸香柚QQ | base[fruit]=60 +chewy5 +seasonal10 -> 75
+[estimated_model] COMEBUY | 檸檬愛玉風味飲 | base[fruit]=60 +chewy5 +seasonal10 -> 75
+[estimated_model] COMEBUY | 金芒果優酪 | base[fruit]=60 +seasonal10 +premium_fruit15 -> 85
+[estimated_model] COMEBUY | 黑糖薑汁可可 | base[coffee]=65 +seasonal10 -> 75
+[estimated_model] COMEBUY | 暖薑茶 | base[herbal]=50 +seasonal10 -> 60
+[estimated_model] COMEBUY | 紫米奶茶 | base[milk]=58 +seasonal10 -> 70
+[estimated_model] COMEBUY | 暖薑奶茶 | base[milk]=58 +seasonal10 -> 70
+[estimated_model] COMEBUY | 紫米可可 | base[coffee]=65 +seasonal10 -> 75
+[estimated_model] COMEBUY | 熱檸茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] COMEBUY | 熱桔茶 | base[fruit]=60 +seasonal10 -> 70
+[estimated_model] COMEBUY | 桂圓紅棗 | base[herbal]=50 +seasonal10 -> 60
+[estimated_model] 先喝道 | 草莓雪乳 | base[milk]=58 +premium_fruit15 -> 70
+[estimated_model] 先喝道 | 草莓雪優 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 先喝道 | 桃桃多多 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 桃桃雪凍多多 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 先喝道 | 茉綠多多 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 茉綠雪凍多多 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 先喝道 | 錫蘭高地莊園紅茶 | base[tea]=40 -> 40
+[estimated_model] 先喝道 | 花開茉綠茶 | base[tea]=40 -> 40
+[estimated_model] 先喝道 | 四季春茶王 | base[tea]=40 -> 40
+[estimated_model] 先喝道 | 糯烏龍 | base[tea]=40 -> 40
+[estimated_model] 先喝道 | 輕焙穀麥茶 | base[herbal]=50 -> 50
+[estimated_model] 先喝道 | 慢熬冬瓜茶 | base[herbal]=50 -> 50
+[estimated_model] 先喝道 | 英式蜜桃風味茶 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 先喝道 | 皇家伯爵茶 | base[tea]=40 -> 40
+[estimated_model] 先喝道 | 英式玫瑰特調茶 | base[tea]=40 -> 40
+[estimated_model] 先喝道 | 錫蘭莊園紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 花開茉綠茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 糯烏龍拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 英式玫瑰拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 蜜桃風味拿鐵 | base[milk]=58 +fresh_milk15 +premium_fruit15 -> 90
+[estimated_model] 先喝道 | 皇家伯爵拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 冬瓜糯烏龍拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 輕焙穀麥拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 先喝道 | 巧克力伯爵拿鐵 | base[coffee]=65 +fresh_milk15 -> 80
+[estimated_model] 先喝道 | 硬頸乳茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 錫蘭高地莊園奶茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 花開茉綠奶茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 蜜桃風味奶茶 | base[milk]=58 +premium_fruit15 -> 70
+[estimated_model] 先喝道 | 皇家伯爵奶茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 英式玫瑰奶茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 輕焙穀麥奶茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 巧克力伯爵奶茶 | base[coffee]=65 -> 65
+[estimated_model] 先喝道 | 錫蘭高地珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 先喝道 | 硬頸奶茶 | base[milk]=58 -> 60
+[estimated_model] 先喝道 | 英式水果茶 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 蜜桃風味水果茶 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 先喝道 | 皇家伯爵水果茶 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 英式玫瑰水果茶 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 鮮橙翡翠 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 朵朵奶蓋伯爵茶 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 先喝道 | 朵朵奶蓋蜜桃風味茶 | base[fruit]=60 +foam10 +premium_fruit15 -> 85
+[estimated_model] 先喝道 | 朵朵奶蓋四季春 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 先喝道 | 太妃蜜桃風味厚奶霜 | base[fruit]=60 +fresh_milk15 +foam10 +premium_fruit15 -> 100
+[estimated_model] 先喝道 | 太妃風味伯爵厚奶霜 | base[fruit]=60 +fresh_milk15 +foam10 -> 85
+[estimated_model] 先喝道 | 太妃風味錫蘭厚奶霜 | base[fruit]=60 +fresh_milk15 +foam10 -> 85
+[estimated_model] 先喝道 | 玫瑰水 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 冬瓜糯烏龍 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 檸檬糯烏龍 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 冬瓜檸檬 | base[fruit]=60 -> 60
+[estimated_model] 先喝道 | 檸夏玫瑰冰茶 | base[fruit]=60 -> 60
+[estimated_model] TEA TOP第一味 | 炭焙鐵觀音 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 日月潭紅茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 108茶王 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 冷泡冬片 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 茉香綠茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 招牌高山青 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 青茶3Q | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 珍珠紅豆奶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 珍珠奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 鐵觀音奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 靚奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 奶茶/奶綠 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 靚奶凍 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 仙草凍奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 紫芋西米露 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 當代雙Q | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 日月蘋安 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 芒果綠茶 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] TEA TOP第一味 | 黑糖美莓 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 日月莓好 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 翡翠檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 鮮萃百香綠 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 葡萄柚果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85 -> 70
+[estimated_model] TEA TOP第一味 | 芒果鳳梨果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85 -> 70
+[estimated_model] TEA TOP第一味 | 百香鮮QQ | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 甘檸冷泡 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 泰泰鮮奶茶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] TEA TOP第一味 | 雙Q鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] TEA TOP第一味 | 珍珠鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] TEA TOP第一味 | 紅茶鮮奶茶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] TEA TOP第一味 | 黑糖珍珠鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] TEA TOP第一味 | 紅豆粉粿鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] TEA TOP第一味 | 桂花凍108 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 轟蜜茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 8冰綠 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] TEA TOP第一味 | 多多綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 冬瓜青茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 甘蔗青了 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 薑汁奶茶 | base[milk]=58 +seasonal10 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 黑糖薑茶 | base[herbal]=50 +seasonal10 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 綠豆星沙牛奶 | base[milk]=58 +chewy5 +seasonal10 x tier 0.85 -> 60
+[estimated_model] TEA TOP第一味 | 綠豆星沙 | base[fruit]=60 +chewy5 +seasonal10 x tier 0.85 -> 65
+[estimated_model] TEA TOP第一味 | 芒果冰沙 | base[fruit]=60 +seasonal10 +premium_fruit15 x tier 0.85 -> 70
+[estimated_model] TEA TOP第一味 | 桂花凍蜜檸 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 轟蜜蕎麥粉粿 | base[herbal]=50 +chewy5 x tier 0.85 -> 45
+[estimated_model] TEA TOP第一味 | 蕎麥茶 | base[herbal]=50 x tier 0.85 -> 40
+[estimated_model] TEA TOP第一味 | 蘋果冰醋 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 冬瓜仙草 | base[herbal]=50 +chewy5 x tier 0.85 -> 45
+[estimated_model] TEA TOP第一味 | 冬瓜檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] TEA TOP第一味 | 古早味冬瓜茶 | base[herbal]=50 x tier 0.85 -> 40
+[estimated_model] TEA TOP第一味 | 冬梅粉粿 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] TEA TOP第一味 | 奶蓋鐵觀音 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] TEA TOP第一味 | 奶蓋青茶 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] TEA TOP第一味 | 奶蓋日月紅 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] TEA TOP第一味 | 奶蓋茉綠 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 八曜和茶 | 草莓 SoCool 酷爽啵啵子 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 八曜和茶 | 草莓 SoGood 香濃雪泡 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 八曜和茶 | 茉妃505 | base[fruit]=60 -> 60
+[estimated_model] 八曜和茶 | 茉心極韻白奶茶 | base[milk]=58 -> 60
+[estimated_model] 八曜和茶 | 茉妃雪奶 | base[milk]=58 -> 60
+[estimated_model] 八曜和茶 | 茉妃牧場 | base[fruit]=60 -> 60
+[estimated_model] 八曜和茶 | 茉語樂多 | base[fruit]=60 -> 60
+[estimated_model] 八曜和茶 | 激酵ㄦㄦ-蜂檸菌乳茶 | base[milk]=58 -> 60
+[estimated_model] 八曜和茶 | 順解ㄦㄦ-柚香菌乳茶 | base[milk]=58 -> 60
+[estimated_model] 茶之魔手 | 台灣靛紅 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 台灣純綠 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 台灣青茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 台灣烏龍 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 台灣烏龍綠 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 台灣烏龍青 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 鮮奶茶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 鮮奶綠茶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 鮮奶青茶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 鮮奶烏龍 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 鮮奶普洱 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 梅子紅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 珍珠奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 珍珠奶綠 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 珍珠奶青 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 珍珠奶烏 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 珍珠奶普 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 珍珠紅茶 | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 伯爵紅茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 陳年普洱 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 山楂烏龍 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 蜜茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 冬瓜茶 | base[herbal]=50 x tier 0.85 -> 40
+[estimated_model] 茶之魔手 | 冬瓜鮮奶 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 青梅青茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 青梅綠茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 青梅茶 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 檸檬梅子 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 冬瓜檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 蜂蜜檸檬 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 檸檬超級益多 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 鮮榨檸檬汁 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 情人茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 茶之魔手 | 荔枝香妃 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 莓麗貴人 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 香芒格格 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 拿鐵咖啡 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 茶之魔手 | 魔手頂級咖啡 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 冰咖啡 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 茶之魔手 | 麥麥濃奶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 麥麥拿鐵 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 茶之魔手 | 香檳葡萄 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 茶之魔手 | 百香果 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 柳橙 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 青蘋果 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 草莓 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 茶之魔手 | 咖啡生乳拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 茶之魔手 | 阿華田生乳拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 茶之魔手 | 巧克力生乳拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 茶之魔手 | 桂圓紅棗 | base[herbal]=50 +seasonal10 x tier 0.85 -> 50
+[estimated_model] 茶之魔手 | 濃可可 | base[coffee]=65 +seasonal10 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 咖拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 日出茶太 | 咖美式 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 日出茶太 | 咖雪頂 | base[coffee]=65 +foam10 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 太極111 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 太極1號 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 太極2號 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 太極3號 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 太極4號 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 手作芋泥奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 日出茶太 | 手工仙草凍鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 日不落珍珠奶茶 | base[milk]=58 +chewy5 x tier 0.85 -> 55
+[estimated_model] 日出茶太 | 日不落經典奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 日曜珍珠拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 日曜紅茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 日曜紅茶拿鐵 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 日曜紅茶雪頂 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 春摘翡翠 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 春摘翡翠雪頂 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 東方美人 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 棒打鮮橙 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 棒打鮮檸 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 極上烤茶 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 極上烤茶雪頂 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 極上特濃烤奶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 檸檬春芽 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 檸檬翡翠綠 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 水果派對 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 泰式奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 烏龍王奶茶 | base[milk]=58 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 烏龍王奶蓋 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 烏龍茶王 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 烏龍茶王雪頂 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 熟成紅茶拿鐵 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 玉露春芽 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 玉露春芽雪頂 | base[fruit]=60 +foam10 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 百香撞QQ | base[fruit]=60 +chewy5 x tier 0.85 -> 55
+[estimated_model] 日出茶太 | 百香春芽 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 百香翡翠綠 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 紫玫瑰荔枝凍飲 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 芋泥珍珠拿鐵 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 芒果凍檸茶 | base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85 -> 70
+[estimated_model] 日出茶太 | 芒果撞QQ | base[fruit]=60 +chewy5 +premium_fruit15 x tier 0.85 -> 70
+[estimated_model] 日出茶太 | 芒果春芽 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 芒果翡翠綠 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 莊園可可奶茶 | base[coffee]=65 x tier 0.85 -> 55
+[estimated_model] 日出茶太 | 莊園可可拿鐵 | base[coffee]=65 +fresh_milk15 x tier 0.85 -> 70
+[estimated_model] 日出茶太 | 蜜桃春芽 | base[fruit]=60 +premium_fruit15 x tier 0.85 -> 65
+[estimated_model] 日出茶太 | 金萱茶后 | base[tea]=40 x tier 0.85 -> 35
+[estimated_model] 日出茶太 | 靜岡抹茶拿鐵 | base[milk]=58 +fresh_milk15 x tier 0.85 -> 60
+[estimated_model] 日出茶太 | 鮮柚春芽 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 鮮柚翡翠綠 | base[fruit]=60 x tier 0.85 -> 50
+[estimated_model] 日出茶太 | 黑糖珍珠鮮奶 | base[milk]=58 +fresh_milk15 +chewy5 x tier 0.85 -> 65
+[estimated_model] 再睡5分鐘 | 棉被日安紅 | base[tea]=40 +foam10 -> 50
+[estimated_model] 再睡5分鐘 | 棉被午茉綠 | base[tea]=40 +foam10 -> 50
+[estimated_model] 再睡5分鐘 | 棉被熟八蕎麥 | base[herbal]=50 +foam10 -> 60
+[estimated_model] 再睡5分鐘 | 日安紅歐蕾 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 再睡5分鐘 | 午茉綠歐蕾 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 再睡5分鐘 | 熟八蕎麥歐蕾 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 再睡5分鐘 | 檸檬日安 | base[fruit]=60 -> 60
+[estimated_model] 再睡5分鐘 | 檸檬午茉 | base[fruit]=60 -> 60
+[estimated_model] 再睡5分鐘 | 柚紅柚綠 | base[fruit]=60 -> 60
+[estimated_model] 再睡5分鐘 | 日安紅 | base[tea]=40 -> 40
+[estimated_model] 再睡5分鐘 | 午茉綠 | base[tea]=40 -> 40
+[estimated_model] 再睡5分鐘 | 熟八蕎麥 | base[herbal]=50 -> 50
+[estimated_model] 再睡5分鐘 | 日安紅奶茶 | base[milk]=58 -> 60
+[estimated_model] 再睡5分鐘 | 午茉綠奶茶 | base[milk]=58 -> 60
+[estimated_model] 再睡5分鐘 | 熟八蕎麥奶茶 | base[milk]=58 -> 60
+[estimated_model] 再睡5分鐘 | 檸檬梅梅 | base[fruit]=60 -> 60
+[estimated_model] 再睡5分鐘 | 午茉多多 | base[fruit]=60 -> 60
+[estimated_model] 再睡5分鐘 | 葡萄沙沙 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 再睡5分鐘 | 黑糖珍珠厚奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 再睡5分鐘 | 嫩仙草厚奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 再睡5分鐘 | 黑糖珍珠啵啵厚奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 青山 | 山峰奶茶 | base[milk]=58 -> 60
+[estimated_model] 青山 | 夏青那堤 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 青山 | 蕎麥珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 青山 | 紅柚綠水 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 柳丁綠水 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 春青 | base[tea]=40 -> 40
+[estimated_model] 青山 | 多多綠水 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 水蜜桃夏青 | base[fruit]=60 +premium_fruit15 -> 75
+[estimated_model] 青山 | 蕎麥那堤 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 青山 | 香檸綠水 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 天蟬紅茶 | base[tea]=40 -> 40
+[estimated_model] 青山 | 琥珀珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 青山 | 春青冬露 | base[tea]=40 -> 40
+[estimated_model] 青山 | 西穀蕎麥茶 | base[herbal]=50 -> 50
+[estimated_model] 青山 | 蕎麥珍珠夏青那堤 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 青山 | 海鹽奶蓋紅茶 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 青山 | 菜燕春青 | base[tea]=40 +chewy5 -> 45
+[estimated_model] 青山 | 蕎麥冬露 | base[herbal]=50 -> 50
+[estimated_model] 青山 | 橘子春青 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 海鹽奶蓋輕蘋香茶 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 青山 | 香鳶尾青茶 | base[tea]=40 +seasonal10 -> 50
+[estimated_model] 青山 | 秋青 | base[tea]=40 -> 40
+[estimated_model] 青山 | 綠水 | base[tea]=40 -> 40
+[estimated_model] 青山 | 蕎麥奶蓋綠水 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 青山 | 天蟬那堤 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 青山 | 夏青 | base[tea]=40 -> 40
+[estimated_model] 青山 | 春青菊花 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 蕎麥奶蓋玄米茶 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 青山 | 菊花冬露 | base[herbal]=50 -> 50
+[estimated_model] 青山 | 青山綠水 | base[tea]=40 -> 40
+[estimated_model] 青山 | 海鹽奶蓋春青 | base[fruit]=60 +foam10 -> 70
+[estimated_model] 青山 | 水梨春青 | base[tea]=40 -> 40
+[estimated_model] 青山 | 輕蘋香茶 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 冬青 | base[tea]=40 -> 40
+[estimated_model] 青山 | 青茶婚貴奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 青山 | 北風桂花玄米茶 | base[tea]=40 -> 40
+[estimated_model] 青山 | 東方菊花茶 | base[herbal]=50 -> 50
+[estimated_model] 青山 | 杏仁凍春青 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 青山 | 白甘蔗春青 | base[fruit]=60 -> 60
+[estimated_model] 青山 | 琥珀珍珠天蟬那堤 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 青山 | 青茶凍天蟬那堤 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 青山 | 天蟬燕麥奶 | base[milk]=58 -> 60
+[estimated_model] 金茶伍 | Q粿紅茶 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 金茶伍 | 山韻茶王 | base[tea]=40 -> 40
+[estimated_model] 金茶伍 | 荔枝Q粿果粒茶 | base[fruit]=60 +chewy5 +premium_fruit15 -> 80
+[estimated_model] 金茶伍 | 蔗香青茶 | base[tea]=40 -> 40
+[estimated_model] 金茶伍 | 珍珠厚奶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 大茗本位製茶堂 | 絲絨可可歐蕾 | base[coffee]=65 +fresh_milk15 +seasonal10 -> 90
+[estimated_model] 大茗本位製茶堂 | 緋紅絲絨可可奶蓋 | base[coffee]=65 +foam10 +seasonal10 -> 85
+[estimated_model] 大茗本位製茶堂 | 芒果青 | base[fruit]=60 +seasonal10 +premium_fruit15 -> 85
+[estimated_model] 大茗本位製茶堂 | 桂花青茶 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 炭燒青茶 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 玉露青茶 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 翡翠綠茶 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 冷萃半熟金萱 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 冷萃東方美人 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 御品冬瓜露 | base[herbal]=50 -> 50
+[estimated_model] 大茗本位製茶堂 | 熟成油切蕎麥 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 紅玉紅茶 | base[tea]=40 -> 40
+[estimated_model] 大茗本位製茶堂 | 蘋果玉露青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 老奶奶的鳳梨田 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 柳橙翡翠青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 百香翡翠青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 檸檬桂花青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 翡翠多多青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 纖檸冬瓜露 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 冬瓜玉露青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 甘蔗玉露青 | base[fruit]=60 -> 60
+[estimated_model] 大茗本位製茶堂 | 酪梨奶蓋紅玉 | base[fruit]=60 +foam10 +premium_fruit15 -> 85
+[estimated_model] 大茗本位製茶堂 | 酪梨奶蓋冬瓜露 | base[fruit]=60 +foam10 +premium_fruit15 -> 85
+[estimated_model] 大茗本位製茶堂 | 酪梨奶蓋烏龍 | base[fruit]=60 +foam10 +premium_fruit15 -> 85
+[estimated_model] 大茗本位製茶堂 | 酪梨奶蓋綠茶 | base[fruit]=60 +foam10 +premium_fruit15 -> 85
+[estimated_model] 大茗本位製茶堂 | 珈琲粉粿蕎麥奶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大茗本位製茶堂 | 珍珠奶茶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大茗本位製茶堂 | 熟成蕎麥奶茶 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 鐵觀音奶茶 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 翡翠奶綠 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 懷舊經典奶茶 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 桂花奶青 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 玉露奶青 | base[milk]=58 -> 60
+[estimated_model] 大茗本位製茶堂 | 烤糖蕎麥凍奶青 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大茗本位製茶堂 | 珍珠粉粿牛奶(珈琲粉粿) | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大茗本位製茶堂 | 鐵觀音拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大茗本位製茶堂 | 仙草嫩奶 | base[milk]=58 +chewy5 -> 60
+[estimated_model] 大茗本位製茶堂 | 翡翠拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 大茗本位製茶堂 | 紅茶拿鐵 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 上宇林 | 鐵觀音鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 上宇林 | 蟲蝕烏龍茶 | base[tea]=40 -> 40
+[estimated_model] 上宇林 | 上宇林紅茶 | base[tea]=40 -> 40
+[estimated_model] 上宇林 | 東方美人 | base[tea]=40 -> 40
+[estimated_model] 上宇林 | 手工粉角鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 上宇林 | 鼎級鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 上宇林 | 珍珠鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 上宇林 | 太極鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 上宇林 | 紅龍鮮奶茶 | base[milk]=58 +fresh_milk15 -> 70
+[estimated_model] 上宇林 | 雪浮奶美人茶 | base[milk]=58 +foam10 -> 70
+[estimated_model] 上宇林 | 雪浮奶綠茶 | base[milk]=58 +foam10 -> 70
+[estimated_model] 上宇林 | 雪浮奶紅茶 | base[milk]=58 +foam10 -> 70
+[estimated_model] 上宇林 | 精鐉雨林 | base[tea]=40 -> 40
+[estimated_model] 上宇林 | 脆梅綠茶 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 上宇林 | 梅香綠茶 | base[fruit]=60 +chewy5 -> 65
+[estimated_model] 上宇林 | 薑軍茶 | base[fruit]=60 -> 60
+[estimated_model] 上宇林 | 桂圓紅棗茶 | base[herbal]=50 -> 50
+[estimated_model] 上宇林 | 黑糖Q粿鮮奶茶 | base[milk]=58 +fresh_milk15 +chewy5 -> 80
+[estimated_model] 上宇林 | 紅豆麻糬牛奶 | base[milk]=58 +chewy5 -> 60

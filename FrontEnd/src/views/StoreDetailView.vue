@@ -143,7 +143,7 @@
           <el-option
             v-for="p in products"
             :key="p.product_id"
-            :label="p.product_name"
+            :label="p.is_available === false ? `${p.product_name}（已下架）` : p.product_name"
             :value="p.product_id"
           />
         </el-select>
@@ -448,15 +448,21 @@ const storeTitle = computed(() =>
   storeInfo.value ? `${storeInfo.value.brand_name} - ${storeInfo.value.store_name}` : `店家 #${storeId} 菜單`
 )
 
+// 店主下架（is_available = false）的飲料不列在顧客看到的菜單與推薦中；
+// 它的評論仍保留在評論抽屜，飲品選單會標示「已下架」。
+const availableProducts = computed(() =>
+  products.value.filter((p) => p.is_available !== false)
+)
+
 const topRatedProducts = computed(() => {
-  return [...products.value]
+  return [...availableProducts.value]
     .filter((p) => (Number(p.avg_rating) || 0) > 0)
     .sort((a, b) => (Number(b.avg_rating) || 0) - (Number(a.avg_rating) || 0))
     .slice(0, 3)
 })
 
 const displayedProducts = computed(() => {
-  let list = [...products.value]
+  let list = [...availableProducts.value]
 
   if (selectedCategory.value) {
     list = list.filter(

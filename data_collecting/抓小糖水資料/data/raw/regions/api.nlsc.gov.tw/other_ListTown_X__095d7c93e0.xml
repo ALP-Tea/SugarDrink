@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<townItems>
+  <townItem>
+    <towncode>X01</towncode>
+    <townname>馬公市</townname>
+  </townItem>
+  <townItem>
+    <towncode>X02</towncode>
+    <townname>湖西鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>X03</towncode>
+    <townname>白沙鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>X04</towncode>
+    <townname>西嶼鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>X05</towncode>
+    <townname>望安鄉</townname>
+  </townItem>
+  <townItem>
+    <towncode>X06</towncode>
+    <townname>七美鄉</townname>
+  </townItem>
+</townItems>

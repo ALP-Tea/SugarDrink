@@ -1,0 +1,15 @@
+{
+ "url": "https://dayungs-vip.eilis-ai.com/shopInfo?Auth=A2WR1NA4G&district=北部",
+ "final_url": "https://dayungs-vip.eilis-ai.com/shopInfo?Auth=A2WR1NA4G&district=%E5%8C%97%E9%83%A8",
+ "method": "GET",
+ "params": null,
+ "data": null,
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 1806,
+ "body_file": "shopInfo_Auth_A2WR1NA4G_district_北部__544d185fda.html",
+ "error": "",
+ "elapsed_s": 0.87,
+ "fetched_at": "2026-12-13T01:13:17+08:00",
+ "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 XiaoTangShuiCourseBot/1.0 (university database-course static crawler; 1 request per 1.5-2s)"
+}

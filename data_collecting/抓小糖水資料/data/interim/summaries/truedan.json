@@ -1,0 +1,42 @@
+{
+ "slug": "truedan",
+ "brand_name": "珍煮丹",
+ "homepage": "https://www.truedan.com.tw/",
+ "menu_items": 17,
+ "stores": 66,
+ "menu_items_with_price": 0,
+ "menu_sources": [
+  "https://www.truedan.com.tw/product.php"
+ ],
+ "store_sources": [
+  "https://www.truedan.com.tw/store.php",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=59",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=58",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=16",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=15",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=14",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=13",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=39",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=12",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=11",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=43",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=54",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=10",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=9",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=5",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=40",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=42",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=6",
+  "https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=45"
+ ],
+ "issues": [
+  "prices not scraped: per-store-type price lists on product.php are images only",
+  "no stores listed for region 彰化 (https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=11)",
+  "no stores listed for region 宜蘭 (https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=42)",
+  "skipped non-Taiwan store regions: 英國, 中國大陸"
+ ],
+ "requests": {
+  "cache_hit": 20
+ },
+ "ran_at": "2026-12-13T01:31:50+08:00"
+}

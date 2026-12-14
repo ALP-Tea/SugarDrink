@@ -1,0 +1,27 @@
+brand_name,store_name,address,hint_city,parsed_city,normalized,reason,source_url
+迷客夏,新竹關新店,新竹市關新二街51號,,新竹市,新竹市關新二街51號,city found but district not in districts.csv; road '關新二街' not seen in other stores of 新竹市,https://www.milksha.com/store_detail.php?uID=1
+麻古茶坊,嘉義秀泰店,嘉義市文化路291號,,嘉義市,嘉義市文化路291號,"city found but district not in districts.csv; road '文化路' seen in {'西區': 1, '東區': 4}",https://www.macutea.com.tw/shop.php
+珍煮丹,台北合江店,台北市合江街152號一樓,台北市,台北市,台北市合江街152號一樓,city found but district not in districts.csv; road '合江街' not seen in other stores of 台北市,https://www.truedan.com.tw/portal_d1_cnt.php?s_contury=1&s_city=16
+COMEBUY,台北光華,台北市市民大道三段8號,,台北市,台北市市民大道三段8號,city found but district not in districts.csv; road '市民大道三段' seen in {'大安區': 1},https://www.comebuy2002.com.tw/store/Taiwan/
+烏弄,新竹金山店,新竹市金山九街52號,,新竹市,新竹市金山九街52號,city found but district not in districts.csv; road '金山九街' not seen in other stores of 新竹市,https://unocha.com.tw/store.php
+TEA TOP第一味,Spring Store,"453 Sawdust Rd #102, Spring, TX 77380",,,"SawdustRd#102,Spring,TX77380",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Carrollton Store,"4070 State Highway 121, Suite 408, Carrollton,TX 75010",,,"StateHighway121,Suite408,Carrollton,TX75010",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Chinatown Store,"9889 Bellaire Blvd, Suite E203 A, Houston, TX 77036",,,"BellaireBlvd,SuiteE203A,Houston,TX77036",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Flowery Branch Oakwood Store,"3446 Winder Hwy Suite 201, Flowery Branch, GA 30542",,,"WinderHwySuite201,FloweryBranch,GA30542",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Baltimore Store,"3105 Saint Paul St, Baltimore, MD 21218",,,"SaintPaulSt,Baltimore,MD21218",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Owings Mills Store,"9616 Reisterstown Rd, Owings Mills, MD 21117",,,"ReisterstownRd,OwingsMills,MD21117",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,香港火炭店,香港火炭坳背灣街1號,,,香港火炭坳背灣街1號,overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,香港鰂魚涌店,鰂魚涌海光街4A號地舖,,,鰂魚涌海光街4A號地舖,overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,香港元朗店,元朗康樂路8號 康樂廣場地下2號鋪,,,元朗康樂路8號康樂廣場地下2號鋪,overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Ellicott Store,"10030 Baltimore National Pike D-160 Ellicott City, MD 21042",,,"BaltimoreNationalPikeD-160EllicottCity,MD21042",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Doraville Store,6035 Peachtree Road Suite A117 Doraville GA 30360,,,PeachtreeRoadSuiteA117DoravilleGA30360,overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Katy Store,"23119 Colonial Parkway, C7 Katy, TX. 77449",,,"ColonialParkway,C7Katy,TX.77449",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Newark Store,"82 Ranch Drive, Milpitas, CA 95035",,,"82RanchDrive,Milpitas,CA95035",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,Milpitas Store,"82 Ranch Drive, Milpitas, CA 95035",,,"82RanchDrive,Milpitas,CA95035",overseas store (outside Taiwan),https://www.teatop.com.tw/
+TEA TOP第一味,San Jose Store,"6158 Bollinger Road, San Jose, CA 95129",,,"BollingerRoad,SanJose,CA95129",overseas store (outside Taiwan),https://www.teatop.com.tw/
+拾汣茶屋,宜蘭三星店,宜蘭縣三星路三星鄉二段19號,,宜蘭縣,宜蘭縣三星路三星鄉二段19號,city found but district not in districts.csv; road '三星路' not seen in other stores of 宜蘭縣,https://www.19teahouse.com/locations
+拾汣茶屋,嘉義文化店,嘉義市文化路149號,,嘉義市,嘉義市文化路149號,"city found but district not in districts.csv; road '文化路' seen in {'西區': 1, '東區': 4}",https://www.19teahouse.com/locations?qppCommodityID=109633&qppAccount=SUQM3B61&qppToken=28002A134415631294625503T471483558&lang=zh_TW&p=2
+上宇林,上宇林基隆站前店,基隆市港西街15號,,基隆市,基隆市港西街15號,city found but district not in districts.csv; road '港西街' not seen in other stores of 基隆市,https://www.shangyulin.com.tw/location.php
+上宇林,上宇林台北中山林森北店,台北市林森北路410-2號,,台北市,台北市林森北路410-2號,city found but district not in districts.csv; road '林森北路' seen in {'中山區': 1},https://www.shangyulin.com.tw/location.php
+上宇林,上宇林桃園同德店,桃園市區同德十街42號,,桃園市,桃園市區同德十街42號,city found but district not in districts.csv; road '同德十街' not seen in other stores of 桃園市,https://www.shangyulin.com.tw/location.php?&page=2
+上宇林,上宇林嘉義吳鳳店,嘉義市吳鳳北路243號,,嘉義市,嘉義市吳鳳北路243號,city found but district not in districts.csv; road '吳鳳北路' seen in {'東區': 1},https://www.shangyulin.com.tw/location.php?&page=4
